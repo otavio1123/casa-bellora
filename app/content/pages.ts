@@ -48,6 +48,20 @@ export const historyContent = {
   principlesTitle: "O que guia a casa",
 } as const;
 
+export const menuContent = {
+  eyebrow: "Preços demonstrativos · BRL",
+  title: "Cardápio da casa",
+  introduction:
+    "Receitas italianas imaginadas com ingredientes sazonais, massas e preparos de fogo baixo.",
+  notice: "Cardápio e preços demonstrativos, criados para fins de portfólio.",
+  allergens:
+    "Ingredientes são demonstrativos. Em um restaurante real, confirme alergênicos e risco de contaminação diretamente com a equipe responsável.",
+  empty: {
+    title: "Nenhum prato combina com estes critérios",
+    text: "Limpe os filtros ou tente outra busca.",
+  },
+} as const;
+
 export const contactContent = {
   eyebrow: "Sobre este projeto",
   title: "Uma casa que existe apenas como conceito",

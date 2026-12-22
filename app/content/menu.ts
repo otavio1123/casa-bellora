@@ -11,6 +11,13 @@ export const menuCategories = [
 
 export type MenuCategory = (typeof menuCategories)[number]["id"];
 
+export const menuTags = [
+  { id: "sem-carne", label: "Sem carne ou peixe" },
+  { id: "sem-origem-animal", label: "Sem ingredientes animais" },
+] as const;
+
+export type MenuTag = (typeof menuTags)[number]["id"];
+
 export interface MenuItem {
   id: string;
   name: string;
@@ -18,12 +25,14 @@ export interface MenuItem {
   category: MenuCategory;
   priceInCents: number;
   ingredients: readonly string[];
+  tags?: readonly MenuTag[];
   photoId?: PhotoId;
 }
 
 export const menuItems: readonly MenuItem[] = [
   {
     id: "focaccia-bellora",
+    tags: ["sem-carne", "sem-origem-animal"],
     name: "Focaccia Bellora",
     description: "Assada até dourar, com miolo leve e bordas crocantes.",
     category: "antipasti",
@@ -39,6 +48,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "burrata-uvas-pistache",
+    tags: ["sem-carne"],
     name: "Burrata, uvas assadas e pistache",
     description: "Cremosa, fresca e levemente adocicada, com contraste de ervas e castanhas.",
     category: "antipasti",
@@ -56,6 +66,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "polenta-cogumelos",
+    tags: ["sem-carne"],
     name: "Polenta crocante e cogumelos",
     description: "Crosta dourada, cogumelos salteados e fonduta suave.",
     category: "antipasti",
@@ -64,6 +75,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "abobora-radicchio",
+    tags: ["sem-carne", "sem-origem-animal"],
     name: "Abóbora assada e radicchio",
     description: "Doçura tostada, folhas amargas e redução balsâmica.",
     category: "antipasti",
@@ -81,6 +93,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "agnolotti-zucca",
+    tags: ["sem-carne"],
     name: "Agnolotti di zucca",
     description: "Massa recheada de abóbora, finalizada com manteiga de sálvia.",
     category: "paste-risotti",
@@ -90,6 +103,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "spaghetti-limone",
+    tags: ["sem-carne"],
     name: "Spaghetti al limone",
     description: "Cremoso e luminoso, com limão, pimenta e queijo curado.",
     category: "paste-risotti",
@@ -98,6 +112,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "pappardelle-funghi",
+    tags: ["sem-carne"],
     name: "Pappardelle ai funghi",
     description: "Massa larga com cogumelos tostados e perfume de tomilho.",
     category: "paste-risotti",
@@ -106,6 +121,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "risotto-zafferano",
+    tags: ["sem-carne"],
     name: "Risotto allo zafferano",
     description: "Arroz cremoso com açafrão, caldo de legumes e queijo curado.",
     category: "paste-risotti",
@@ -114,6 +130,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "gnocchi-pomodoro",
+    tags: ["sem-carne"],
     name: "Gnocchi, pomodoro e stracciatella",
     description: "Nhoques macios, tomate assado e queijo fresco cremoso.",
     category: "paste-risotti",
@@ -147,6 +164,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "melanzana-brace",
+    tags: ["sem-carne", "sem-origem-animal"],
     name: "Melanzana alla brace",
     description: "Berinjela tostada com tomate, ervas e creme de castanhas.",
     category: "secondi",
@@ -156,6 +174,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "patate-rosmarino",
+    tags: ["sem-carne", "sem-origem-animal"],
     name: "Patate al rosmarino",
     description: "Batatas douradas, alho confitado e alecrim.",
     category: "contorni",
@@ -164,6 +183,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "broccolini-gremolata",
+    tags: ["sem-carne", "sem-origem-animal"],
     name: "Broccolini e gremolata",
     description: "Folhas tostadas com salsa, limão e migalhas crocantes.",
     category: "contorni",
@@ -172,6 +192,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "insalata-casa",
+    tags: ["sem-carne", "sem-origem-animal"],
     name: "Insalata della casa",
     description: "Folhas frescas, pera, nozes e vinagrete de mostarda.",
     category: "contorni",
@@ -180,6 +201,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "tiramisu-bellora",
+    tags: ["sem-carne"],
     name: "Tiramisù Bellora",
     description: "Camadas leves de café, mascarpone e cacau.",
     category: "dolci",
@@ -197,6 +219,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "torta-caprese",
+    tags: ["sem-carne"],
     name: "Torta caprese",
     description: "Chocolate intenso, amêndoas e creme fresco.",
     category: "dolci",
@@ -205,6 +228,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "limonata-bellora",
+    tags: ["sem-carne", "sem-origem-animal"],
     name: "Limonata Bellora",
     description: "Cítrica, pouco doce e perfumada com manjericão.",
     category: "bevande",
@@ -213,6 +237,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "spritz-bergamotto",
+    tags: ["sem-carne"],
     name: "Spritz al bergamotto",
     description: "Aperitivo borbulhante com amargor cítrico.",
     category: "bevande",
@@ -222,6 +247,7 @@ export const menuItems: readonly MenuItem[] = [
   },
   {
     id: "caffe-shakerato",
+    tags: ["sem-carne", "sem-origem-animal"],
     name: "Caffè shakerato",
     description: "Espresso gelado, aerado e servido sem pressa.",
     category: "bevande",

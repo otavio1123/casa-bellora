@@ -84,6 +84,8 @@ Além do escopo original, esta fase entregou o visual da 404 e a página `/polit
 
 ## Fase 05 — Cardápio digital
 
+**Estado:** implementada e validada localmente em 22/12/2026, na branch `feature/digital-menu`; aguardando aprovação do responsável e fotografias.
+
 **Objetivo:** entregar descoberta de pratos sem backend.
 
 **Entregas**

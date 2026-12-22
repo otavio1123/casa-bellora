@@ -56,7 +56,12 @@
   text-rendering: optimizeLegibility;
 }
 
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
 html {
+  scrollbar-gutter: stable;
   background: var(--color-background);
   scroll-behavior: smooth;
 }
@@ -194,7 +199,64 @@ a {
     color: var(--color-brown-700);
   }
 
+  .search-field {
+    width: 100%;
+    min-height: 3.25rem;
+    border: 1px solid var(--color-brown-700);
+    border-radius: 0.25rem;
+    background: var(--color-surface);
+    padding-inline: 3rem 1rem;
+    color: var(--color-text);
+  }
+
+  .search-field::placeholder {
+    color: var(--color-brown-700);
+  }
+
+  .chip {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    padding-inline: 1rem;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+      background-color 160ms ease,
+      color 160ms ease,
+      border-color 160ms ease;
+  }
+
+  .chip:hover {
+    border-color: var(--color-action);
+  }
+
+  .chip[aria-pressed="true"] {
+    border-color: var(--color-action);
+    background: var(--color-action);
+    color: var(--color-text-inverse);
+  }
+
+  .dish-dialog {
+    width: min(100% - 2rem, 56rem);
+    max-width: none;
+    max-height: calc(100dvh - 2rem);
+    margin: auto;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-radius: 0.25rem;
+    background: var(--color-surface);
+    color: var(--color-text);
+  }
+
+  .dish-dialog::backdrop {
+    background: rgb(36 36 36 / 60%);
+  }
+
   .text-link {
+    cursor: pointer;
     display: inline-flex;
     min-height: 2.75rem;
     align-items: center;

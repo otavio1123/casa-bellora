@@ -51,21 +51,21 @@ Os IDs originais foram preservados. Quando uma autorização cobriu apenas parte
 
 Aprovadas pelo responsável do projeto no início da fundação técnica.
 
-| ID    | Decisão aprovada                                                     | Observação                                                                                   |
-| ----- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| P-004 | React Router Framework Mode, `ssr: false` e prerender das seis rotas | Condição cumprida: o spike passou localmente; falta confirmar em um deploy real na Vercel    |
-| P-009 | Ingredientes e atributos alimentares demonstrativos                  | Sem garantias sobre alergênicos ou segurança alimentar; o aviso deve acompanhar os atributos |
-| P-014 | Página Contato exclusivamente demonstrativa                          | Nenhum canal de contato fictício ou de terceiros                                             |
-| P-015 | GitHub Actions para integração contínua                              | Sem deploy e sem segredos; permissões somente de leitura                                     |
-| P-016 | Priorizar fotografias geradas por IA                                 | A ferramenta e cada imagem ainda serão escolhidas e registradas em [assets.md](assets.md)    |
-| P-017 | axe nos testes automatizados                                         | Complementa, mas não substitui, a revisão manual                                             |
-| P-018 | Slogan, história e cardápio-base                                     | Aprovação provisória, sujeita à revisão editorial                                            |
-| P-022 | `user-event` e `jest-dom`                                            | Auxiliares do React Testing Library                                                          |
-| D-103 | Conteúdo e cardápio em módulos locais tipados                        | Dados separados do JSX                                                                       |
-| D-104 | Validação local da reserva, sem biblioteca inicial                   | Reavaliar somente se a complexidade crescer                                                  |
-| D-108 | Sem biblioteca de estado global                                      | Reavaliar somente com necessidade comprovada                                                 |
-| D-109 | Ativos locais e fontes self-hosted licenciadas                       | Exige inventário de origem e licença                                                         |
-| D-110 | WCAG 2.2 AA como alvo                                                | Exige teste automatizado e manual                                                            |
+| ID    | Decisão aprovada                                                     | Observação                                                                                                                                                                         |
+| ----- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| P-004 | React Router Framework Mode, `ssr: false` e prerender das seis rotas | Condição cumprida: o spike passou localmente; falta confirmar em um deploy real na Vercel                                                                                          |
+| P-009 | Ingredientes e atributos alimentares demonstrativos                  | Atributos usados: “Sem carne ou peixe” e “Sem ingredientes animais”, atribuídos somente pela lista de ingredientes. Sem garantias sobre alergênicos, glúten ou segurança alimentar |
+| P-014 | Página Contato exclusivamente demonstrativa                          | Nenhum canal de contato fictício ou de terceiros                                                                                                                                   |
+| P-015 | GitHub Actions para integração contínua                              | Sem deploy e sem segredos; permissões somente de leitura                                                                                                                           |
+| P-016 | Priorizar fotografias geradas por IA                                 | A ferramenta e cada imagem ainda serão escolhidas e registradas em [assets.md](assets.md)                                                                                          |
+| P-017 | axe nos testes automatizados                                         | Complementa, mas não substitui, a revisão manual                                                                                                                                   |
+| P-018 | Slogan, história e cardápio-base                                     | Aprovação provisória, sujeita à revisão editorial                                                                                                                                  |
+| P-022 | `user-event` e `jest-dom`                                            | Auxiliares do React Testing Library                                                                                                                                                |
+| D-103 | Conteúdo e cardápio em módulos locais tipados                        | Dados separados do JSX                                                                                                                                                             |
+| D-104 | Validação local da reserva, sem biblioteca inicial                   | Reavaliar somente se a complexidade crescer                                                                                                                                        |
+| D-108 | Sem biblioteca de estado global                                      | Reavaliar somente com necessidade comprovada                                                                                                                                       |
+| D-109 | Ativos locais e fontes self-hosted licenciadas                       | Exige inventário de origem e licença                                                                                                                                               |
+| D-110 | WCAG 2.2 AA como alvo                                                | Exige teste automatizado e manual                                                                                                                                                  |
 
 ## Decisões pendentes
 
