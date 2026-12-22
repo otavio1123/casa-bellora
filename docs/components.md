@@ -13,14 +13,14 @@ Catálogo conceitual para a próxima fase. Um item nesta lista não exige que ca
 
 ## Fundação
 
-| Componente/conceito | Responsabilidade | Variações/estado |
-| --- | --- | --- |
-| `DesignTokens` | Cores, tipografia, espaçamento, largura, borda, sombra e movimento | claro, escuro e superfície fotográfica |
-| `Container` | Limitar largura e aplicar gutters fluidos | leitura, conteúdo, amplo, full-bleed |
-| `Stack`/`Cluster` | Padrões simples de espaçamento quando evitarem repetição | densidade e alinhamento limitados |
-| `VisuallyHidden` | Texto apenas para tecnologia assistiva | sem variantes |
-| `SkipLink` | Saltar para `main` | oculto até foco, foco visível |
-| `ResponsiveImage` | `picture`, dimensões, `srcset`, prioridade e alt | hero, conteúdo, decorativa |
+| Componente/conceito | Responsabilidade                                                   | Variações/estado                       |
+| ------------------- | ------------------------------------------------------------------ | -------------------------------------- |
+| `DesignTokens`      | Cores, tipografia, espaçamento, largura, borda, sombra e movimento | claro, escuro e superfície fotográfica |
+| `Container`         | Limitar largura e aplicar gutters fluidos                          | leitura, conteúdo, amplo, full-bleed   |
+| `Stack`/`Cluster`   | Padrões simples de espaçamento quando evitarem repetição           | densidade e alinhamento limitados      |
+| `VisuallyHidden`    | Texto apenas para tecnologia assistiva                             | sem variantes                          |
+| `SkipLink`          | Saltar para `main`                                                 | oculto até foco, foco visível          |
+| `ResponsiveImage`   | `picture`, dimensões, `srcset`, prioridade e alt                   | hero, conteúdo, decorativa             |
 
 Não criar wrappers de layout se classes e elementos semânticos forem mais claros no ponto de uso.
 
@@ -53,17 +53,17 @@ Não criar wrappers de layout se classes e elementos semânticos forem mais clar
 
 ## Primitivos de interface
 
-| Componente | Contrato conceitual | Estados mínimos |
-| --- | --- | --- |
-| `Button` | Ação com `button`; ícone opcional | primary, secondary, quiet; hover, focus, active, disabled |
-| `TextLink` | Navegação com link real | default, inverse, inline; visited quando útil |
-| `Icon` | Wrapper de Lucide para tamanho/traço consistentes | decorativo ou nomeado pelo texto adjacente |
-| `Badge` | Metadado curto, nunca único indicador | neutral e accent |
-| `Notice` | Informação demonstrativa ou alerta editorial | info, caution, success, error |
-| `Divider` | Separação visual sem ruído semântico | claro/escuro |
-| `Price` | Formatação BRL e rótulo opcional | card, dialog, destaque |
-| `SectionHeading` | Eyebrow, título, texto e ação opcional | alinhado à esquerda ou editorial central |
-| `PageIntro` | H1 e contexto único por rota | com/sem mídia; aviso opcional |
+| Componente       | Contrato conceitual                               | Estados mínimos                                           |
+| ---------------- | ------------------------------------------------- | --------------------------------------------------------- |
+| `Button`         | Ação com `button`; ícone opcional                 | primary, secondary, quiet; hover, focus, active, disabled |
+| `TextLink`       | Navegação com link real                           | default, inverse, inline; visited quando útil             |
+| `Icon`           | Wrapper de Lucide para tamanho/traço consistentes | decorativo ou nomeado pelo texto adjacente                |
+| `Badge`          | Metadado curto, nunca único indicador             | neutral e accent                                          |
+| `Notice`         | Informação demonstrativa ou alerta editorial      | info, caution, success, error                             |
+| `Divider`        | Separação visual sem ruído semântico              | claro/escuro                                              |
+| `Price`          | Formatação BRL e rótulo opcional                  | card, dialog, destaque                                    |
+| `SectionHeading` | Eyebrow, título, texto e ação opcional            | alinhado à esquerda ou editorial central                  |
+| `PageIntro`      | H1 e contexto único por rota                      | com/sem mídia; aviso opcional                             |
 
 `Button` não deve ser usado para navegação, e links não devem simular botões sem semântica de link.
 
@@ -114,14 +114,14 @@ Não criar wrappers de layout se classes e elementos semânticos forem mais clar
 
 ## Galeria e conteúdo editorial
 
-| Componente | Uso | Restrições |
-| --- | --- | --- |
-| `EditorialSplit` | Texto e imagem em composição assimétrica | ordem semântica fixa e empilhamento mobile |
-| `ManifestoBlock` | Frase curta de marca | não usar como heading artificial |
-| `PrincipleCard` | Tempo, Matéria, Presença | número, título e texto; sem interação |
-| `GalleryGrid` | Grupos A casa/O gesto/O prato | ordem de DOM acompanha leitura |
-| `ImageFigure` | Imagem, legenda e crédito | `figcaption` somente quando houver conteúdo real |
-| `FeaturedDishes` | Seleção da mesma fonte do menu | sem duplicar dados nem criar carrossel obrigatório |
+| Componente       | Uso                                      | Restrições                                         |
+| ---------------- | ---------------------------------------- | -------------------------------------------------- |
+| `EditorialSplit` | Texto e imagem em composição assimétrica | ordem semântica fixa e empilhamento mobile         |
+| `ManifestoBlock` | Frase curta de marca                     | não usar como heading artificial                   |
+| `PrincipleCard`  | Tempo, Matéria, Presença                 | número, título e texto; sem interação              |
+| `GalleryGrid`    | Grupos A casa/O gesto/O prato            | ordem de DOM acompanha leitura                     |
+| `ImageFigure`    | Imagem, legenda e crédito                | `figcaption` somente quando houver conteúdo real   |
+| `FeaturedDishes` | Seleção da mesma fonte do menu           | sem duplicar dados nem criar carrossel obrigatório |
 
 ## Formulários
 
@@ -166,29 +166,29 @@ Se o React Router e os headings não produzirem anúncio suficiente em navegaç�
 
 ## Ícones Lucide previstos
 
-| Ícone conceitual | Contexto | Texto necessário |
-| --- | --- | --- |
-| Menu / X | navegação mobile | “Abrir menu” / “Fechar menu” |
-| Search / X | busca e limpeza | label do campo / “Limpar busca” |
-| SlidersHorizontal | filtros | “Filtros” visível |
-| ArrowRight | links editoriais | decorativo ao lado do texto |
-| Calendar / Clock / Users | formulário | labels permanecem visíveis |
-| Check | confirmação simulada | heading e explicação textual |
-| Info | avisos demonstrativos | texto completo ao lado |
+| Ícone conceitual         | Contexto              | Texto necessário                |
+| ------------------------ | --------------------- | ------------------------------- |
+| Menu / X                 | navegação mobile      | “Abrir menu” / “Fechar menu”    |
+| Search / X               | busca e limpeza       | label do campo / “Limpar busca” |
+| SlidersHorizontal        | filtros               | “Filtros” visível               |
+| ArrowRight               | links editoriais      | decorativo ao lado do texto     |
+| Calendar / Clock / Users | formulário            | labels permanecem visíveis      |
+| Check                    | confirmação simulada  | heading e explicação textual    |
+| Info                     | avisos demonstrativos | texto completo ao lado          |
 
 Ícones devem ser importados individualmente. Nenhuma ação usa apenas um glifo sem nome acessível.
 
 ## Matriz de uso por página
 
-| Página | Componentes principais |
-| --- | --- |
-| Início | `PageIntro`/hero, `FeaturedDishes`, `EditorialSplit`, `GalleryGrid`, `Notice` |
-| História | `PageIntro`, `ManifestoBlock`, `PrincipleCard`, `ImageFigure` |
+| Página   | Componentes principais                                                                      |
+| -------- | ------------------------------------------------------------------------------------------- |
+| Início   | `PageIntro`/hero, `FeaturedDishes`, `EditorialSplit`, `GalleryGrid`, `Notice`               |
+| História | `PageIntro`, `ManifestoBlock`, `PrincipleCard`, `ImageFigure`                               |
 | Cardápio | `MenuSearch`, `CategoryFilter`, `ActiveFilters`, `DishCard`, `DishDialog`, `MenuEmptyState` |
-| Galeria | `PageIntro`, `GalleryGrid`, `ImageFigure` |
-| Reservas | `Notice`, `ReservationForm`, `FormField`, `ErrorSummary`, `SimulationConfirmation` |
-| Contato | `PageIntro`, `PrincipleCard`, `Notice` |
-| 404 | `NotFoundView`, `Button`/`TextLink`, `ResponsiveImage` |
+| Galeria  | `PageIntro`, `GalleryGrid`, `ImageFigure`                                                   |
+| Reservas | `Notice`, `ReservationForm`, `FormField`, `ErrorSummary`, `SimulationConfirmation`          |
+| Contato  | `PageIntro`, `PrincipleCard`, `Notice`                                                      |
+| 404      | `NotFoundView`, `Button`/`TextLink`, `ResponsiveImage`                                      |
 
 ## Critérios de pronto para componentes
 

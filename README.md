@@ -6,14 +6,24 @@ Site institucional e cardápio digital de um restaurante italiano **fictício**,
 
 ## Estado do projeto
 
-O projeto concluiu a documentação inicial e está na Fase 02: consolidação de decisões, conteúdo-base e planejamento visual. Ainda não há aplicação, dependências instaladas ou infraestrutura de publicação configurada.
+A Fase 03, fundação técnica, está implementada e validada localmente. O site tem as seis rotas, a 404, o cabeçalho, a navegação e o rodapé, ainda com conteúdo mínimo. As páginas completas começam na Fase 04.
 
 - Escopo do MVP: frontend estático/responsivo.
-- Implementação: aguardando aprovação.
 - Backend, banco de dados, autenticação, pagamentos, delivery e envio real de reservas: fora do escopo.
-- Stack autorizada: React, TypeScript estrito, Vite, Tailwind CSS, React Router, Lucide, ESLint, Prettier, Vitest e React Testing Library.
+- Stack: React, TypeScript estrito, Vite, Tailwind CSS, React Router, Lucide, ESLint, Prettier, Vitest e React Testing Library.
 - Hospedagem prevista: Vercel, sem deploy nesta fase.
-- Prerender estático: recomendado e aguardando validação/aprovação da integração P-004.
+- Prerender estático: React Router Framework Mode, sem servidor em runtime.
+
+## Como executar
+
+Requer Node.js 24.15 ou superior.
+
+```bash
+npm ci
+npm run dev
+```
+
+Antes de enviar mudanças, execute `npm run check`, que roda formatação, lint, tipos, testes e build. Os demais comandos estão em [testing.md](docs/testing.md).
 
 ## Documentação
 
@@ -43,7 +53,7 @@ O projeto concluiu a documentação inicial e está na Fase 02: consolidação d
 
 ## Próximo marco
 
-Após aprovação da Fase 02: validar P-004, P-009, P-014 a P-018 e P-022, selecionar os primeiros ativos licenciados e então iniciar a fundação técnica descrita no [roadmap](docs/roadmap.md).
+Fase 04: páginas de início, história e contato, conforme o [roadmap](docs/roadmap.md).
 
 ## Licença
 

@@ -6,11 +6,25 @@ O objetivo é reduzir risco nos fluxos importantes sem transformar um site de po
 
 - **Vitest:** aprovado como runner e cobertura de funções.
 - **React Testing Library:** aprovada para componentes e fluxos pela perspectiva do usuário.
-- **user-event:** dependência auxiliar recomendada para interações realistas.
-- **jest-dom:** dependência auxiliar recomendada para asserções de DOM acessíveis.
-- **axe-core ou vitest-axe:** recomendado, mas pendente em P-017.
+- **user-event:** aprovado para interações realistas.
+- **jest-dom:** aprovado para asserções de DOM acessíveis.
+- **axe-core:** aprovado em P-017 e usado diretamente por `app/test/axe.ts`. No jsdom ele não avalia contraste de cores, que exige conferência no navegador.
 - **Playwright:** opcional para smoke tests multirrota e navegação direta; só adicionar se o custo for justificado após os testes de integração.
 - **Lighthouse CI:** opcional no CI; inicialmente pode ser uma auditoria de release documentada para evitar instabilidade.
+
+## Como executar
+
+| Comando                | Verificação                                                         |
+| ---------------------- | ------------------------------------------------------------------- |
+| `npm run check`        | Todas as verificações abaixo, em sequência                          |
+| `npm run format:check` | Prettier                                                            |
+| `npm run lint`         | ESLint, sem warnings                                                |
+| `npm run typecheck`    | Tipos de rota e TypeScript                                          |
+| `npm run test`         | Vitest, Testing Library e axe                                       |
+| `npm run build`        | Build, prerender e `404.html`                                       |
+| `npm run start:static` | Serve o build em `http://127.0.0.1:4173` para testar rotas e status |
+
+A suíte da Fase 03 cobre abertura e fechamento do menu móvel, foco, navegação cliente, query string do cardápio e axe no cabeçalho e no esqueleto do cardápio.
 
 ## Camadas
 
@@ -61,18 +75,18 @@ O smoke test de hospedagem deve também confirmar resposta HTTP 200 nas seis rot
 
 ## Matriz por requisito
 
-| Requisito | Unitário | Integração | Manual/auditoria |
-| --- | --- | --- | --- |
-| RF-01 Navegação | — | menu, rota ativa, foco | teclado e leitor de tela |
-| RF-04 a RF-06 Cardápio | filtros e formato | pesquisa, filtros, detalhe | conteúdo e responsividade |
-| RF-07 Galeria | — | fallback de imagem, se houver | crop, alt, zoom e performance |
-| RF-08 Reserva | regras de validação | erro e sucesso local | painel de rede e linguagem |
-| RF-10 404 | metadados | recuperação | navegação direta no host |
-| RNF-01 Responsividade | — | — | viewports, zoom e browsers |
-| RNF-02 Acessibilidade | funções quando aplicável | axe + interação | checklist WCAG e leitor de tela |
-| RNF-03 Performance | — | — | Lighthouse e análise de bundle |
-| RNF-04 SEO | metadados | troca por rota | HTML/crawler e cartões sociais |
-| RNF-05 Segurança | validação | ausência de transporte | headers, dependências e storage |
+| Requisito              | Unitário                 | Integração                    | Manual/auditoria                |
+| ---------------------- | ------------------------ | ----------------------------- | ------------------------------- |
+| RF-01 Navegação        | —                        | menu, rota ativa, foco        | teclado e leitor de tela        |
+| RF-04 a RF-06 Cardápio | filtros e formato        | pesquisa, filtros, detalhe    | conteúdo e responsividade       |
+| RF-07 Galeria          | —                        | fallback de imagem, se houver | crop, alt, zoom e performance   |
+| RF-08 Reserva          | regras de validação      | erro e sucesso local          | painel de rede e linguagem      |
+| RF-10 404              | metadados                | recuperação                   | navegação direta no host        |
+| RNF-01 Responsividade  | —                        | —                             | viewports, zoom e browsers      |
+| RNF-02 Acessibilidade  | funções quando aplicável | axe + interação               | checklist WCAG e leitor de tela |
+| RNF-03 Performance     | —                        | —                             | Lighthouse e análise de bundle  |
+| RNF-04 SEO             | metadados                | troca por rota                | HTML/crawler e cartões sociais  |
+| RNF-05 Segurança       | validação                | ausência de transporte        | headers, dependências e storage |
 
 ## Checklist manual de acessibilidade
 
@@ -122,16 +136,17 @@ Não há meta percentual global nesta fase. Cobertura numérica pode incentivar 
 - bugs regressivos recebem teste quando reproduzíveis;
 - código inacessível ou puramente visual não é artificialmente exercitado por porcentagem.
 
-## Pipeline de CI proposto
+## Pipeline de CI
 
-Em pull requests e na branch principal:
+Configurado em `.github/workflows/ci.yml`; a primeira execução ocorrerá quando a branch for enviada em um pull request. Em pull requests e na branch principal:
 
 1. instalar pelo lockfile em versão Node fixada;
-2. lint;
-3. verificação de tipos;
-4. testes automatizados;
-5. build;
-6. smoke test opcional no artefato estático.
+2. formatação;
+3. lint;
+4. verificação de tipos;
+5. testes automatizados;
+6. build;
+7. smoke test opcional no artefato estático.
 
 O CI não deve fazer deploy de produção automaticamente até a política de publicação ser aprovada.
 
