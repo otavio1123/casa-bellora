@@ -12,16 +12,17 @@ Este documento diferencia instruções já aprovadas pelo briefing de recomenda�
 
 ## Decisões aprovadas
 
-| ID    | Decisão                                                                                | Motivo/impacto                                             |
-| ----- | -------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| D-001 | Casa Bellora é fictícia e deve ser identificada como tal                               | Evita engano e define o tom de todo o conteúdo             |
-| D-002 | MVP exclusivamente frontend                                                            | Proíbe backend, banco de dados e integrações transacionais |
-| D-003 | Não haverá autenticação, pagamentos, delivery ou reserva real                          | Mantém escopo e reduz risco de dados                       |
-| D-004 | Haverá sete experiências: início, história, cardápio, galeria, reservas, contato e 404 | Define mapa inicial de rotas                               |
-| D-005 | Referências serão usadas apenas para inspiração e estudo                               | Exige identidade própria e verificação de licenças         |
-| D-006 | Acessibilidade, teclado e movimento reduzido fazem parte do escopo                     | São critérios de pronto, não melhoria opcional             |
-| D-007 | Nenhuma implementação começa antes da aprovação desta fase                             | O repositório permanece apenas documental neste marco      |
-| D-008 | Não coletar dados pessoais reais nem criar presença comercial enganosa                 | Orienta formulário, contato, SEO e conteúdo                |
+| ID    | Decisão                                                                                | Motivo/impacto                                                                                   |
+| ----- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| D-001 | Casa Bellora é fictícia e deve ser identificada como tal                               | Evita engano e define o tom de todo o conteúdo                                                   |
+| D-002 | MVP exclusivamente frontend                                                            | Proíbe backend, banco de dados e integrações transacionais                                       |
+| D-003 | Não haverá autenticação, pagamentos, delivery ou reserva real                          | Mantém escopo e reduz risco de dados                                                             |
+| D-004 | Haverá sete experiências: início, história, cardápio, galeria, reservas, contato e 404 | Define mapa inicial de rotas                                                                     |
+| D-005 | Referências serão usadas apenas para inspiração e estudo                               | Exige identidade própria e verificação de licenças                                               |
+| D-006 | Acessibilidade, teclado e movimento reduzido fazem parte do escopo                     | São critérios de pronto, não melhoria opcional                                                   |
+| D-007 | Nenhuma implementação começa antes da aprovação desta fase                             | O repositório permanece apenas documental neste marco                                            |
+| D-008 | Não coletar dados pessoais reais nem criar presença comercial enganosa                 | Orienta formulário, contato, SEO e conteúdo                                                      |
+| D-009 | Página de privacidade e termos em `/politicas`                                         | Pedida pelo responsável em 22/12/2026; é a sétima página de conteúdo e segue `noindex` até P-020 |
 
 ### Consolidação autorizada em 22/12/2026
 

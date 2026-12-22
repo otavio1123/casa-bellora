@@ -18,3 +18,9 @@ export const navigationItems = [
   { href: "/galeria", label: "Galeria" },
   { href: "/contato", label: "Contato" },
 ] as const satisfies readonly NavigationItem[];
+
+export const footerItems = [
+  ...navigationItems,
+  { href: "/reservas", label: "Simular reserva" },
+  { href: "/politicas", label: "Privacidade e termos" },
+] as const satisfies readonly NavigationItem[];

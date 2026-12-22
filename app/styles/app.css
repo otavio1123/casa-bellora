@@ -24,17 +24,30 @@
   --color-brown-700: #563a29;
   --color-gold-500: #b9985c;
   --color-graphite-900: #242424;
+  --color-surface: #fffaf1;
+  --color-line: color-mix(in srgb, #563a29 28%, transparent);
+  --text-display: clamp(3.25rem, 8vw, 6.5rem);
+  --text-display--line-height: 0.95;
+  --text-display--font-weight: 600;
+  --text-title: clamp(2.375rem, 5vw, 4.25rem);
+  --text-title--line-height: 1.05;
+  --text-title--font-weight: 500;
+  --text-heading: clamp(1.625rem, 2.6vw, 2.25rem);
+  --text-heading--line-height: 1.25;
+  --text-heading--font-weight: 500;
+  --text-subheading: clamp(1.375rem, 2vw, 1.625rem);
+  --text-subheading--line-height: 1.2;
+  --text-subheading--font-weight: 600;
+  --spacing-section: clamp(4rem, 8vw, 8rem);
 }
 
 :root {
   --color-background: var(--color-cream-100);
-  --color-surface: #fffaf1;
   --color-text: var(--color-graphite-900);
   --color-text-inverse: var(--color-cream-100);
   --color-action: var(--color-olive-900);
-  --color-border: color-mix(in srgb, var(--color-brown-700) 28%, transparent);
+  --color-border: var(--color-line);
   --color-focus: #7a4f00;
-  --space-section: clamp(4rem, 8vw, 8rem);
   --content-reading: 72ch;
   --content-wide: 90rem;
   color-scheme: light;
@@ -67,6 +80,10 @@ a {
 
 /* Na camada components para que utilitários como hidden e lg:hidden prevaleçam. */
 @layer components {
+  main:focus {
+    outline: none;
+  }
+
   .skip-link {
     position: fixed;
     z-index: 100;
@@ -121,6 +138,83 @@ a {
     box-shadow: 0 1rem 2rem rgb(36 36 36 / 12%);
   }
 
+  .container-page {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 2rem);
+  }
+
+  .hero-copy {
+    align-self: center;
+    padding-block: 3.5rem;
+    padding-inline: clamp(1rem, 4vw, 2rem);
+  }
+
+  @media (width >= 64rem) {
+    /* Alinha o texto ao contêiner enquanto a fotografia chega à borda da tela. */
+    .hero-copy {
+      padding-left: max(2rem, calc((100vw - 80rem) / 2 + 2rem));
+      padding-right: 3rem;
+    }
+  }
+
+  .eyebrow {
+    color: var(--color-brown-700);
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+
+  .section-title {
+    max-width: 22ch;
+    color: var(--color-olive-900);
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 3.6vw, 3rem);
+    font-weight: 500;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+
+  .photo {
+    display: block;
+    overflow: hidden;
+  }
+
+  .photo-placeholder {
+    position: relative;
+    display: grid;
+    place-items: center;
+  }
+
+  .photo-placeholder-place {
+    background: linear-gradient(160deg, #35564a, var(--color-olive-900) 70%);
+    color: var(--color-gold-500);
+  }
+
+  .photo-placeholder-dish {
+    background: linear-gradient(160deg, #e9dfcd, #dccdb3);
+    color: var(--color-brown-700);
+  }
+
+  .text-link {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-olive-900);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--color-gold-500);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.4em;
+  }
+
+  .text-link:hover {
+    color: var(--color-brown-700);
+    text-decoration-color: currentColor;
+  }
+
+  .button-inverse,
   .button-primary,
   .button-secondary,
   .icon-button {
@@ -144,6 +238,17 @@ a {
 
   .button-primary:hover {
     background: var(--color-brown-700);
+  }
+
+  .button-inverse {
+    display: inline-flex;
+    background: var(--color-cream-100);
+    padding-inline: 1.25rem;
+    color: var(--color-olive-900);
+  }
+
+  .button-inverse:hover {
+    background: var(--color-surface);
   }
 
   .button-secondary {

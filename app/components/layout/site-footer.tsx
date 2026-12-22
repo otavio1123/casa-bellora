@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 
-import { navigationItems, siteContent } from "../../content/site";
+import { footerItems, siteContent } from "../../content/site";
 
 export function SiteFooter() {
   return (
@@ -11,8 +11,8 @@ export function SiteFooter() {
           <p className="mt-2 text-sm text-cream-100/80">{siteContent.slogan}</p>
         </div>
         <nav aria-label="Navegação do rodapé">
-          <ul className="grid gap-2">
-            {navigationItems.map((item) => (
+          <ul className="grid gap-x-8 gap-y-2 sm:grid-cols-2">
+            {footerItems.map((item) => (
               <li key={item.href}>
                 <Link className="footer-link" to={item.href}>
                   {item.label}

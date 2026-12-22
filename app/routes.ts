@@ -7,5 +7,6 @@ export default [
   route("galeria", "routes/gallery.tsx"),
   route("reservas", "routes/reservation.tsx"),
   route("contato", "routes/contact.tsx"),
+  route("politicas", "routes/policies.tsx"),
   route("*", "routes/not-found.tsx"),
 ] satisfies RouteConfig;

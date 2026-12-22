@@ -6,7 +6,7 @@ Site institucional e cardápio digital de um restaurante italiano **fictício**,
 
 ## Estado do projeto
 
-A Fase 03, fundação técnica, está implementada e validada localmente. O site tem as seis rotas, a 404, o cabeçalho, a navegação e o rodapé, ainda com conteúdo mínimo. As páginas completas começam na Fase 04.
+A Fase 04 está em andamento: início, história, contato, 404 e políticas estão implementadas, com espaços reservados para as fotografias. Cardápio, galeria e reservas ainda têm conteúdo mínimo.
 
 - Escopo do MVP: frontend estático/responsivo.
 - Backend, banco de dados, autenticação, pagamentos, delivery e envio real de reservas: fora do escopo.
@@ -53,7 +53,7 @@ Antes de enviar mudanças, execute `npm run check`, que roda formatação, lint,
 
 ## Próximo marco
 
-Fase 04: páginas de início, história e contato, conforme o [roadmap](docs/roadmap.md).
+Adicionar as fotografias da Fase 04 e iniciar a Fase 05, cardápio digital, conforme o [roadmap](docs/roadmap.md).
 
 ## Licença
 

@@ -123,6 +123,16 @@ O caráter fictício deve permanecer evidente durante toda a experiência.
 - Reservas, contato, preços e horários recebem aviso contextual.
 - Não há schema, mapa, review, contador ou chamada que sugira uma operação comercial real.
 
+### RF-12 — Privacidade e termos
+
+A página `/politicas` deve explicar o caráter fictício do projeto e o tratamento de dados.
+
+**Critérios de aceitação**
+
+- É alcançável pelo rodapé de todas as páginas.
+- Descreve somente o comportamento real do site; qualquer mudança em dados, cookies ou terceiros exige revisão do texto.
+- Não inventa empresa, responsável legal ou canal de contato.
+
 ## Requisitos não funcionais
 
 ### RNF-01 — Responsividade e compatibilidade

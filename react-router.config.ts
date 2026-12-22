@@ -10,6 +10,7 @@ const prerenderedRoutes = [
   "/galeria",
   "/reservas",
   "/contato",
+  "/politicas",
   "/__not-found",
 ] as const;
 

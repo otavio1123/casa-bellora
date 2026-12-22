@@ -34,6 +34,7 @@ Rotas previstas:
 | `/galeria`    | Galeria e ambiente      | Imagens responsivas com descrições úteis                  |
 | `/reservas`   | Reservas demonstrativas | Formulário local, validação e confirmação simulada        |
 | `/contato`    | Contato/sobre o projeto | Explicação do case, sem canais ou localização inventados  |
+| `/politicas`  | Privacidade e termos    | Caráter fictício, dados e uso do conteúdo                 |
 | `*`           | 404                     | Recuperação clara e retorno à navegação                   |
 
 ## Fora do escopo

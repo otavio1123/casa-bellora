@@ -39,6 +39,10 @@ Direção para produzir ou selecionar imagens próprias, geradas por IA ou licen
 
 As oito imagens de pratos não implicam fotografar os 24 itens. Cards sem foto podem usar composição tipográfica consistente; repetir imagens entre pratos é proibido porque induz interpretação errada.
 
+## Como adicionar ao site
+
+Salve o arquivo em `app/assets/photos` com o ID como nome, por exemplo `F-01.jpg`. O componente `Photo` troca o espaço reservado pela imagem automaticamente. A fase atual usa F-01 a F-07, F-09, F-10, F-14, F-17 e F-20.
+
 ## Planejamento de crops
 
 - Capturar ou gerar cada essencial com margem de 15–20% ao redor do assunto.
