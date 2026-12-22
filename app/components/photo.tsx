@@ -12,9 +12,7 @@ const sources = new Map(
 
 interface PhotoProps {
   id: PhotoId;
-  /** Proporção e posicionamento; a proporção reserva o espaço antes do carregamento. */
   className: string;
-  /** Somente para a imagem principal do primeiro viewport. */
   priority?: boolean;
 }
 

@@ -10,7 +10,6 @@ export function SiteLayout({ children }: { children: ReactNode }) {
   const { pathname } = useLocation();
   const previousPathname = useRef(pathname);
 
-  // Na navegação cliente, leva o foco ao conteúdo novo; filtros na query não movem o foco.
   useEffect(() => {
     if (previousPathname.current === pathname) return;
     previousPathname.current = pathname;

@@ -7,7 +7,6 @@ interface RouteScaffoldProps {
   children?: React.ReactNode;
 }
 
-/** Estrutura mínima das páginas ainda não implementadas. */
 export function RouteScaffold({ children, ...intro }: RouteScaffoldProps) {
   return (
     <>

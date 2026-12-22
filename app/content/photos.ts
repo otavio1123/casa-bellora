@@ -1,4 +1,3 @@
-/** IDs e enquadramentos definidos em docs/photography.md. */
 export const photos = {
   "F-01": { kind: "place", alt: "Mesa posta com linho claro e taças sob luz quente." },
   "F-02": { kind: "place", alt: "Mãos abrem uma faixa de massa fresca sobre a bancada." },

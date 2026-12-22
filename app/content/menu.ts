@@ -21,7 +21,6 @@ export interface MenuItem {
   photoId?: PhotoId;
 }
 
-/** Cardápio fictício. Textos e preços seguem docs/content.md. */
 export const menuItems: readonly MenuItem[] = [
   {
     id: "focaccia-bellora",
