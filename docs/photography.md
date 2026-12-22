@@ -14,28 +14,28 @@ Direção para produzir ou selecionar imagens próprias, geradas por IA ou licen
 
 ## Lista de imagens
 
-| ID | Finalidade/rota | Proporção principal | Descrição visual | Prioridade |
-| --- | --- | --- | --- | --- |
-| F-01 | Hero da home | 16:10 desktop; crop 4:5 mobile | Mesa longa posta ao entardecer, linho creme, madeira escura, taças e luz lateral; área negativa à esquerda para texto | Essencial |
-| F-02 | Manifesto da home | 4:5 | Mãos abrindo massa fresca sobre bancada de pedra, farinha sutil e luz quente | Alta |
-| F-03 | Ambiente/home e galeria | 3:2 | Sala conceitual ampla com verde oliva, madeira e latão, sem placa, endereço ou clientes identificáveis | Essencial |
-| F-04 | Detalhe de ambiente | 1:1 | Encontro de linho, talher, cerâmica e ramo de oliveira | Média |
-| F-05 | Hero da história | 16:9; crop 3:2 | Bancada de preparo com massa, rolo e ingredientes, composição silenciosa | Alta |
-| F-06 | História/Matéria | 4:3 | Ingredientes vistos de cima: tomates, ervas, farinha, limão e azeite sem rótulo | Média |
-| F-07 | História/Presença | 4:5 | Gesto de servir um prato à mesa, enquadramento sem rosto | Média |
-| F-08 | Card focaccia | 4:5 | Focaccia dourada em cerâmica artesanal, alecrim e azeite | Alta |
-| F-09 | Card burrata | 4:5 | Burrata ao centro, uvas assadas e pistache, fundo creme | Alta |
-| F-10 | Card tagliatelle | 4:5 | Ninho de tagliatelle com ragù bianco, parmesão e sombras suaves | Essencial |
-| F-11 | Card agnolotti | 4:5 | Agnolotti regulares, manteiga de sálvia e avelãs, vista três quartos | Média |
-| F-12 | Card robalo | 4:5 | Filé de robalo dourado, funcho e molho cítrico, prato oliva escuro | Alta |
-| F-13 | Card melanzana | 4:5 | Berinjela tostada, tomate e creme de castanhas, textura evidente | Alta |
-| F-14 | Card tiramisù | 4:5 | Porção de tiramisù com cacau peneirado, luz baixa e fundo de madeira | Alta |
-| F-15 | Card bebida | 4:5 | Spritz de bergamota com reflexos dourados; sem marca de bebida visível | Média |
-| F-16 | Galeria/A casa | 3:2 | Entrada interna ou arco arquitetônico sem fachada, número ou localização reconhecível | Média |
-| F-17 | Galeria/A mesa | 3:2 | Mesa para quatro antes do serviço, cadeiras vazias e luz de janela | Alta |
-| F-18 | Galeria/O fogo | 16:9 | Chama e frigideira em cozinha, movimento controlado, sem logotipos | Média |
-| F-19 | Social share | 1200 × 630 | Derivação autoral de F-01 ou F-03 com marca e “projeto conceitual” em área segura | Essencial |
-| F-20 | Página 404 | 1:1 | Prato vazio com um ramo de alecrim e guardanapo dobrado, tom leve e elegante | Baixa |
+| ID   | Finalidade/rota         | Proporção principal            | Descrição visual                                                                                                      | Prioridade |
+| ---- | ----------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------- | ---------- |
+| F-01 | Hero da home            | 16:10 desktop; crop 4:5 mobile | Mesa longa posta ao entardecer, linho creme, madeira escura, taças e luz lateral; área negativa à esquerda para texto | Essencial  |
+| F-02 | Manifesto da home       | 4:5                            | Mãos abrindo massa fresca sobre bancada de pedra, farinha sutil e luz quente                                          | Alta       |
+| F-03 | Ambiente/home e galeria | 3:2                            | Sala conceitual ampla com verde oliva, madeira e latão, sem placa, endereço ou clientes identificáveis                | Essencial  |
+| F-04 | Detalhe de ambiente     | 1:1                            | Encontro de linho, talher, cerâmica e ramo de oliveira                                                                | Média      |
+| F-05 | Hero da história        | 16:9; crop 3:2                 | Bancada de preparo com massa, rolo e ingredientes, composição silenciosa                                              | Alta       |
+| F-06 | História/Matéria        | 4:3                            | Ingredientes vistos de cima: tomates, ervas, farinha, limão e azeite sem rótulo                                       | Média      |
+| F-07 | História/Presença       | 4:5                            | Gesto de servir um prato à mesa, enquadramento sem rosto                                                              | Média      |
+| F-08 | Card focaccia           | 4:5                            | Focaccia dourada em cerâmica artesanal, alecrim e azeite                                                              | Alta       |
+| F-09 | Card burrata            | 4:5                            | Burrata ao centro, uvas assadas e pistache, fundo creme                                                               | Alta       |
+| F-10 | Card tagliatelle        | 4:5                            | Ninho de tagliatelle com ragù bianco, parmesão e sombras suaves                                                       | Essencial  |
+| F-11 | Card agnolotti          | 4:5                            | Agnolotti regulares, manteiga de sálvia e avelãs, vista três quartos                                                  | Média      |
+| F-12 | Card robalo             | 4:5                            | Filé de robalo dourado, funcho e molho cítrico, prato oliva escuro                                                    | Alta       |
+| F-13 | Card melanzana          | 4:5                            | Berinjela tostada, tomate e creme de castanhas, textura evidente                                                      | Alta       |
+| F-14 | Card tiramisù           | 4:5                            | Porção de tiramisù com cacau peneirado, luz baixa e fundo de madeira                                                  | Alta       |
+| F-15 | Card bebida             | 4:5                            | Spritz de bergamota com reflexos dourados; sem marca de bebida visível                                                | Média      |
+| F-16 | Galeria/A casa          | 3:2                            | Entrada interna ou arco arquitetônico sem fachada, número ou localização reconhecível                                 | Média      |
+| F-17 | Galeria/A mesa          | 3:2                            | Mesa para quatro antes do serviço, cadeiras vazias e luz de janela                                                    | Alta       |
+| F-18 | Galeria/O fogo          | 16:9                           | Chama e frigideira em cozinha, movimento controlado, sem logotipos                                                    | Média      |
+| F-19 | Social share            | 1200 × 630                     | Derivação autoral de F-01 ou F-03 com marca e “projeto conceitual” em área segura                                     | Essencial  |
+| F-20 | Página 404              | 1:1                            | Prato vazio com um ramo de alecrim e guardanapo dobrado, tom leve e elegante                                          | Baixa      |
 
 As oito imagens de pratos não implicam fotografar os 24 itens. Cards sem foto podem usar composição tipográfica consistente; repetir imagens entre pratos é proibido porque induz interpretação errada.
 

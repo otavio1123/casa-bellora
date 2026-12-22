@@ -8,19 +8,19 @@ SEO aqui serve para apresentar corretamente um case de portfólio, não para pos
 - Não usar `LocalBusiness`, `Restaurant`, avaliações, coordenadas, horários comerciais, faixa de preço ou endereço em dados estruturados.
 - Não competir por buscas locais nem publicar páginas que simulem bairros, unidades ou reservas reais.
 - Escrever metadados únicos, úteis e coerentes com a página.
-- Gerar HTML significativo no build para cada rota conhecida; a integração recomendada permanece em P-004 até validação.
+- Gerar HTML significativo no build para cada rota conhecida; a integração foi aprovada em P-004 e validada localmente.
 
 ## Mapa de indexação proposto
 
-| Rota | Indexação | Foco | Observação |
-| --- | --- | --- | --- |
-| `/` | `index,follow` | Case conceitual Casa Bellora | Explicitar natureza fictícia |
-| `/historia` | `index,follow` | Narrativa e direção de marca | Marcar história como criada para o projeto |
-| `/cardapio` | `index,follow` | Demonstração de cardápio digital | Preços e pratos demonstrativos |
-| `/galeria` | `index,follow` | Direção visual e ambiente conceitual | Créditos/licenças quando exigidos |
-| `/reservas` | `noindex,follow` proposto | Demonstração do formulário | Evitar resultado que pareça reserva real |
-| `/contato` | `noindex,follow` proposto | Explicação do case | Sem dados comerciais reais |
-| 404 | `noindex,nofollow` | Recuperação | Status HTTP real depende do host/estratégia |
+| Rota        | Indexação                 | Foco                                 | Observação                                  |
+| ----------- | ------------------------- | ------------------------------------ | ------------------------------------------- |
+| `/`         | `index,follow`            | Case conceitual Casa Bellora         | Explicitar natureza fictícia                |
+| `/historia` | `index,follow`            | Narrativa e direção de marca         | Marcar história como criada para o projeto  |
+| `/cardapio` | `index,follow`            | Demonstração de cardápio digital     | Preços e pratos demonstrativos              |
+| `/galeria`  | `index,follow`            | Direção visual e ambiente conceitual | Créditos/licenças quando exigidos           |
+| `/reservas` | `noindex,follow` proposto | Demonstração do formulário           | Evitar resultado que pareça reserva real    |
+| `/contato`  | `noindex,follow` proposto | Explicação do case                   | Sem dados comerciais reais                  |
+| 404         | `noindex,nofollow`        | Recuperação                          | Status HTTP real depende do host/estratégia |
 
 Indexar cardápio e galeria é uma proposta; se o site for apresentado apenas como demo privada, todo o projeto pode receber `noindex`. A decisão deve acompanhar o ambiente e a URL final.
 
@@ -40,15 +40,15 @@ Não usar `keywords` meta, textos escondidos ou repetição artificial de termos
 
 ## Metadados individuais propostos
 
-| Rota | Título preliminar | Descrição preliminar | Imagem social |
-| --- | --- | --- | --- |
-| `/` | Casa Bellora — Restaurante italiano fictício | Conheça Casa Bellora, um projeto conceitual de restaurante italiano com narrativa editorial e cardápio digital. | F-19 principal |
-| `/historia` | História conceitual — Casa Bellora | Uma casa italiana imaginada ao redor do tempo, da matéria e da mesa. Projeto fictício de portfólio. | Derivação de F-05 |
-| `/cardapio` | Cardápio demonstrativo — Casa Bellora | Explore 24 pratos e bebidas fictícios por categoria, busca e ingredientes, com preços demonstrativos em BRL. | Derivação de F-10 |
-| `/galeria` | Galeria conceitual — Casa Bellora | Um ensaio visual fictício sobre ambiente, preparo e gastronomia italiana contemporânea. | Derivação de F-03 |
-| `/reservas` | Simulação de reserva — Casa Bellora | Teste um formulário local de reserva demonstrativa. Nenhum dado é enviado ou armazenado. | F-19 sem chamada comercial |
-| `/contato` | Sobre este projeto — Casa Bellora | Saiba como o conceito Casa Bellora explora design editorial, acessibilidade e desenvolvimento frontend. | F-19 sem chamada comercial |
-| 404 | Página não encontrada — Casa Bellora | Esta página não faz parte do projeto conceitual Casa Bellora. | Sem Open Graph específico ou F-20 |
+| Rota        | Título preliminar                            | Descrição preliminar                                                                                            | Imagem social                     |
+| ----------- | -------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| `/`         | Casa Bellora — Restaurante italiano fictício | Conheça Casa Bellora, um projeto conceitual de restaurante italiano com narrativa editorial e cardápio digital. | F-19 principal                    |
+| `/historia` | História conceitual — Casa Bellora           | Uma casa italiana imaginada ao redor do tempo, da matéria e da mesa. Projeto fictício de portfólio.             | Derivação de F-05                 |
+| `/cardapio` | Cardápio demonstrativo — Casa Bellora        | Explore 24 pratos e bebidas fictícios por categoria, busca e ingredientes, com preços demonstrativos em BRL.    | Derivação de F-10                 |
+| `/galeria`  | Galeria conceitual — Casa Bellora            | Um ensaio visual fictício sobre ambiente, preparo e gastronomia italiana contemporânea.                         | Derivação de F-03                 |
+| `/reservas` | Simulação de reserva — Casa Bellora          | Teste um formulário local de reserva demonstrativa. Nenhum dado é enviado ou armazenado.                        | F-19 sem chamada comercial        |
+| `/contato`  | Sobre este projeto — Casa Bellora            | Saiba como o conceito Casa Bellora explora design editorial, acessibilidade e desenvolvimento frontend.         | F-19 sem chamada comercial        |
+| 404         | Página não encontrada — Casa Bellora         | Esta página não faz parte do projeto conceitual Casa Bellora.                                                   | Sem Open Graph específico ou F-20 |
 
 Descrições finais dependem da aprovação de P-018. Canonical depende do domínio de P-019. Reserva, contato e 404 seguem a política de indexação proposta, independentemente de terem HTML prerenderizado.
 
@@ -102,7 +102,7 @@ Dados estruturados devem corresponder ao conteúdo visível. Não usar `Review`,
 
 ## Estratégia recomendada de prerender e status HTTP
 
-Recomendação P-004: React Router Framework Mode com `ssr: false` e prerender explícito das seis rotas. A documentação oficial informa que esse modo gera HTML estático no build e pode produzir fallback SPA; para Casa Bellora, o fallback não deve receber um rewrite catch-all na Vercel, pois isso mascararia URLs inválidas com HTTP 200.
+Decisão P-004: React Router Framework Mode com `ssr: false` e prerender explícito das seis rotas. A documentação oficial informa que esse modo gera HTML estático no build e pode produzir fallback SPA; para Casa Bellora, o fallback não deve receber um rewrite catch-all na Vercel, pois isso mascararia URLs inválidas com HTTP 200.
 
 Plano de hospedagem:
 

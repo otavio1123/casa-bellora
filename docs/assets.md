@@ -1,10 +1,10 @@
 # Ativos, origem e licenças
 
-As famílias tipográficas foram selecionadas e tiveram suas licenças verificadas; os arquivos ainda não foram baixados. Fotografias e demais ativos visuais continuam sem seleção. Este documento define o processo obrigatório e será o inventário de cada recurso publicado.
+As famílias tipográficas foram selecionadas e tiveram suas licenças verificadas; os arquivos estão em `app/assets/fonts`, com as licenças em `app/assets/fonts/licenses`. Fotografias e demais ativos visuais continuam sem seleção. Este documento define o processo obrigatório e será o inventário de cada recurso publicado.
 
 ## Regra de entrada
 
-Um ativo só pode entrar em `public/` ou `src/assets/` quando houver:
+Um ativo só pode entrar em `public/` ou `app/assets/` quando houver:
 
 1. fonte original confiável;
 2. autor/titular identificado quando disponível;
@@ -20,11 +20,11 @@ Disponibilidade para download, presença em busca de imagens, publicação em re
 
 Preencher uma linha por ativo ou família com a mesma licença. Não aprovar com campos essenciais vazios.
 
-| ID | Arquivo(s) | Tipo | Autor/fonte | URL/prova | Licença/termos | Atribuição | Alterações | Estado |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FONT-001 | Arquivo WOFF2 ainda não adicionado | Fonte editorial | The Cormorant Project Authors | [Google Fonts/OFL](https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/OFL.txt) | SIL OFL 1.1 | Preservar copyright e licença junto da distribuição | Subset/conversão somente se necessária e permitida | Licença verificada |
-| FONT-002 | Arquivo WOFF2 ainda não adicionado | Fonte de interface | The Inter Project Authors | [Inter/LICENSE](https://github.com/rsms/inter/blob/master/LICENSE.txt) | SIL OFL 1.1 | Preservar copyright e licença junto da distribuição | Subset/conversão somente se necessária e permitida | Licença verificada |
-| PHOTO-000 | Nenhum selecionado | Fotografia | — | Ver [photography.md](photography.md) | A definir por ativo | A definir | A definir | Pendente |
+| ID        | Arquivo(s)                                        | Tipo               | Autor/fonte                   | URL/prova                                                                                   | Licença/termos      | Atribuição                                          | Alterações                                         | Estado             |
+| --------- | ------------------------------------------------- | ------------------ | ----------------------------- | ------------------------------------------------------------------------------------------- | ------------------- | --------------------------------------------------- | -------------------------------------------------- | ------------------ |
+| FONT-001  | `app/assets/fonts/cormorant-garamond-latin.woff2` | Fonte editorial    | The Cormorant Project Authors | [Google Fonts/OFL](https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/OFL.txt) | SIL OFL 1.1         | Preservar copyright e licença junto da distribuição | Subset/conversão somente se necessária e permitida | Licença verificada |
+| FONT-002  | `app/assets/fonts/inter-latin.woff2`              | Fonte de interface | The Inter Project Authors     | [Inter/LICENSE](https://github.com/rsms/inter/blob/master/LICENSE.txt)                      | SIL OFL 1.1         | Preservar copyright e licença junto da distribuição | Subset/conversão somente se necessária e permitida | Licença verificada |
+| PHOTO-000 | Nenhum selecionado                                | Fotografia         | —                             | Ver [photography.md](photography.md)                                                        | A definir por ativo | A definir                                           | A definir                                          | Pendente           |
 
 Estados: `pendente`, `candidato`, `licença verificada`, `aprovado`, `substituir`, `removido`.
 
@@ -67,10 +67,10 @@ Fontes sob SIL Open Font License costumam permitir self-hosting e modificação 
 
 ### Famílias aprovadas
 
-| Papel | Família | Licença verificada | Uso planejado |
-| --- | --- | --- | --- |
-| Editorial serifada | Cormorant Garamond | SIL OFL 1.1 | H1–H3, manifesto e números editoriais; pesos 500/600 candidatos |
-| Interface sans | Inter | SIL OFL 1.1 | Corpo, navegação, filtros, formulários e preços; pesos 400/500/600 candidatos |
+| Papel              | Família            | Licença verificada | Uso planejado                                                                 |
+| ------------------ | ------------------ | ------------------ | ----------------------------------------------------------------------------- |
+| Editorial serifada | Cormorant Garamond | SIL OFL 1.1        | H1–H3, manifesto e números editoriais; pesos 500/600 candidatos               |
+| Interface sans     | Inter              | SIL OFL 1.1        | Corpo, navegação, filtros, formulários e preços; pesos 400/500/600 candidatos |
 
 A verificação de licença foi concluída em 22/12/2026 nos repositórios oficiais vinculados no inventário. A aprovação não autoriza baixar arquivos de agregadores: a implementação deve obter os binários de fonte oficial, confirmar que o arquivo específico está coberto pela licença e incluir o texto OFL/copyright. Os pesos finais dependem de teste de legibilidade e orçamento.
 

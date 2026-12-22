@@ -20,7 +20,7 @@ Fases pequenas, demonstráveis e dependentes de aprovação. Cada fase termina c
 
 ## Fase 02 — Decisões, conteúdo-base e planejamento visual
 
-**Estado:** documentação produzida; aguardando aprovação editorial e técnica.
+**Estado:** concluída em 22/12/2026; slogan, história e cardápio aprovados provisoriamente.
 
 **Objetivo:** remover ambiguidades antes de gerar código.
 
@@ -43,6 +43,8 @@ Fases pequenas, demonstráveis e dependentes de aprovação. Cada fase termina c
 
 ## Fase 03 — Fundação técnica
 
+**Estado:** implementada e validada localmente em 22/12/2026; aguardando aprovação do responsável.
+
 **Objetivo:** criar o mínimo executável após aprovação.
 
 **Entregas**
@@ -51,7 +53,7 @@ Fases pequenas, demonstráveis e dependentes de aprovação. Cada fase termina c
 - Configurar Tailwind, ESLint, Prettier, Vitest, React Testing Library e scripts.
 - Implementar tokens, estilos globais, layout, rotas, 404 e skip link.
 - Executar o spike de prerender e `404.html` antes das páginas completas.
-- Configurar CI sem deploy apenas se P-015 for aprovada.
+- Configurar CI sem deploy (P-015).
 
 **Saída validável**
 

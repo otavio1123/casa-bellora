@@ -4,17 +4,17 @@ Embora o MVP seja estático, ainda existem riscos de cadeia de dependências, co
 
 ## Modelo de ameaça proporcional
 
-| Risco | Cenário | Controle proposto |
-| --- | --- | --- |
-| Coleta acidental | Formulário ou analytics envia nome/observação | Sem endpoint, sem SDK de analytics no início, teste de rede |
-| Persistência indevida | Valores ficam em storage ou URL | Estado apenas em memória; não serializar formulário |
-| Supply chain | Pacote comprometido ou desatualizado | Poucas dependências, lockfile, CI e revisão de atualizações |
-| XSS | Conteúdo futuro inserido como HTML | React escaping, proibir `dangerouslySetInnerHTML`, conteúdo local tipado |
-| Link malicioso | URL externa sem controle | Lista explícita, revisão e `rel="noopener noreferrer"` quando aplicável |
-| Clickjacking | Site embutido em contexto enganoso | CSP `frame-ancestors 'none'` ou `X-Frame-Options: DENY` |
-| Vazamento de segredo | Chave incluída em variável Vite | Não usar segredo no frontend; revisar bundle e repositório |
-| Dependência remota | Fontes/imagens/scripts rastreiam visitante | Self-host de ativos licenciados; evitar terceiros em runtime |
-| Confusão comercial | Conteúdo sugere restaurante real | Avisos persistentes e ausência de endereço/mapa/schema comercial |
+| Risco                 | Cenário                                       | Controle proposto                                                        |
+| --------------------- | --------------------------------------------- | ------------------------------------------------------------------------ |
+| Coleta acidental      | Formulário ou analytics envia nome/observação | Sem endpoint, sem SDK de analytics no início, teste de rede              |
+| Persistência indevida | Valores ficam em storage ou URL               | Estado apenas em memória; não serializar formulário                      |
+| Supply chain          | Pacote comprometido ou desatualizado          | Poucas dependências, lockfile, CI e revisão de atualizações              |
+| XSS                   | Conteúdo futuro inserido como HTML            | React escaping, proibir `dangerouslySetInnerHTML`, conteúdo local tipado |
+| Link malicioso        | URL externa sem controle                      | Lista explícita, revisão e `rel="noopener noreferrer"` quando aplicável  |
+| Clickjacking          | Site embutido em contexto enganoso            | CSP `frame-ancestors 'none'` ou `X-Frame-Options: DENY`                  |
+| Vazamento de segredo  | Chave incluída em variável Vite               | Não usar segredo no frontend; revisar bundle e repositório               |
+| Dependência remota    | Fontes/imagens/scripts rastreiam visitante    | Self-host de ativos licenciados; evitar terceiros em runtime             |
+| Confusão comercial    | Conteúdo sugere restaurante real              | Avisos persistentes e ausência de endereço/mapa/schema comercial         |
 
 ## Formulário de reserva
 
@@ -61,6 +61,7 @@ Cross-Origin-Opener-Policy: same-origin
 Observações:
 
 - `frame-ancestors` é preferível ao `X-Frame-Options`, mantido por compatibilidade.
+- O build atual contém scripts inline do React Router. `script-src 'self'` sozinho os bloquearia e impediria a hidratação; definir hashes ou outra solução antes da publicação, na Fase 07.
 - CSP precisa ser validada com o build; ferramentas que injetem estilo inline podem exigir nonce/hash ou mudança de configuração.
 - HSTS só deve ser configurado no domínio HTTPS definitivo, com análise do impacto e pelo provedor adequado.
 - `connect-src 'self'` não autoriza criar endpoints; apenas limita conexões caso existam.

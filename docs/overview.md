@@ -15,26 +15,26 @@ Casa Bellora — Ristorante Italiano é uma experiência web fictícia para demo
 
 ## Públicos e necessidades
 
-| Público | Necessidade principal | Resposta do produto |
-| --- | --- | --- |
-| Potencial cliente | Avaliar qualidade visual e maturidade técnica | Experiência polida, responsiva e transparente |
-| Visitante demonstrativo | Conhecer proposta, ambiente e pratos | Navegação clara, galeria e cardápio pesquisável |
-| Recrutador ou equipe técnica | Entender decisões e qualidade de execução | Arquitetura simples, testes e documentação |
-| Pessoa com deficiência | Consumir e operar o conteúdo sem barreiras | Semântica, teclado, contraste, alternativas textuais e movimento reduzido |
+| Público                      | Necessidade principal                         | Resposta do produto                                                       |
+| ---------------------------- | --------------------------------------------- | ------------------------------------------------------------------------- |
+| Potencial cliente            | Avaliar qualidade visual e maturidade técnica | Experiência polida, responsiva e transparente                             |
+| Visitante demonstrativo      | Conhecer proposta, ambiente e pratos          | Navegação clara, galeria e cardápio pesquisável                           |
+| Recrutador ou equipe técnica | Entender decisões e qualidade de execução     | Arquitetura simples, testes e documentação                                |
+| Pessoa com deficiência       | Consumir e operar o conteúdo sem barreiras    | Semântica, teclado, contraste, alternativas textuais e movimento reduzido |
 
 ## Escopo do MVP
 
 Rotas previstas:
 
-| Rota proposta | Página | Resultado esperado |
-| --- | --- | --- |
-| `/` | Início | Posicionamento, destaques, ambiente e chamadas principais |
-| `/historia` | Nossa história | Narrativa fictícia explicitamente identificada |
-| `/cardapio` | Cardápio digital | Categorias, busca, filtros e detalhes de pratos |
-| `/galeria` | Galeria e ambiente | Imagens responsivas com descrições úteis |
-| `/reservas` | Reservas demonstrativas | Formulário local, validação e confirmação simulada |
-| `/contato` | Contato/sobre o projeto | Explicação do case, sem canais ou localização inventados |
-| `*` | 404 | Recuperação clara e retorno à navegação |
+| Rota proposta | Página                  | Resultado esperado                                        |
+| ------------- | ----------------------- | --------------------------------------------------------- |
+| `/`           | Início                  | Posicionamento, destaques, ambiente e chamadas principais |
+| `/historia`   | Nossa história          | Narrativa fictícia explicitamente identificada            |
+| `/cardapio`   | Cardápio digital        | Categorias, busca, filtros e detalhes de pratos           |
+| `/galeria`    | Galeria e ambiente      | Imagens responsivas com descrições úteis                  |
+| `/reservas`   | Reservas demonstrativas | Formulário local, validação e confirmação simulada        |
+| `/contato`    | Contato/sobre o projeto | Explicação do case, sem canais ou localização inventados  |
+| `*`           | 404                     | Recuperação clara e retorno à navegação                   |
 
 ## Fora do escopo
 
@@ -65,7 +65,7 @@ O nome, a história, os pratos e os dados operacionais serão criações origina
 - Moeda aprovada: real brasileiro, com preços marcados como demonstrativos.
 - O conteúdo é planejado como local e versionado; a modelagem em módulos tipados permanece como proposta D-103.
 - A hospedagem prevista é a Vercel.
-- A estratégia recomendada é prerender estático sem servidor em runtime; a integração específica permanece em P-004.
+- A estratégia recomendada é prerender estático sem servidor em runtime; a integração foi aprovada em P-004 e validada localmente.
 - Implementação só começa após aprovação desta fase e das decisões bloqueadoras.
 
 ## Relações com outros documentos

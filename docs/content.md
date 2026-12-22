@@ -15,13 +15,13 @@ Alternativas para comparação, não aprovadas:
 
 ### Personalidade
 
-| Traço | Como aparece | O que evitar |
-| --- | --- | --- |
-| Acolhedora | Convites gentis, ritmo calmo e proximidade | Intimidade forçada ou excesso de diminutivos |
-| Sensorial | Texturas, aromas, luz e gestos concretos | Adjetivos vazios e hipérboles |
-| Precisa | Frases curtas, ingredientes claros e hierarquia | Jargão gastronômico sem função |
-| Contemporânea | Tradição reinterpretada com leveza | Caricaturas de italianidade |
-| Contemplativa | Espaço para pausa e leitura | Lentidão que prejudique a tarefa |
+| Traço         | Como aparece                                    | O que evitar                                 |
+| ------------- | ----------------------------------------------- | -------------------------------------------- |
+| Acolhedora    | Convites gentis, ritmo calmo e proximidade      | Intimidade forçada ou excesso de diminutivos |
+| Sensorial     | Texturas, aromas, luz e gestos concretos        | Adjetivos vazios e hipérboles                |
+| Precisa       | Frases curtas, ingredientes claros e hierarquia | Jargão gastronômico sem função               |
+| Contemporânea | Tradição reinterpretada com leveza              | Caricaturas de italianidade                  |
+| Contemplativa | Espaço para pausa e leitura                     | Lentidão que prejudique a tarefa             |
 
 ### Tom de voz
 
@@ -59,16 +59,16 @@ Fogo baixo. Massa aberta à mão. Luz que atravessa a taça. A mesa como lugar d
 
 ## Mensagens essenciais
 
-| Contexto | Texto-base |
-| --- | --- |
-| Aviso global | Projeto conceitual de um restaurante fictício. Nenhuma reserva ou atendimento é realizado. |
-| Preços | Cardápio e preços demonstrativos, criados para fins de portfólio. |
-| Reserva | Esta é uma simulação local. Os dados preenchidos não serão enviados, armazenados ou usados para contato. |
-| Contato | Casa Bellora não possui endereço, telefone ou atendimento comercial. |
-| Galeria | Imagens ilustrativas próprias, licenciadas ou geradas por IA, conforme o inventário do projeto. |
-| Alergênicos | Ingredientes são demonstrativos. Em um restaurante real, confirme alergênicos e risco de contaminação diretamente com a equipe responsável. |
-| Resultado vazio | Nenhum prato combina com estes critérios. Limpe os filtros ou tente outra busca. |
-| 404 | Esta mesa não foi encontrada. Volte ao início ou explore o cardápio demonstrativo. |
+| Contexto        | Texto-base                                                                                                                                  |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Aviso global    | Projeto conceitual de um restaurante fictício. Nenhuma reserva ou atendimento é realizado.                                                  |
+| Preços          | Cardápio e preços demonstrativos, criados para fins de portfólio.                                                                           |
+| Reserva         | Esta é uma simulação local. Os dados preenchidos não serão enviados, armazenados ou usados para contato.                                    |
+| Contato         | Casa Bellora não possui endereço, telefone ou atendimento comercial.                                                                        |
+| Galeria         | Imagens ilustrativas próprias, licenciadas ou geradas por IA, conforme o inventário do projeto.                                             |
+| Alergênicos     | Ingredientes são demonstrativos. Em um restaurante real, confirme alergênicos e risco de contaminação diretamente com a equipe responsável. |
+| Resultado vazio | Nenhum prato combina com estes critérios. Limpe os filtros ou tente outra busca.                                                            |
+| 404             | Esta mesa não foi encontrada. Volte ao início ou explore o cardápio demonstrativo.                                                          |
 
 ## Conteúdo por página
 
@@ -139,57 +139,57 @@ São 24 itens fictícios. Preços usam BRL e devem ser formatados com `Intl.Numb
 
 ### Antipasti
 
-| ID | Nome | Descrição | Ingredientes conceituais | Preço |
-| --- | --- | --- | --- | ---: |
-| `focaccia-bellora` | Focaccia Bellora | Assada até dourar, com miolo leve e bordas crocantes. | farinha de trigo, fermentação natural, alecrim, azeite extravirgem, sal marinho | R$ 28 |
-| `burrata-uvas-pistache` | Burrata, uvas assadas e pistache | Cremosa, fresca e levemente adocicada, com contraste de ervas e castanhas. | burrata, uvas roxas, pistache, manjericão, azeite extravirgem | R$ 54 |
-| `crudo-atum-laranja` | Crudo de atum e laranja | Fatias delicadas com acidez cítrica e notas de erva-doce. | atum, laranja, funcho, alcaparras, azeite extravirgem | R$ 58 |
-| `polenta-cogumelos` | Polenta crocante e cogumelos | Crosta dourada, cogumelos salteados e fonduta suave. | polenta, cogumelos, queijo tipo fontina, tomilho, manteiga | R$ 46 |
-| `abobora-radicchio` | Abóbora assada e radicchio | Doçura tostada, folhas amargas e redução balsâmica. | abóbora, radicchio, vinagre balsâmico, sementes de abóbora, sálvia | R$ 42 |
+| ID                      | Nome                             | Descrição                                                                  | Ingredientes conceituais                                                        | Preço |
+| ----------------------- | -------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----: |
+| `focaccia-bellora`      | Focaccia Bellora                 | Assada até dourar, com miolo leve e bordas crocantes.                      | farinha de trigo, fermentação natural, alecrim, azeite extravirgem, sal marinho | R$ 28 |
+| `burrata-uvas-pistache` | Burrata, uvas assadas e pistache | Cremosa, fresca e levemente adocicada, com contraste de ervas e castanhas. | burrata, uvas roxas, pistache, manjericão, azeite extravirgem                   | R$ 54 |
+| `crudo-atum-laranja`    | Crudo de atum e laranja          | Fatias delicadas com acidez cítrica e notas de erva-doce.                  | atum, laranja, funcho, alcaparras, azeite extravirgem                           | R$ 58 |
+| `polenta-cogumelos`     | Polenta crocante e cogumelos     | Crosta dourada, cogumelos salteados e fonduta suave.                       | polenta, cogumelos, queijo tipo fontina, tomilho, manteiga                      | R$ 46 |
+| `abobora-radicchio`     | Abóbora assada e radicchio       | Doçura tostada, folhas amargas e redução balsâmica.                        | abóbora, radicchio, vinagre balsâmico, sementes de abóbora, sálvia              | R$ 42 |
 
 ### Paste e risotti
 
-| ID | Nome | Descrição | Ingredientes conceituais | Preço |
-| --- | --- | --- | --- | ---: |
-| `tagliatelle-ragu-bianco` | Tagliatelle al ragù bianco | Fitas de massa com ragu claro, ervas e parmesão. | tagliatelle, carne bovina e suína, vinho branco, ervas, parmesão | R$ 78 |
-| `agnolotti-zucca` | Agnolotti di zucca | Massa recheada de abóbora, finalizada com manteiga de sálvia. | massa fresca, abóbora, ricota, sálvia, avelãs | R$ 72 |
-| `spaghetti-limone` | Spaghetti al limone | Cremoso e luminoso, com limão, pimenta e queijo curado. | spaghetti, limão-siciliano, parmesão, manteiga, pimenta-do-reino | R$ 68 |
-| `pappardelle-funghi` | Pappardelle ai funghi | Massa larga com cogumelos tostados e perfume de tomilho. | pappardelle, cogumelos, alho, tomilho, vinho branco | R$ 76 |
-| `risotto-zafferano` | Risotto allo zafferano | Arroz cremoso com açafrão, caldo de legumes e queijo curado. | arroz arbóreo, açafrão, caldo de legumes, parmesão, manteiga | R$ 74 |
-| `gnocchi-pomodoro` | Gnocchi, pomodoro e stracciatella | Nhoques macios, tomate assado e queijo fresco cremoso. | batata, farinha de trigo, tomate, stracciatella, manjericão | R$ 70 |
+| ID                        | Nome                              | Descrição                                                     | Ingredientes conceituais                                         | Preço |
+| ------------------------- | --------------------------------- | ------------------------------------------------------------- | ---------------------------------------------------------------- | ----: |
+| `tagliatelle-ragu-bianco` | Tagliatelle al ragù bianco        | Fitas de massa com ragu claro, ervas e parmesão.              | tagliatelle, carne bovina e suína, vinho branco, ervas, parmesão | R$ 78 |
+| `agnolotti-zucca`         | Agnolotti di zucca                | Massa recheada de abóbora, finalizada com manteiga de sálvia. | massa fresca, abóbora, ricota, sálvia, avelãs                    | R$ 72 |
+| `spaghetti-limone`        | Spaghetti al limone               | Cremoso e luminoso, com limão, pimenta e queijo curado.       | spaghetti, limão-siciliano, parmesão, manteiga, pimenta-do-reino | R$ 68 |
+| `pappardelle-funghi`      | Pappardelle ai funghi             | Massa larga com cogumelos tostados e perfume de tomilho.      | pappardelle, cogumelos, alho, tomilho, vinho branco              | R$ 76 |
+| `risotto-zafferano`       | Risotto allo zafferano            | Arroz cremoso com açafrão, caldo de legumes e queijo curado.  | arroz arbóreo, açafrão, caldo de legumes, parmesão, manteiga     | R$ 74 |
+| `gnocchi-pomodoro`        | Gnocchi, pomodoro e stracciatella | Nhoques macios, tomate assado e queijo fresco cremoso.        | batata, farinha de trigo, tomate, stracciatella, manjericão      | R$ 70 |
 
 ### Secondi
 
-| ID | Nome | Descrição | Ingredientes conceituais | Preço |
-| --- | --- | --- | --- | ---: |
-| `robalo-funcho` | Robalo, funcho e limão | Peixe dourado com erva-doce assada e molho cítrico. | robalo, funcho, limão-siciliano, vinho branco, ervas | R$ 112 |
-| `frango-polenta` | Frango dourado e polenta cremosa | Pele crocante, polenta macia e molho reduzido de ervas. | frango, polenta, caldo, alecrim, manteiga | R$ 92 |
-| `costela-vinho-tinto` | Costela ao vinho tinto | Cozimento lento, cebolas pequenas e purê sedoso. | costela bovina, vinho tinto, cebola, cenoura, batata | R$ 128 |
-| `melanzana-brace` | Melanzana alla brace | Berinjela tostada com tomate, ervas e creme de castanhas. | berinjela, tomate, castanha-de-caju, manjericão, azeite extravirgem | R$ 72 |
+| ID                    | Nome                             | Descrição                                                 | Ingredientes conceituais                                            |  Preço |
+| --------------------- | -------------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------- | -----: |
+| `robalo-funcho`       | Robalo, funcho e limão           | Peixe dourado com erva-doce assada e molho cítrico.       | robalo, funcho, limão-siciliano, vinho branco, ervas                | R$ 112 |
+| `frango-polenta`      | Frango dourado e polenta cremosa | Pele crocante, polenta macia e molho reduzido de ervas.   | frango, polenta, caldo, alecrim, manteiga                           |  R$ 92 |
+| `costela-vinho-tinto` | Costela ao vinho tinto           | Cozimento lento, cebolas pequenas e purê sedoso.          | costela bovina, vinho tinto, cebola, cenoura, batata                | R$ 128 |
+| `melanzana-brace`     | Melanzana alla brace             | Berinjela tostada com tomate, ervas e creme de castanhas. | berinjela, tomate, castanha-de-caju, manjericão, azeite extravirgem |  R$ 72 |
 
 ### Contorni
 
-| ID | Nome | Descrição | Ingredientes conceituais | Preço |
-| --- | --- | --- | --- | ---: |
-| `patate-rosmarino` | Patate al rosmarino | Batatas douradas, alho confitado e alecrim. | batata, alho, alecrim, azeite extravirgem, sal marinho | R$ 29 |
-| `broccolini-gremolata` | Broccolini e gremolata | Folhas tostadas com salsa, limão e migalhas crocantes. | broccolini, salsa, limão, pão, alho | R$ 32 |
-| `insalata-casa` | Insalata della casa | Folhas frescas, pera, nozes e vinagrete de mostarda. | folhas, pera, nozes, mostarda, vinagre de vinho | R$ 28 |
+| ID                     | Nome                   | Descrição                                              | Ingredientes conceituais                               | Preço |
+| ---------------------- | ---------------------- | ------------------------------------------------------ | ------------------------------------------------------ | ----: |
+| `patate-rosmarino`     | Patate al rosmarino    | Batatas douradas, alho confitado e alecrim.            | batata, alho, alecrim, azeite extravirgem, sal marinho | R$ 29 |
+| `broccolini-gremolata` | Broccolini e gremolata | Folhas tostadas com salsa, limão e migalhas crocantes. | broccolini, salsa, limão, pão, alho                    | R$ 32 |
+| `insalata-casa`        | Insalata della casa    | Folhas frescas, pera, nozes e vinagrete de mostarda.   | folhas, pera, nozes, mostarda, vinagre de vinho        | R$ 28 |
 
 ### Dolci
 
-| ID | Nome | Descrição | Ingredientes conceituais | Preço |
-| --- | --- | --- | --- | ---: |
-| `tiramisu-bellora` | Tiramisù Bellora | Camadas leves de café, mascarpone e cacau. | biscoito, café, mascarpone, ovos, cacau | R$ 38 |
-| `panna-cotta-pera` | Panna cotta, pera e mel | Creme delicado com pera cozida e mel aromático. | creme de leite, baunilha, pera, mel, limão | R$ 36 |
-| `torta-caprese` | Torta caprese | Chocolate intenso, amêndoas e creme fresco. | chocolate, amêndoas, ovos, manteiga, creme de leite | R$ 40 |
+| ID                 | Nome                    | Descrição                                       | Ingredientes conceituais                            | Preço |
+| ------------------ | ----------------------- | ----------------------------------------------- | --------------------------------------------------- | ----: |
+| `tiramisu-bellora` | Tiramisù Bellora        | Camadas leves de café, mascarpone e cacau.      | biscoito, café, mascarpone, ovos, cacau             | R$ 38 |
+| `panna-cotta-pera` | Panna cotta, pera e mel | Creme delicado com pera cozida e mel aromático. | creme de leite, baunilha, pera, mel, limão          | R$ 36 |
+| `torta-caprese`    | Torta caprese           | Chocolate intenso, amêndoas e creme fresco.     | chocolate, amêndoas, ovos, manteiga, creme de leite | R$ 40 |
 
 ### Bevande
 
-| ID | Nome | Descrição | Ingredientes conceituais | Preço |
-| --- | --- | --- | --- | ---: |
-| `limonata-bellora` | Limonata Bellora | Cítrica, pouco doce e perfumada com manjericão. | limão-siciliano, água com gás, manjericão, xarope simples | R$ 18 |
-| `spritz-bergamotto` | Spritz al bergamotto | Aperitivo borbulhante com amargor cítrico. | aperitivo italiano, espumante, bergamota, água com gás | R$ 32 |
-| `caffe-shakerato` | Caffè shakerato | Espresso gelado, aerado e servido sem pressa. | café espresso, gelo, xarope simples opcional | R$ 16 |
+| ID                  | Nome                 | Descrição                                       | Ingredientes conceituais                                  | Preço |
+| ------------------- | -------------------- | ----------------------------------------------- | --------------------------------------------------------- | ----: |
+| `limonata-bellora`  | Limonata Bellora     | Cítrica, pouco doce e perfumada com manjericão. | limão-siciliano, água com gás, manjericão, xarope simples | R$ 18 |
+| `spritz-bergamotto` | Spritz al bergamotto | Aperitivo borbulhante com amargor cítrico.      | aperitivo italiano, espumante, bergamota, água com gás    | R$ 32 |
+| `caffe-shakerato`   | Caffè shakerato      | Espresso gelado, aerado e servido sem pressa.   | café espresso, gelo, xarope simples opcional              | R$ 16 |
 
 ## Regras editoriais do cardápio
 

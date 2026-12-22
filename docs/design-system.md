@@ -8,13 +8,13 @@ Direção consolidada para o planejamento visual. A paleta e as famílias tipogr
 
 ## Paleta inicial
 
-| Token conceitual | Valor | Uso sugerido | Observação |
-| --- | --- | --- | --- |
-| `olive-900` | `#233D32` | Fundo escuro, navegação, títulos sobre creme | Candidato principal de marca |
-| `cream-100` | `#F4EFE5` | Fundo principal | Evitar texto dourado pequeno sobre creme |
-| `brown-700` | `#563A29` | Acentos terrosos, títulos secundários | Validar contraste por combinação |
-| `gold-500` | `#B9985C` | Filetes e detalhes decorativos | Não usar sozinho para texto normal ou estado |
-| `graphite-900` | `#242424` | Texto principal sobre creme | Alta legibilidade esperada |
+| Token conceitual | Valor     | Uso sugerido                                 | Observação                                   |
+| ---------------- | --------- | -------------------------------------------- | -------------------------------------------- |
+| `olive-900`      | `#233D32` | Fundo escuro, navegação, títulos sobre creme | Candidato principal de marca                 |
+| `cream-100`      | `#F4EFE5` | Fundo principal                              | Evitar texto dourado pequeno sobre creme     |
+| `brown-700`      | `#563A29` | Acentos terrosos, títulos secundários        | Validar contraste por combinação             |
+| `gold-500`       | `#B9985C` | Filetes e detalhes decorativos               | Não usar sozinho para texto normal ou estado |
+| `graphite-900`   | `#242424` | Texto principal sobre creme                  | Alta legibilidade esperada                   |
 
 Tokens semânticos propostos devem referenciar a paleta: `color-bg`, `color-surface`, `color-text`, `color-text-inverse`, `color-accent`, `color-border`, `color-focus`, `color-error` e `color-success`. Estados de erro e sucesso ainda precisam de cores próprias acessíveis; não derivar significado apenas da cor.
 
@@ -43,14 +43,14 @@ Ambas foram verificadas nas fontes oficiais sob SIL Open Font License 1.1, compa
 
 Escala fluida sugerida:
 
-| Papel | Faixa sugerida | Uso |
-| --- | --- | --- |
-| Display | `clamp(2.75rem, 8vw, 7rem)` | Hero, uma ocorrência curta |
-| H1 | `clamp(2.25rem, 5vw, 4.5rem)` | Título de página |
-| H2 | `clamp(1.75rem, 3vw, 3rem)` | Seções |
-| H3 | `clamp(1.25rem, 2vw, 1.75rem)` | Cards e subseções |
-| Corpo | `clamp(1rem, 0.3vw + 0.94rem, 1.125rem)` | Leitura |
-| Meta | `0.875rem` | Rótulos auxiliares, nunca informação crítica isolada |
+| Papel   | Faixa sugerida                           | Uso                                                  |
+| ------- | ---------------------------------------- | ---------------------------------------------------- |
+| Display | `clamp(2.75rem, 8vw, 7rem)`              | Hero, uma ocorrência curta                           |
+| H1      | `clamp(2.25rem, 5vw, 4.5rem)`            | Título de página                                     |
+| H2      | `clamp(1.75rem, 3vw, 3rem)`              | Seções                                               |
+| H3      | `clamp(1.25rem, 2vw, 1.75rem)`           | Cards e subseções                                    |
+| Corpo   | `clamp(1rem, 0.3vw + 0.94rem, 1.125rem)` | Leitura                                              |
+| Meta    | `0.875rem`                               | Rótulos auxiliares, nunca informação crítica isolada |
 
 Corpo deve manter aproximadamente 45–75 caracteres por linha e `line-height` entre 1,5 e 1,7. Não usar caixa alta em blocos longos.
 
@@ -65,16 +65,16 @@ Corpo deve manter aproximadamente 45–75 caracteres por linha e `line-height` e
 
 ## Componentes essenciais
 
-| Componente | Estados mínimos |
-| --- | --- |
-| Link | padrão, hover, foco, visitado quando útil |
-| Botão | padrão, hover, foco, ativo, desabilitado, ocupado se aplicável |
-| Campo | vazio, preenchido, foco, erro, desabilitado |
-| Filtro/chip | inativo, ativo, foco, desabilitado |
-| Card de prato | padrão, foco do link, imagem ausente |
-| Navegação | desktop, mobile fechado/aberto, rota atual |
-| Aviso demonstrativo | informativo e persistente, sem parecer erro |
-| Dialog, se aprovado | fechado/aberto, foco contido, fechamento explícito |
+| Componente          | Estados mínimos                                                |
+| ------------------- | -------------------------------------------------------------- |
+| Link                | padrão, hover, foco, visitado quando útil                      |
+| Botão               | padrão, hover, foco, ativo, desabilitado, ocupado se aplicável |
+| Campo               | vazio, preenchido, foco, erro, desabilitado                    |
+| Filtro/chip         | inativo, ativo, foco, desabilitado                             |
+| Card de prato       | padrão, foco do link, imagem ausente                           |
+| Navegação           | desktop, mobile fechado/aberto, rota atual                     |
+| Aviso demonstrativo | informativo e persistente, sem parecer erro                    |
+| Dialog, se aprovado | fechado/aberto, foco contido, fechamento explícito             |
 
 Elementos nativos devem ser priorizados. Cards não devem transformar grandes áreas ambíguas em múltiplos alvos; deve existir um alvo principal claro.
 

@@ -12,78 +12,80 @@ Este documento diferencia instruções já aprovadas pelo briefing de recomenda�
 
 ## Decisões aprovadas
 
-| ID | Decisão | Motivo/impacto |
-| --- | --- | --- |
-| D-001 | Casa Bellora é fictícia e deve ser identificada como tal | Evita engano e define o tom de todo o conteúdo |
-| D-002 | MVP exclusivamente frontend | Proíbe backend, banco de dados e integrações transacionais |
-| D-003 | Não haverá autenticação, pagamentos, delivery ou reserva real | Mantém escopo e reduz risco de dados |
-| D-004 | Haverá sete experiências: início, história, cardápio, galeria, reservas, contato e 404 | Define mapa inicial de rotas |
-| D-005 | Referências serão usadas apenas para inspiração e estudo | Exige identidade própria e verificação de licenças |
-| D-006 | Acessibilidade, teclado e movimento reduzido fazem parte do escopo | São critérios de pronto, não melhoria opcional |
-| D-007 | Nenhuma implementação começa antes da aprovação desta fase | O repositório permanece apenas documental neste marco |
-| D-008 | Não coletar dados pessoais reais nem criar presença comercial enganosa | Orienta formulário, contato, SEO e conteúdo |
+| ID    | Decisão                                                                                | Motivo/impacto                                             |
+| ----- | -------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| D-001 | Casa Bellora é fictícia e deve ser identificada como tal                               | Evita engano e define o tom de todo o conteúdo             |
+| D-002 | MVP exclusivamente frontend                                                            | Proíbe backend, banco de dados e integrações transacionais |
+| D-003 | Não haverá autenticação, pagamentos, delivery ou reserva real                          | Mantém escopo e reduz risco de dados                       |
+| D-004 | Haverá sete experiências: início, história, cardápio, galeria, reservas, contato e 404 | Define mapa inicial de rotas                               |
+| D-005 | Referências serão usadas apenas para inspiração e estudo                               | Exige identidade própria e verificação de licenças         |
+| D-006 | Acessibilidade, teclado e movimento reduzido fazem parte do escopo                     | São critérios de pronto, não melhoria opcional             |
+| D-007 | Nenhuma implementação começa antes da aprovação desta fase                             | O repositório permanece apenas documental neste marco      |
+| D-008 | Não coletar dados pessoais reais nem criar presença comercial enganosa                 | Orienta formulário, contato, SEO e conteúdo                |
 
 ### Consolidação autorizada em 22/12/2026
 
 Os IDs originais foram preservados. Quando uma autorização cobriu apenas parte de uma decisão anterior, a parte restante foi movida para uma pendência própria.
 
-| ID | Decisão aprovada | Observação |
-| --- | --- | --- |
-| D-101 | React + TypeScript estrito + Vite | Base técnica autorizada; versões serão fixadas somente na fundação |
-| D-102 | React Router | Modo de renderização continua em P-004 |
-| D-105 | Vitest + React Testing Library | A inclusão de axe automatizado permanece em P-017 |
-| D-106 | ESLint | O trecho anterior sobre GitHub Actions foi separado em P-015 |
-| D-107 | Animações iniciais em CSS, sem Motion | Motion não integra o MVP inicial |
-| P-001 | Tailwind CSS com design system próprio | Tokens semânticos e identidade própria; não usar defaults como identidade final |
-| P-002 | Cormorant Garamond para títulos e Inter para interface/corpo | Licenças oficiais verificadas como SIL OFL 1.1; arquivos e notices ainda serão adicionados na implementação |
-| P-003 | Fotografias próprias, geradas por IA ou licenciadas | Política de origem aprovada; seleção de cada ativo permanece em P-016 |
-| P-005 | Vercel como hospedagem prevista | Configuração e preview só serão feitos após implementação |
-| P-006 | Português brasileiro e preços em BRL | Formatação via `pt-BR`/`BRL` |
-| P-007 | Busca e filtros refletidos na URL | Usar query string com valores normalizados |
-| P-008 | Detalhes de pratos em modal acessível | Não codificar o modal na URL no MVP |
-| P-010 | Lucide React | Importação individual e ícones acompanhados por texto acessível |
-| P-011 | Prettier | Configuração deve conviver sem conflito com ESLint |
-| P-012 | Nenhuma licença própria do repositório por enquanto | Não criar `LICENSE`; ausência de permissão continua explícita no README |
-| P-013 | Sem analytics no MVP | Não instalar SDK nem coletar métricas de visitante |
+| ID    | Decisão aprovada                                             | Observação                                                                      |
+| ----- | ------------------------------------------------------------ | ------------------------------------------------------------------------------- |
+| D-101 | React + TypeScript estrito + Vite                            | Base técnica autorizada; versões fixadas no `package.json`                      |
+| D-102 | React Router                                                 | Modo de renderização definido em P-004                                          |
+| D-105 | Vitest + React Testing Library                               | axe automatizado aprovado em P-017                                              |
+| D-106 | ESLint                                                       | O trecho anterior sobre GitHub Actions foi separado em P-015                    |
+| D-107 | Animações iniciais em CSS, sem Motion                        | Motion não integra o MVP inicial                                                |
+| P-001 | Tailwind CSS com design system próprio                       | Tokens semânticos e identidade própria; não usar defaults como identidade final |
+| P-002 | Cormorant Garamond para títulos e Inter para interface/corpo | SIL OFL 1.1; arquivos e licenças em `app/assets/fonts`                          |
+| P-003 | Fotografias próprias, geradas por IA ou licenciadas          | Política de origem aprovada; seleção de cada ativo permanece em P-016           |
+| P-005 | Vercel como hospedagem prevista                              | Configuração e preview só serão feitos após implementação                       |
+| P-006 | Português brasileiro e preços em BRL                         | Formatação via `pt-BR`/`BRL`                                                    |
+| P-007 | Busca e filtros refletidos na URL                            | Usar query string com valores normalizados                                      |
+| P-008 | Detalhes de pratos em modal acessível                        | Não codificar o modal na URL no MVP                                             |
+| P-010 | Lucide React                                                 | Importação individual e ícones acompanhados por texto acessível                 |
+| P-011 | Prettier                                                     | Configuração deve conviver sem conflito com ESLint                              |
+| P-012 | Nenhuma licença própria do repositório por enquanto          | Não criar `LICENSE`; ausência de permissão continua explícita no README         |
+| P-013 | Sem analytics no MVP                                         | Não instalar SDK nem coletar métricas de visitante                              |
 
-## Propostas ainda recomendadas
+### Autorizações da Fase 03 em 22/12/2026
 
-| ID | Proposta | Justificativa | Consequência se aprovada |
-| --- | --- | --- | --- |
-| D-103 | Conteúdo e cardápio em módulos locais tipados | Sem backend; edição simples e versionada | Dados separados do JSX |
-| D-104 | Validação de reserva manual com recursos nativos, sem biblioteca inicial | Formulário curto e demonstrativo | Menos dependências; reavaliar se complexidade crescer |
-| D-108 | Sem biblioteca de estado global | Estado é local e pequeno | Reavaliar apenas com necessidade comprovada |
-| D-109 | Ativos locais otimizados e fontes self-hosted licenciadas | Previsibilidade, privacidade e desempenho | Requer inventário e pipeline de conversão |
-| D-110 | WCAG 2.2 AA como alvo | Recomendação mensurável derivada do escopo de acessibilidade | Teste manual e automatizado obrigatório |
+Aprovadas pelo responsável do projeto no início da fundação técnica.
+
+| ID    | Decisão aprovada                                                     | Observação                                                                                   |
+| ----- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| P-004 | React Router Framework Mode, `ssr: false` e prerender das seis rotas | Condição cumprida: o spike passou localmente; falta confirmar em um deploy real na Vercel    |
+| P-009 | Ingredientes e atributos alimentares demonstrativos                  | Sem garantias sobre alergênicos ou segurança alimentar; o aviso deve acompanhar os atributos |
+| P-014 | Página Contato exclusivamente demonstrativa                          | Nenhum canal de contato fictício ou de terceiros                                             |
+| P-015 | GitHub Actions para integração contínua                              | Sem deploy e sem segredos; permissões somente de leitura                                     |
+| P-016 | Priorizar fotografias geradas por IA                                 | A ferramenta e cada imagem ainda serão escolhidas e registradas em [assets.md](assets.md)    |
+| P-017 | axe nos testes automatizados                                         | Complementa, mas não substitui, a revisão manual                                             |
+| P-018 | Slogan, história e cardápio-base                                     | Aprovação provisória, sujeita à revisão editorial                                            |
+| P-022 | `user-event` e `jest-dom`                                            | Auxiliares do React Testing Library                                                          |
+| D-103 | Conteúdo e cardápio em módulos locais tipados                        | Dados separados do JSX                                                                       |
+| D-104 | Validação local da reserva, sem biblioteca inicial                   | Reavaliar somente se a complexidade crescer                                                  |
+| D-108 | Sem biblioteca de estado global                                      | Reavaliar somente com necessidade comprovada                                                 |
+| D-109 | Ativos locais e fontes self-hosted licenciadas                       | Exige inventário de origem e licença                                                         |
+| D-110 | WCAG 2.2 AA como alvo                                                | Exige teste automatizado e manual                                                            |
 
 ## Decisões pendentes
 
-| ID | Pergunta | Opções/critério | Bloqueia |
-| --- | --- | --- | --- |
-| P-004 | Aprovar React Router em Framework Mode com `ssr: false` e prerender das seis rotas? | Recomendação detalhada em [architecture.md](architecture.md); validar output estático e 404 em spike | Fundação técnica |
-| P-009 | Quais atributos alimentares serão mostrados? | Só publicar o que possa ser revisado com responsabilidade | Modelo de dados e filtros |
-| P-014 | Conteúdo da página Contato | Explicação de case proposta, sem canais enganosos | Redação |
-| P-015 | GitHub Actions será usado para CI? | Recomendado após scripts locais; não foi incluído nas autorizações desta fase | Automação de qualidade |
-| P-016 | Quais fotografias e qual ferramenta de IA/licença serão usadas? | Aprovar ativos individualmente conforme [photography.md](photography.md) | Implementação visual |
-| P-017 | axe será incluído nos testes automatizados? | Recomendado como complemento, nunca substituto do teste manual | Configuração de testes |
-| P-018 | Slogan, história e cardápio-base estão aprovados? | Revisar [content.md](content.md), incluindo 24 itens e preços | Implementação de conteúdo |
-| P-019 | Qual será o domínio/URL canônica de produção? | Necessário para canonical, sitemap e cartões sociais | Publicação |
-| P-020 | Quais rotas serão indexadas em produção? | Recomendação em [seo.md](seo.md); previews permanecem `noindex` | Publicação |
+| ID    | Pergunta                                             | Opções/critério                                                                  | Bloqueia      |
+| ----- | ---------------------------------------------------- | -------------------------------------------------------------------------------- | ------------- |
+| P-019 | Qual será o domínio/URL canônica de produção?        | Necessário para canonical, sitemap e cartões sociais                             | Publicação    |
+| P-020 | Quais rotas serão indexadas em produção?             | Recomendação em [seo.md](seo.md); previews permanecem `noindex`                  | Publicação    |
 | P-021 | Haverá link para o portfólio real na página Contato? | Exige URL fornecida e aprovada; caso contrário, manter apenas explicação do case | Redação final |
-| P-022 | Quais auxiliares de teste serão instalados? | `user-event` e `jest-dom` são recomendados; axe permanece em P-017 | Fundação técnica |
 
-P-014 possui agora uma proposta concreta em [content.md](content.md), mas permanece pendente até aprovação editorial. P-004 foi avaliada, porém a preferência por prerender não equivale à aprovação da integração específica do React Router.
+As demais pendências foram resolvidas nas autorizações da Fase 03, registradas acima. P-019, P-020 e P-021 não bloqueiam a Fase 04.
 
 ## Tecnologias não recomendadas no início
 
-| Item | Status | Motivo |
-| --- | --- | --- |
-| Motion | Rejeitada para a fundação; pode ser reconsiderada | CSS atende às animações discretas previstas |
-| Redux/Zustand | Rejeitada no MVP | Não existe estado global complexo |
-| Biblioteca de formulário | Rejeitada no MVP inicial | Campos e regras são poucos |
-| CMS/headless CMS | Rejeitado no MVP | Conteúdo local é suficiente |
-| Backend/serverless function | Rejeitado pelo escopo | Contraria a natureza demonstrativa e aumenta risco |
-| SDK de mapas/reservas | Rejeitado pelo escopo | Pode sugerir operação real e adiciona terceiros |
+| Item                        | Status                                            | Motivo                                             |
+| --------------------------- | ------------------------------------------------- | -------------------------------------------------- |
+| Motion                      | Rejeitada para a fundação; pode ser reconsiderada | CSS atende às animações discretas previstas        |
+| Redux/Zustand               | Rejeitada no MVP                                  | Não existe estado global complexo                  |
+| Biblioteca de formulário    | Rejeitada no MVP inicial                          | Campos e regras são poucos                         |
+| CMS/headless CMS            | Rejeitado no MVP                                  | Conteúdo local é suficiente                        |
+| Backend/serverless function | Rejeitado pelo escopo                             | Contraria a natureza demonstrativa e aumenta risco |
+| SDK de mapas/reservas       | Rejeitado pelo escopo                             | Pode sugerir operação real e adiciona terceiros    |
 
 ## Como atualizar
 

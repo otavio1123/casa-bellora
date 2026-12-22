@@ -152,7 +152,7 @@ Metas para páginas públicas em mobile, avaliadas em build de produção e usad
 ### RNF-04 — SEO e compartilhamento
 
 - Cada rota indexável possui título, descrição, URL canônica e imagem social próprios.
-- As seis rotas conhecidas devem ter HTML prerenderizado com metadados próprios, caso P-004 seja aprovado.
+- As seis rotas conhecidas devem ter HTML prerenderizado com metadados próprios (P-004).
 - Acesso direto às rotas conhecidas retorna HTTP 200; uma URL desconhecida retorna `404.html` com HTTP 404 na Vercel.
 - `sitemap.xml`, `robots.txt`, favicon e manifesto básico são definidos antes da publicação.
 - A 404 e estados demonstrativos que não devam aparecer em busca recebem `noindex`.
@@ -181,14 +181,14 @@ Metas para páginas públicas em mobile, avaliadas em build de produção e usad
 
 ## Rastreabilidade mínima
 
-| Área | Requisitos | Verificação principal |
-| --- | --- | --- |
-| Navegação | RF-01, RF-10 | Teste de integração + teclado |
-| Conteúdo | RF-02, RF-03, RF-09, RF-11 | Revisão editorial e manual |
-| Cardápio | RF-04 a RF-06 | Unitário + integração + acessibilidade |
-| Galeria | RF-07 | Visual, responsivo e performance |
-| Reserva | RF-08 | Integração, rede e privacidade |
-| Qualidade global | RNF-01 a RNF-07 | CI, auditorias e checklist de release |
+| Área             | Requisitos                 | Verificação principal                  |
+| ---------------- | -------------------------- | -------------------------------------- |
+| Navegação        | RF-01, RF-10               | Teste de integração + teclado          |
+| Conteúdo         | RF-02, RF-03, RF-09, RF-11 | Revisão editorial e manual             |
+| Cardápio         | RF-04 a RF-06              | Unitário + integração + acessibilidade |
+| Galeria          | RF-07                      | Visual, responsivo e performance       |
+| Reserva          | RF-08                      | Integração, rede e privacidade         |
+| Qualidade global | RNF-01 a RNF-07            | CI, auditorias e checklist de release  |
 
 ## Critérios de aceitação da próxima fase — Fundação técnica
 

@@ -1,27 +1,27 @@
-# Arquitetura proposta
+# Arquitetura
 
-O desenho privilegia uma única aplicação frontend, conteúdo local e poucas camadas. A base React/TypeScript/Vite e as ferramentas marcadas como aprovadas abaixo foram autorizadas em 22/12/2026. A estratégia específica de prerender é uma recomendação técnica e continua em P-004 até validação. Não há justificativa para monorepo, gerenciamento de estado global, API ou design system publicado como pacote no MVP.
+O desenho privilegia uma única aplicação frontend, conteúdo local e poucas camadas. A base React/TypeScript/Vite e as ferramentas marcadas como aprovadas abaixo foram autorizadas em 22/12/2026. A estratégia de prerender (P-004) foi aprovada e validada localmente na Fase 03; falta confirmá-la em um deploy real na Vercel. Não há justificativa para monorepo, gerenciamento de estado global, API ou design system publicado como pacote no MVP.
 
 ## Avaliação da stack
 
-| Tecnologia | Avaliação | Estado para o MVP |
-| --- | --- | --- |
-| React | Adequado para filtros, formulário e componentes reutilizáveis; exige disciplina no JavaScript inicial | Aprovado |
-| TypeScript | Reduz erros na modelagem do cardápio e contratos entre componentes | Aprovado em modo estrito |
-| Vite | Build e desenvolvimento compatíveis com React Router e saída estática | Aprovado; ainda não inicializado |
-| Tailwind CSS | Produtivo para tokens e responsividade; os defaults não serão a identidade | Aprovado com design system próprio |
-| React Router | Sete experiências e prerender justificam roteamento declarativo | Aprovado; Framework Mode recomendado em P-004 |
-| Lucide React | Ícones consistentes e importáveis individualmente | Aprovado |
-| Motion | Desnecessário para as transições discretas planejadas | Fora da fundação; usar CSS |
-| ESLint | Detecta problemas estáticos de React/TypeScript | Aprovado |
-| Prettier | Padroniza formatação; não substitui lint | Aprovado |
-| Vitest + Testing Library | Adequados para lógica e comportamento acessível | Aprovados |
-| GitHub Actions | Adequado para verificações em pull requests | Pendente em P-015 |
-| Vercel | Suporta arquivos estáticos, previews, headers e `404.html` | Aprovada como hospedagem prevista |
+| Tecnologia               | Avaliação                                                                                             | Estado para o MVP                  |
+| ------------------------ | ----------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| React                    | Adequado para filtros, formulário e componentes reutilizáveis; exige disciplina no JavaScript inicial | Aprovado                           |
+| TypeScript               | Reduz erros na modelagem do cardápio e contratos entre componentes                                    | Aprovado em modo estrito           |
+| Vite                     | Build e desenvolvimento compatíveis com React Router e saída estática                                 | Aprovado; em uso                   |
+| Tailwind CSS             | Produtivo para tokens e responsividade; os defaults não serão a identidade                            | Aprovado com design system próprio |
+| React Router             | Sete experiências e prerender justificam roteamento declarativo                                       | Aprovado em Framework Mode (P-004) |
+| Lucide React             | Ícones consistentes e importáveis individualmente                                                     | Aprovado                           |
+| Motion                   | Desnecessário para as transições discretas planejadas                                                 | Fora da fundação; usar CSS         |
+| ESLint                   | Detecta problemas estáticos de React/TypeScript                                                       | Aprovado                           |
+| Prettier                 | Padroniza formatação; não substitui lint                                                              | Aprovado                           |
+| Vitest + Testing Library | Adequados para lógica e comportamento acessível                                                       | Aprovados                          |
+| GitHub Actions           | Adequado para verificações em pull requests                                                           | Aprovado em P-015, sem deploy      |
+| Vercel                   | Suporta arquivos estáticos, previews, headers e `404.html`                                            | Aprovada como hospedagem prevista  |
 
 ## Modelo de execução
 
-1. O build gera HTML estático para cada rota pública aprovada, caso P-004 seja confirmada.
+1. O build gera HTML estático para cada rota pública aprovada.
 2. O navegador carrega o documento da rota e o React o hidrata para navegação cliente.
 3. Conteúdo editorial e cardápio são importados de módulos locais tipados.
 4. Busca e filtros são lidos da query string, normalizados e aplicados em memória; não há API ou cache remoto.
@@ -94,20 +94,14 @@ Dependências apontam das páginas para features/componentes/dados. Componentes 
 └── vite.config.ts
 ```
 
-Esta árvore assume a recomendação de React Router Framework Mode. Se P-004 for rejeitada, a estrutura volta ao formato Vite declarativo sob `src/`. `vercel.json` só será criado se headers ou regras não puderem ser configurados de outra forma. Pastas só devem existir quando tiverem um arquivo real; testes ficam junto do código como `*.test.ts(x)` e `app/test` contém apenas configuração compartilhada.
+Esta é a árvore-alvo; a Fase 03 criou apenas o que a fundação usa. O CSS global e os tokens estão juntos em `app/styles/app.css` enquanto o arquivo for pequeno. `vercel.json` só será criado se headers ou regras não puderem ser configurados de outra forma. Pastas só devem existir quando tiverem um arquivo real; testes ficam junto do código como `*.test.ts(x)` e `app/test` contém apenas configuração compartilhada.
 
 ## Modelo de dados proposto
 
 ```ts
-type MenuCategory =
-  | 'antipasti'
-  | 'paste-risotti'
-  | 'secondi'
-  | 'contorni'
-  | 'dolci'
-  | 'bevande';
+type MenuCategory = "antipasti" | "paste-risotti" | "secondi" | "contorni" | "dolci" | "bevande";
 
-type DietaryTag = 'vegetariano' | 'vegano' | 'sem-gluten-adicionado';
+type DietaryTag = "vegetariano" | "vegano" | "sem-gluten-adicionado";
 
 interface MenuItem {
   id: string;
@@ -131,12 +125,12 @@ interface ImageAsset {
 }
 ```
 
-Valores monetários usam centavos inteiros e são formatados como BRL em `pt-BR`. O cardápio-base de 24 itens está em [content.md](content.md). Tags permanecem opcionais até P-009; mesmo `sem-gluten-adicionado` exige revisão e aviso de contaminação.
+Valores monetários usam centavos inteiros e são formatados como BRL em `pt-BR`. O cardápio-base de 24 itens está em [content.md](content.md). Tags são opcionais e demonstrativas (P-009); mesmo `sem-gluten-adicionado` exige revisão e aviso de contaminação.
 
 ## Estado e URL
 
 - A URL é a fonte serializada de busca e filtros; a lista resultante é derivada localmente.
-- Parâmetros propostos: `q`, `categoria` e, apenas após P-009, `atributos`. Valores vazios ou padrão são removidos.
+- Parâmetros propostos: `q`, `categoria` e `atributos`. Valores vazios ou padrão são removidos.
 - Atualizações usam `URLSearchParams`; histórico deve ser útil sem criar uma entrada por tecla, usando `replace` durante digitação e `push` em mudanças deliberadas quando os testes confirmarem o comportamento.
 - Menu móvel, modal e formulário usam estado efêmero.
 - Não adotar Redux, Zustand, Context global genérico ou biblioteca de formulários sem evidência de necessidade.
@@ -153,13 +147,13 @@ Valores monetários usam centavos inteiros e são formatados como BRL em `pt-BR`
 
 ### Alternativas avaliadas
 
-| Alternativa | Vantagens | Custos/riscos | Avaliação |
-| --- | --- | --- | --- |
-| SPA declarativa com rewrite | Configuração mínima e modelo conhecido | HTML inicial genérico, metadados dependentes de JS e soft 404 em URLs desconhecidas | Não recomendada para este case editorial |
-| Script próprio com `renderToString` no Vite | Controle total e nenhuma camada de framework adicional | Duplica mapa de rotas/metadados e cria manutenção de build/404 | Desproporcional |
-| Plugin SSG de terceiro | Pode preservar API declarativa | Dependência e ciclo de manutenção adicionais para uma capacidade já disponível no roteador | Não recomendado inicialmente |
-| React Router Framework Mode, `ssr: false` e `prerender` | Integra rotas, metadados e HTML estático; sem servidor em runtime | Adota convenções e pacote de build do React Router; exige validar output na Vercel | **Recomendado em P-004** |
-| Framework full-stack/SSR | SEO e status dinâmicos completos | Servidor e complexidade contrários ao escopo | Rejeitado para o MVP |
+| Alternativa                                             | Vantagens                                                         | Custos/riscos                                                                              | Avaliação                                |
+| ------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ---------------------------------------- |
+| SPA declarativa com rewrite                             | Configuração mínima e modelo conhecido                            | HTML inicial genérico, metadados dependentes de JS e soft 404 em URLs desconhecidas        | Não recomendada para este case editorial |
+| Script próprio com `renderToString` no Vite             | Controle total e nenhuma camada de framework adicional            | Duplica mapa de rotas/metadados e cria manutenção de build/404                             | Desproporcional                          |
+| Plugin SSG de terceiro                                  | Pode preservar API declarativa                                    | Dependência e ciclo de manutenção adicionais para uma capacidade já disponível no roteador | Não recomendado inicialmente             |
+| React Router Framework Mode, `ssr: false` e `prerender` | Integra rotas, metadados e HTML estático; sem servidor em runtime | Adota convenções e pacote de build do React Router; exige validar output na Vercel         | **Adotado em P-004**                     |
+| Framework full-stack/SSR                                | SEO e status dinâmicos completos                                  | Servidor e complexidade contrários ao escopo                                               | Rejeitado para o MVP                     |
 
 ### Recomendação
 
@@ -180,9 +174,22 @@ Metadados devem vir do contrato de cada rota durante o build, não de mutação 
 - O build precisa conter `404.html` na raiz da saída, compartilhando conteúdo e estilos com `NotFoundView`.
 - Na Vercel, um arquivo estático `404.html` é servido para caminhos não encontrados com status HTTP 404, desde que um rewrite catch-all não intercepte a requisição.
 - A rota catch-all do React Router cobre navegação interna para URL desconhecida; o documento estático cobre a primeira requisição.
-- A forma exata de gerar/reutilizar `404.html` — export direto ou pequeno passo de build — deve ser validada no spike de P-004 antes de consolidar scripts.
+- O `buildEnd` de `react-router.config.ts` prerenderiza a rota técnica `/__not-found`, copia o resultado para `404.html` e remove essa rota e o fallback SPA da saída.
 
-### Spike obrigatório na fundação
+### Resultado do spike
+
+Executado localmente em 22/12/2026, com o build de produção servido por `npm run start:static`:
+
+- As seis rotas geram HTML próprio, com título próprio, e respondem 200.
+- `/cardapio?q=risotto` responde 200.
+- URLs desconhecidas, inclusive aninhadas, respondem 404 com o conteúdo de `404.html`.
+- O fallback SPA não permanece na saída.
+
+Ainda dependem de um deploy de preview na Vercel: status 200/404 reais, tratamento de barra final, headers e cache.
+
+O HTML gerado contém scripts inline do React Router. A CSP candidata em [security.md](security.md) precisa considerá-los antes da publicação.
+
+### Roteiro original do spike
 
 1. Gerar apenas home, uma rota interna e `404.html`.
 2. Inspecionar a saída estática e o HTML sem JavaScript.
@@ -204,5 +211,5 @@ Metadados devem vir do contrato de cada rota durante o build, não de mutação 
 - Dependências aprovadas têm propósito documentado e não duplicam recursos nativos.
 - Uma alteração de preço ou descrição ocorre em um único módulo de dados.
 - Rotas podem ser carregadas separadamente se a medição indicar ganho real.
-- Build estático produz HTML individual para as seis rotas e `404.html` sem servidor em runtime, se P-004 for aprovado.
+- Build estático produz HTML individual para as seis rotas e `404.html` sem servidor em runtime.
 - Navegação direta retorna 200 nas rotas conhecidas e 404 em uma URL desconhecida.
