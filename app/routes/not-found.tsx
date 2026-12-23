@@ -7,10 +7,7 @@ import { notFoundContent } from "../content/pages";
 export default function NotFoundRoute() {
   return (
     <>
-      <RouteMetadata
-        title="Página não encontrada — Casa Bellora"
-        description="A página procurada não existe no site da Casa Bellora."
-      />
+      <RouteMetadata page="notFound" />
       <section className="container-page grid items-center gap-12 py-section md:grid-cols-2 lg:gap-20">
         <div>
           <p className="eyebrow">{notFoundContent.eyebrow}</p>

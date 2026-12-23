@@ -9,10 +9,7 @@ import { author } from "../content/site";
 export default function ContactRoute() {
   return (
     <>
-      <RouteMetadata
-        title="Contato — Casa Bellora"
-        description="Conheça o projeto Casa Bellora e fale com quem desenvolveu o site."
-      />
+      <RouteMetadata page="contact" />
       <PageIntro
         eyebrow={contactContent.eyebrow}
         title={contactContent.title}

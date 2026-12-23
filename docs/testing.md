@@ -12,6 +12,19 @@ O objetivo é reduzir risco nos fluxos importantes sem transformar um site de po
 - **Playwright:** opcional para smoke tests multirrota e navegação direta; só adicionar se o custo for justificado após os testes de integração.
 - **Lighthouse CI:** opcional no CI; inicialmente pode ser uma auditoria de release documentada para evitar instabilidade.
 
+## Medição de velocidade
+
+Medição de 22/12/2026 no build local, no Chrome com tela de celular, processador 4 vezes mais lento e rede de 1,6 Mbps. Duas execuções por página, ainda sem fotografias. Não substitui o Lighthouse.
+
+| Página      | LCP           | CLS | JavaScript transferido |
+| ----------- | ------------- | --- | ---------------------- |
+| `/`         | 0,9 s a 1,3 s | 0   | 136 kB                 |
+| `/cardapio` | 0,9 s         | 0   | 138 kB                 |
+| `/galeria`  | 0,9 s         | 0   | 134 kB                 |
+| `/reservas` | 0,9 s         | 0   | 135 kB                 |
+
+O CLS da página inicial era 0,134 por causa da troca de fontes. As fontes reserva com medidas ajustadas em `app.css` corrigiram o salto.
+
 ## Como executar
 
 | Comando                | Verificação                                                         |

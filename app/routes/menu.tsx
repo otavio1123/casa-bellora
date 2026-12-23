@@ -26,10 +26,7 @@ export default function MenuRoute() {
 
   return (
     <>
-      <RouteMetadata
-        title="Cardápio — Casa Bellora"
-        description="Antipasti, massas, pratos principais, dolci e bebidas. Explore por categoria, busca e ingredientes."
-      />
+      <RouteMetadata page="menu" />
       <PageIntro
         eyebrow={menuContent.eyebrow}
         title={menuContent.title}

@@ -32,10 +32,7 @@ export default function GalleryRoute() {
 
   return (
     <>
-      <RouteMetadata
-        title="Galeria — Casa Bellora"
-        description="Um ensaio visual sobre ambiente, preparo e gastronomia italiana contemporânea."
-      />
+      <RouteMetadata page="gallery" />
       <PageIntro
         eyebrow={galleryContent.eyebrow}
         title={galleryContent.title}

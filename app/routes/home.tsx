@@ -14,10 +14,7 @@ export default function HomeRoute() {
 
   return (
     <>
-      <RouteMetadata
-        title="Casa Bellora — Ristorante Italiano"
-        description="Cozinha italiana contemporânea, massas abertas à mão e mesa sem pressa. Site de portfólio de um restaurante fictício."
-      />
+      <RouteMetadata page="home" />
 
       <section className="surface-dark bg-olive-900">
         <div className="container-page grid gap-12 pt-14 lg:min-h-[min(84vh,54rem)] lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16 lg:pt-16">

@@ -2,6 +2,10 @@ import { copyFile, mkdir, rm } from "node:fs/promises";
 import { dirname, join } from "node:path";
 
 import type { Config } from "@react-router/dev/config";
+import { loadEnv } from "vite";
+
+import { getIndexablePaths, parseSiteUrl } from "./app/content/seo";
+import { secureHtmlFiles, writeSearchFiles } from "./scripts/build-output";
 
 const prerenderedRoutes = [
   "/",
@@ -29,5 +33,13 @@ export default {
       rm(join(clientDirectory, "__not-found.data"), { force: true }),
       rm(join(clientDirectory, "__spa-fallback.html"), { force: true }),
     ]);
+
+    const htmlFiles = prerenderedRoutes
+      .filter((route) => route !== "/__not-found")
+      .map((route) => join(route, "index.html"));
+    const { VITE_SITE_URL } = loadEnv("production", process.cwd());
+
+    await secureHtmlFiles(clientDirectory, [...htmlFiles, "404.html"]);
+    await writeSearchFiles(clientDirectory, parseSiteUrl(VITE_SITE_URL), getIndexablePaths());
   },
 } satisfies Config;

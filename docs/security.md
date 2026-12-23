@@ -61,7 +61,8 @@ Cross-Origin-Opener-Policy: same-origin
 Observações:
 
 - `frame-ancestors` é preferível ao `X-Frame-Options`, mantido por compatibilidade.
-- O build atual contém scripts inline do React Router. `script-src 'self'` sozinho os bloquearia e impediria a hidratação; definir hashes ou outra solução antes da publicação, na Fase 07.
+- O React Router gera scripts inline que mudam a cada build. Por isso, `scripts/build-output.ts` calcula o hash de cada um e grava a CSP em uma tag `meta` de cada HTML. `frame-ancestors` não funciona em `meta` e vai no cabeçalho de `vercel.json`, com os demais.
+- `npm run start:static` aplica os cabeçalhos de `vercel.json`, para testar o build local com a mesma proteção.
 - CSP precisa ser validada com o build; ferramentas que injetem estilo inline podem exigir nonce/hash ou mudança de configuração.
 - HSTS só deve ser configurado no domínio HTTPS definitivo, com análise do impacto e pelo provedor adequado.
 - `connect-src 'self'` não autoriza criar endpoints; apenas limita conexões caso existam.

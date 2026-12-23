@@ -5,10 +5,7 @@ import { policiesContent } from "../content/pages";
 export default function PoliciesRoute() {
   return (
     <>
-      <RouteMetadata
-        title="Privacidade e termos — Casa Bellora"
-        description="Como o site da Casa Bellora trata privacidade, reservas e uso do conteúdo."
-      />
+      <RouteMetadata page="policies" />
       <PageIntro
         eyebrow={policiesContent.eyebrow}
         title={policiesContent.title}

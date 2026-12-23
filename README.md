@@ -53,7 +53,7 @@ Antes de enviar mudanças, execute `npm run check`, que roda formatação, lint,
 
 ## Próximo marco
 
-Adicionar as fotografias e iniciar a Fase 07, qualidade, SEO e segurança, conforme o [roadmap](docs/roadmap.md).
+Adicionar as fotografias e publicar na Vercel, conforme o [roadmap](docs/roadmap.md). Em produção, configurar `VITE_SITE_URL` como explicado em [SEO](docs/seo.md).
 
 ## Licença
 
