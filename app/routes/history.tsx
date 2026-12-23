@@ -9,10 +9,7 @@ import { historyContent, principles } from "../content/pages";
 export default function HistoryRoute() {
   return (
     <>
-      <RouteMetadata
-        title="Nossa história — Casa Bellora"
-        description="Conheça a casa italiana construída ao redor do tempo, da matéria e da mesa."
-      />
+      <RouteMetadata page="history" />
       <PageIntro eyebrow={historyContent.eyebrow} title={historyContent.title} />
 
       <Photo id="F-05" className="aspect-[3/2] w-full lg:aspect-[21/9]" priority />

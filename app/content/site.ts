@@ -8,6 +8,7 @@ export const siteContent = {
   descriptor: "Ristorante Italiano",
   slogan: "Onde o tempo encontra a mesa.",
   disclosure: "Projeto de portfólio. O restaurante é fictício.",
+  themeColor: "#f4efe5",
 } as const;
 
 export const author = {

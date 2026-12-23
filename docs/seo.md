@@ -24,6 +24,14 @@ SEO aqui serve para apresentar corretamente um case de portfólio, não para pos
 
 Indexar cardápio e galeria é uma proposta; se o site for apresentado apenas como demo privada, todo o projeto pode receber `noindex`. A decisão deve acompanhar o ambiente e a URL final.
 
+## Implementação
+
+- Títulos, descrições e indexação de cada página ficam em `app/content/seo.ts`.
+- `VITE_SITE_URL` define o endereço de produção e precisa começar com `https://`. Na Vercel, configurar somente no ambiente Production.
+- Sem essa variável, todas as páginas recebem `noindex, nofollow`, o `robots.txt` bloqueia buscadores e não há sitemap, canonical nem imagem social.
+- Com a variável, o build gera `robots.txt`, `sitemap.xml` e endereços absolutos, seguindo o mapa proposto acima. Configurá-la em produção equivale a aprovar P-019 e P-020.
+- `public/social.png` é usada em todas as páginas até existirem as fotografias.
+
 ## Metadados por rota
 
 Cada página deve definir:

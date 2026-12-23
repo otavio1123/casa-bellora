@@ -16,9 +16,29 @@
   src: url("../assets/fonts/inter-latin.woff2") format("woff2");
 }
 
+@font-face {
+  font-family: "Cormorant Fallback";
+  font-weight: 500 600;
+  src: local("Georgia");
+  size-adjust: 88.4%;
+  ascent-override: 104.6%;
+  descent-override: 32.5%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  font-weight: 400 600;
+  src: local("Arial"), local("Roboto");
+  size-adjust: 104.8%;
+  ascent-override: 92.5%;
+  descent-override: 23%;
+  line-gap-override: 0%;
+}
+
 @theme {
-  --font-display: "Cormorant Garamond", Georgia, serif;
-  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Cormorant Garamond", "Cormorant Fallback", Georgia, serif;
+  --font-sans: "Inter", "Inter Fallback", system-ui, sans-serif;
   --color-olive-900: #233d32;
   --color-cream-100: #f4efe5;
   --color-brown-700: #563a29;

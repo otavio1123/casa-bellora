@@ -122,6 +122,8 @@ Além do escopo original, esta fase entregou o visual da 404 e a página `/polit
 
 ## Fase 07 — Qualidade, SEO e hardening
 
+**Estado:** implementada em 22/12/2026 na branch `feature/seo-security-performance`. Faltam o Lighthouse e os cartões sociais, que serão conferidos no endereço publicado, os testes em Firefox e Safari e o orçamento de imagens, que depende das fotografias.
+
 **Objetivo:** preparar um release público responsável.
 
 **Entregas**

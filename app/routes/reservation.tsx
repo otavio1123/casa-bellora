@@ -19,10 +19,7 @@ export default function ReservationRoute() {
 
   return (
     <>
-      <RouteMetadata
-        title="Reservas — Casa Bellora"
-        description="Escolha data, horário e número de pessoas. Demonstração de portfólio, sem reserva real."
-      />
+      <RouteMetadata page="reservation" />
       <PageIntro
         eyebrow={reservationContent.eyebrow}
         title={reservationContent.title}
