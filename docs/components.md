@@ -42,13 +42,13 @@ Não criar wrappers de layout se classes e elementos semânticos forem mais clar
 
 ### `DisclosureBanner`
 
-- Informa de modo persistente que o projeto é fictício.
+- O aviso de projeto fictício fica no rodapé (D-010).
 - Não é dismissible, pois a transparência não é preferência temporária.
 - Texto curto; links apenas se houver página explicativa aprovada.
 
 ### `SiteFooter`
 
-- Marca, slogan, navegação, aviso fictício e créditos obrigatórios.
+- Marca, slogan, navegação, aviso fictício, crédito do autor e LinkedIn.
 - Não contém endereço, horário, telefone, e-mail ou redes inventadas.
 
 ## Primitivos de interface
@@ -144,11 +144,11 @@ Não criar wrappers de layout se classes e elementos semânticos forem mais clar
 - Os campos não têm atributo `name`: um envio nativo antes da hidratação não coloca valores na URL.
 
 - Estado local e efêmero; sem biblioteca inicialmente.
-- Campos: nome fictício, data, horário, pessoas e observações opcionais.
+- Campos: nome, data, horário, pessoas e observações opcionais.
 - Não inclui e-mail, telefone, consentimento de marketing ou checkbox enganoso.
 - Submissão chama apenas validação e mudança de estado local.
 
-### `SimulationConfirmation`
+### `ReservationConfirmation`
 
 - Afirma que nenhuma reserva foi criada e nenhum dado foi armazenado.
 - Permite reiniciar, limpando o estado em memória.
@@ -190,7 +190,7 @@ Se o React Router e os headings não produzirem anúncio suficiente em navegaç�
 | História | `PageIntro`, `ManifestoBlock`, `PrincipleCard`, `ImageFigure`                               |
 | Cardápio | `MenuSearch`, `CategoryFilter`, `ActiveFilters`, `DishCard`, `DishDialog`, `MenuEmptyState` |
 | Galeria  | `PageIntro`, `GalleryGrid`, `ImageFigure`                                                   |
-| Reservas | `Notice`, `ReservationForm`, `FormField`, `ErrorSummary`, `SimulationConfirmation`          |
+| Reservas | `Notice`, `ReservationForm`, `FormField`, `ErrorSummary`, `ReservationConfirmation`         |
 | Contato  | `PageIntro`, `PrincipleCard`, `Notice`                                                      |
 | 404      | `NotFoundView`, `Button`/`TextLink`, `ResponsiveImage`                                      |
 

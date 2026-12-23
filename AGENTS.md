@@ -10,9 +10,9 @@ Mais de uma ferramenta de IA trabalha neste repositório, uma de cada vez. Estas
 
 ## Limites do projeto
 
-- O restaurante é fictício e o site deve deixar isso claro.
+- O restaurante é fictício. O site usa linguagem realista, com aviso discreto no rodapé de todas as páginas, na reserva, no contato e nas políticas (D-010). Não remover esses avisos.
 - Somente frontend: sem backend, banco de dados, autenticação, pagamento ou analytics.
-- A reserva é uma simulação. Não enviar nem armazenar dados.
+- A reserva é uma demonstração. Não enviar nem armazenar dados.
 - Não inventar avaliações, prêmios, endereço ou contato apresentados como reais.
 - Não tratar uma decisão pendente como aprovada.
 - Não adicionar dependências sem aprovação do responsável.

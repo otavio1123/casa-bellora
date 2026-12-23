@@ -1,6 +1,5 @@
 import { Link } from "react-router";
 
-import { Notice } from "../components/notice";
 import { PageIntro } from "../components/page-intro";
 import { Photo } from "../components/photo";
 import { RouteMetadata } from "../components/route-metadata";
@@ -11,12 +10,10 @@ export default function HistoryRoute() {
   return (
     <>
       <RouteMetadata
-        title="História conceitual — Casa Bellora"
-        description="Uma casa italiana imaginada ao redor do tempo, da matéria e da mesa. Projeto fictício de portfólio."
+        title="Nossa história — Casa Bellora"
+        description="Conheça a casa italiana construída ao redor do tempo, da matéria e da mesa."
       />
-      <PageIntro eyebrow={historyContent.eyebrow} title={historyContent.title}>
-        <Notice className="mt-8">{historyContent.notice}</Notice>
-      </PageIntro>
+      <PageIntro eyebrow={historyContent.eyebrow} title={historyContent.title} />
 
       <Photo id="F-05" className="aspect-[3/2] w-full lg:aspect-[21/9]" priority />
 
@@ -50,7 +47,7 @@ export default function HistoryRoute() {
           <Photo id="F-07" className="aspect-[4/5] w-full" />
         </div>
         <Link className="button-primary mt-12" to="/cardapio">
-          Conhecer o cardápio demonstrativo
+          Conhecer o cardápio
         </Link>
       </div>
     </>

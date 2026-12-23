@@ -14,8 +14,8 @@ export default function HomeRoute() {
   return (
     <>
       <RouteMetadata
-        title="Casa Bellora — Restaurante italiano fictício"
-        description="Conheça Casa Bellora, um projeto conceitual de restaurante italiano com narrativa editorial e cardápio digital."
+        title="Casa Bellora — Ristorante Italiano"
+        description="Cozinha italiana contemporânea, massas abertas à mão e mesa sem pressa. Site de portfólio de um restaurante fictício."
       />
 
       <section className="grid lg:min-h-[min(80vh,52rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
@@ -29,7 +29,7 @@ export default function HomeRoute() {
               Explorar o cardápio
             </Link>
             <Link className="text-link" to="/reservas">
-              Simular uma reserva
+              Reservar uma mesa
             </Link>
           </div>
         </div>
@@ -50,7 +50,7 @@ export default function HomeRoute() {
             <h2 id="destaques" className="section-title">
               {featured.title}
             </h2>
-            <p className="mt-3">{featured.notice}</p>
+            <p className="mt-3">{featured.text}</p>
           </div>
           <Link className="text-link" to="/cardapio">
             Ver cardápio completo
@@ -111,7 +111,7 @@ export default function HomeRoute() {
             <p className="mt-3 max-w-[56ch] leading-7">{reservation.text}</p>
           </div>
           <Link className="button-inverse" to="/reservas">
-            Simular reserva
+            Reservar mesa
           </Link>
         </div>
       </section>

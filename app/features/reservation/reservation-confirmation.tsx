@@ -3,8 +3,15 @@ import { useEffect, useRef } from "react";
 import { Link } from "react-router";
 
 import { reservationContent } from "../../content/pages";
+import { formatDate } from "../../lib/format";
+import { describeGuests, type ReservationValues } from "./validation";
 
-export function SimulationConfirmation({ onRestart }: { onRestart: () => void }) {
+interface ReservationConfirmationProps {
+  reservation: ReservationValues;
+  onRestart: () => void;
+}
+
+export function ReservationConfirmation({ reservation, onRestart }: ReservationConfirmationProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
@@ -17,10 +24,14 @@ export function SimulationConfirmation({ onRestart }: { onRestart: () => void })
       <h2 ref={headingRef} tabIndex={-1} className="section-title mt-5">
         {reservationContent.success.title}
       </h2>
-      <p className="mt-4 max-w-[48ch] text-lg leading-8">{reservationContent.success.text}</p>
+      <p className="mt-4 max-w-[48ch] text-lg leading-8">
+        Mesa para {describeGuests(Number(reservation.guests))} em {formatDate(reservation.date)}, às{" "}
+        {reservation.time}, em nome de {reservation.name.trim()}.
+      </p>
+      <p className="mt-3 text-sm">{reservationContent.success.notice}</p>
       <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
         <button type="button" className="button-primary" onClick={onRestart}>
-          Iniciar nova simulação
+          Fazer outra reserva
         </button>
         <Link className="text-link" to="/cardapio">
           Explorar o cardápio

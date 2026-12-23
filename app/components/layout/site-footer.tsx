@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 
-import { footerItems, siteContent } from "../../content/site";
+import { author, footerItems, siteContent } from "../../content/site";
 
 export function SiteFooter() {
   return (
@@ -22,8 +22,19 @@ export function SiteFooter() {
           </ul>
         </nav>
         <div className="text-sm text-cream-100/80">
-          <p>{siteContent.disclosure}</p>
-          <p className="mt-3">© 2026 Casa Bellora · Projeto de portfólio</p>
+          <p>© 2026 {siteContent.name}</p>
+          <p className="mt-2">{siteContent.disclosure}</p>
+          <p className="mt-2">
+            Feito por {author.name} ·{" "}
+            <a
+              className="footer-link underline underline-offset-4"
+              href={author.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn <span className="sr-only">de {author.name} (abre em nova aba)</span>
+            </a>
+          </p>
         </div>
       </div>
     </footer>

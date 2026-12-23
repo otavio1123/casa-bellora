@@ -18,13 +18,13 @@ Embora o MVP seja estático, ainda existem riscos de cadeia de dependências, co
 
 ## Formulário de reserva
 
-- Solicitar somente nome fictício, data, horário, pessoas e observação opcional.
-- Informar antes dos campos: simulação local, sem envio, armazenamento ou confirmação real.
+- Solicitar somente nome, data, horário, pessoas e observação opcional.
+- Informar junto ao botão de envio e na confirmação: demonstração, sem envio, armazenamento ou reserva real.
 - Não pedir e-mail, telefone, documento, endereço, dados de pagamento ou necessidades médicas.
 - Validar no cliente para experiência, sem alegar que isso é uma barreira de segurança de servidor.
 - Não gravar em `localStorage`, `sessionStorage`, IndexedDB, cookies, URL ou logs.
 - Não conectar a `fetch`, `XMLHttpRequest`, beacon, serviço de formulário ou automação.
-- Limpar o estado quando a pessoa reiniciar a simulação; atualização da página naturalmente descarta os dados.
+- Limpar o estado quando a pessoa iniciar outra reserva; atualização da página naturalmente descarta os dados.
 - Observações devem ter limite curto e ser tratadas como texto, nunca HTML.
 
 ## Dependências
@@ -93,5 +93,5 @@ Decisão aprovada: nenhum analytics no MVP. Não instalar SDK, pixel, tag manage
 - CSP e demais headers aparecem nas respostas do host sem quebrar o site.
 - Não há conteúdo HTML não sanitizado ou `dangerouslySetInnerHTML`.
 - Recursos são carregados por HTTPS e, preferencialmente, da mesma origem.
-- Avisos de caráter fictício aparecem em todas as rotas.
+- O aviso de caráter fictício aparece no rodapé de todas as rotas.
 - Não existem endereço real, mapa, telefone, avaliações ou schema de restaurante.

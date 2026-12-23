@@ -9,7 +9,7 @@ export default function NotFoundRoute() {
     <>
       <RouteMetadata
         title="Página não encontrada — Casa Bellora"
-        description="Esta página não faz parte do projeto conceitual Casa Bellora."
+        description="A página procurada não existe no site da Casa Bellora."
       />
       <section className="container-page grid items-center gap-12 py-section md:grid-cols-2 lg:gap-20">
         <div>

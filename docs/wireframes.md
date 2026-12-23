@@ -1,5 +1,7 @@
 # Wireframes textuais e jornadas
 
+> Desde D-010, a faixa superior e os rótulos de simulação foram removidos. O aviso de portfólio fica no rodapé, na reserva, no contato e nas políticas.
+
 Wireframes de baixa fidelidade para orientar hierarquia, conteúdo e comportamento. Eles não definem medidas finais nem autorizam implementação. A referência canônica dos textos é [content.md](content.md) e a dos componentes é [components.md](components.md).
 
 ## Estrutura global

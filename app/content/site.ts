@@ -7,8 +7,12 @@ export const siteContent = {
   name: "Casa Bellora",
   descriptor: "Ristorante Italiano",
   slogan: "Onde o tempo encontra a mesa.",
-  disclosure:
-    "Projeto conceitual de um restaurante fictício. Nenhuma reserva ou atendimento é realizado.",
+  disclosure: "Projeto de portfólio. O restaurante é fictício.",
+} as const;
+
+export const author = {
+  name: "Otávio Ribeiro",
+  linkedin: "https://www.linkedin.com/in/otavio-ramos-dev",
 } as const;
 
 export const navigationItems = [
@@ -21,6 +25,6 @@ export const navigationItems = [
 
 export const footerItems = [
   ...navigationItems,
-  { href: "/reservas", label: "Simular reserva" },
+  { href: "/reservas", label: "Reservar mesa" },
   { href: "/politicas", label: "Privacidade e termos" },
 ] as const satisfies readonly NavigationItem[];

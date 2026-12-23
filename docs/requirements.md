@@ -21,7 +21,7 @@ A página inicial deve apresentar proposta, pratos em destaque, ambiente e chama
 
 **Critérios de aceitação**
 
-- O primeiro viewport identifica nome, natureza italiana e caráter fictício/demonstrativo.
+- O primeiro viewport identifica nome, natureza italiana. O caráter fictício aparece no rodapé (D-010).
 - As chamadas conduzem às rotas corretas.
 - Pratos em destaque são derivados da mesma fonte de dados do cardápio, sem duplicação manual.
 
@@ -31,7 +31,7 @@ A página deve contar uma narrativa original e fictícia, sem alegações verifi
 
 **Critérios de aceitação**
 
-- O conteúdo declara que a história foi criada para demonstração.
+- O rodapé informa que o restaurante é fictício.
 - Não há nomes de chefs reais, prêmios, imprensa ou datas apresentadas como fatos comerciais.
 - A leitura mantém ordem semântica coerente sem depender da composição visual.
 
@@ -45,7 +45,7 @@ O cardápio deve listar pratos demonstrativos organizados em categorias.
 - O conjunto inicial contém 24 itens únicos nas seis categorias de [content.md](content.md).
 - Categorias podem ser percorridas por links ou controles operáveis por teclado.
 - Estado vazio e erro de dados têm mensagens compreensíveis.
-- Preços são formatados de modo consistente e rotulados como demonstrativos no contexto da página.
+- Preços são formatados de modo consistente, com o caráter demonstrativo informado nas políticas.
 
 ### RF-05 — Busca e filtros
 
@@ -69,7 +69,7 @@ Cada prato deve expor descrição, ingredientes, preço e informações alimenta
 - O detalhe é acessível por teclado e não depende apenas de hover.
 - O detalhe abre em modal com nome acessível, foco inicial, contenção de foco, `Escape`, botão de fechar e retorno de foco ao card acionador.
 - A fotografia possui texto alternativo útil ou `alt=""` quando decorativa.
-- Existe aviso para confirmar alergênicos diretamente com um estabelecimento real; não se promete ausência de contaminação cruzada.
+- Existe aviso para tratar alergias com a equipe, e as políticas informam que os ingredientes são demonstrativos; não se promete ausência de contaminação cruzada.
 
 ### RF-07 — Galeria
 
@@ -88,9 +88,9 @@ O formulário deve simular uma solicitação de reserva apenas no navegador.
 **Critérios de aceitação**
 
 - Antes dos campos, informa que a reserva não será enviada, confirmada ou armazenada.
-- Campos mínimos propostos: nome fictício, data, horário, número de pessoas e observações opcionais; e-mail/telefone não são solicitados no MVP.
+- Campos mínimos: nome, data, horário, número de pessoas e observações opcionais; e-mail/telefone não são solicitados no MVP.
 - Validação ocorre no envio e associa mensagens aos campos, preservando valores e levando o foco ao resumo de erros.
-- Sucesso mostra confirmação explicitamente simulada e permite reiniciar.
+- Sucesso mostra o resumo da reserva, o aviso de que nenhuma mesa foi reservada e permite reiniciar.
 - Nenhuma requisição de rede, `localStorage`, cookie ou analytics contém valores do formulário.
 
 ### RF-09 — Contato demonstrativo
@@ -115,12 +115,12 @@ Rotas desconhecidas devem mostrar uma página personalizada com recuperação si
 
 ### RF-11 — Transparência permanente
 
-O caráter fictício deve permanecer evidente durante toda a experiência.
+O caráter fictício deve ser informado de forma discreta em toda a experiência (D-010).
 
 **Critérios de aceitação**
 
 - Todas as páginas apresentam aviso no rodapé.
-- Reservas, contato, preços e horários recebem aviso contextual.
+- Reserva e contato recebem aviso contextual.
 - Não há schema, mapa, review, contador ou chamada que sugira uma operação comercial real.
 
 ### RF-12 — Privacidade e termos
@@ -211,7 +211,7 @@ Estes critérios autorizam a avaliação da Fase 03, mas não iniciam a implemen
 - O spike de P-004 demonstra HTML estático por rota, navegação direta e estratégia de `404.html`; qualquer falha reabre a decisão antes das páginas completas.
 - ESLint, Prettier, TypeScript, Vitest e React Testing Library têm scripts locais reprodutíveis e passam em um teste inicial.
 - Lucide é importado por ícone; Motion, analytics, biblioteca de estado e biblioteca de formulário não aparecem nas dependências.
-- Shell global contém skip link, aviso fictício, cabeçalho, navegação acessível, `main` e rodapé.
+- Shell global contém skip link, cabeçalho, navegação acessível, `main` e rodapé.
 - Menu mobile abre/fecha com teclado, restaura foco e respeita movimento reduzido.
 - Tokens tipográficos, espaçamento, cores, foco e container estão documentados no código sem implementar o visual completo das páginas.
 - Nenhum ativo fotográfico entra sem registro em [assets.md](assets.md).

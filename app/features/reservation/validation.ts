@@ -32,6 +32,10 @@ export const emptyReservation: ReservationValues = {
   notes: "",
 };
 
+export function describeGuests(guests: number) {
+  return guests === 1 ? "1 pessoa" : `${guests} pessoas`;
+}
+
 export function toDateInputValue(date: Date) {
   const month = String(date.getMonth() + 1).padStart(2, "0");
   const day = String(date.getDate()).padStart(2, "0");
@@ -43,7 +47,7 @@ export function validateReservation(values: ReservationValues, today: string): R
   const name = values.name.trim();
   const guests = Number(values.guests);
 
-  if (name.length < 2) errors.name = "Informe um nome fictício com pelo menos 2 letras.";
+  if (name.length < 2) errors.name = "Informe um nome com pelo menos 2 letras.";
   else if (name.length > maxNameLength) {
     errors.name = `Use no máximo ${maxNameLength} caracteres no nome.`;
   }

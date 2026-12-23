@@ -55,7 +55,7 @@ export function SiteHeader() {
         </nav>
 
         <Link className="button-primary hidden lg:inline-flex" to="/reservas">
-          Simular reserva
+          Reservar mesa
         </Link>
 
         <button
@@ -95,7 +95,7 @@ export function SiteHeader() {
               to="/reservas"
               onClick={() => closeMenu()}
             >
-              Simular reserva
+              Reservar mesa
             </NavLink>
             <button
               className="button-secondary mt-3"

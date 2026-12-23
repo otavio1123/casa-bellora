@@ -40,16 +40,16 @@ Não usar `keywords` meta, textos escondidos ou repetição artificial de termos
 
 ## Metadados individuais propostos
 
-| Rota         | Título preliminar                            | Descrição preliminar                                                                                            | Imagem social                     |
-| ------------ | -------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------- |
-| `/`          | Casa Bellora — Restaurante italiano fictício | Conheça Casa Bellora, um projeto conceitual de restaurante italiano com narrativa editorial e cardápio digital. | F-19 principal                    |
-| `/historia`  | História conceitual — Casa Bellora           | Uma casa italiana imaginada ao redor do tempo, da matéria e da mesa. Projeto fictício de portfólio.             | Derivação de F-05                 |
-| `/cardapio`  | Cardápio demonstrativo — Casa Bellora        | Explore 24 pratos e bebidas fictícios por categoria, busca e ingredientes, com preços demonstrativos em BRL.    | Derivação de F-10                 |
-| `/galeria`   | Galeria conceitual — Casa Bellora            | Um ensaio visual fictício sobre ambiente, preparo e gastronomia italiana contemporânea.                         | Derivação de F-03                 |
-| `/reservas`  | Simulação de reserva — Casa Bellora          | Teste um formulário local de reserva demonstrativa. Nenhum dado é enviado ou armazenado.                        | F-19 sem chamada comercial        |
-| `/contato`   | Sobre este projeto — Casa Bellora            | Saiba como o conceito Casa Bellora explora design editorial, acessibilidade e desenvolvimento frontend.         | F-19 sem chamada comercial        |
-| `/politicas` | Privacidade e termos — Casa Bellora          | Como o projeto fictício Casa Bellora trata privacidade, reservas simuladas e uso do conteúdo.                   | Sem imagem específica             |
-| 404          | Página não encontrada — Casa Bellora         | Esta página não faz parte do projeto conceitual Casa Bellora.                                                   | Sem Open Graph específico ou F-20 |
+| Rota         | Título preliminar                    | Descrição preliminar                                                                                                  | Imagem social                     |
+| ------------ | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| `/`          | Casa Bellora — Ristorante Italiano   | Cozinha italiana contemporânea, massas abertas à mão e mesa sem pressa. Site de portfólio de um restaurante fictício. | F-19 principal                    |
+| `/historia`  | Nossa história — Casa Bellora        | Conheça a casa italiana construída ao redor do tempo, da matéria e da mesa.                                           | Derivação de F-05                 |
+| `/cardapio`  | Cardápio — Casa Bellora              | Antipasti, massas, pratos principais, dolci e bebidas. Explore por categoria, busca e ingredientes.                   | Derivação de F-10                 |
+| `/galeria`   | Galeria — Casa Bellora               | Um ensaio visual sobre ambiente, preparo e gastronomia italiana contemporânea.                                        | Derivação de F-03                 |
+| `/reservas`  | Reservas — Casa Bellora              | Escolha data, horário e número de pessoas. Demonstração de portfólio, sem reserva real.                               | F-19 sem chamada comercial        |
+| `/contato`   | Contato — Casa Bellora               | Conheça o projeto Casa Bellora e fale com quem desenvolveu o site.                                                    | F-19 sem chamada comercial        |
+| `/politicas` | Privacidade e termos — Casa Bellora  | Como o site da Casa Bellora trata privacidade, reservas e uso do conteúdo.                                            | Sem imagem específica             |
+| 404          | Página não encontrada — Casa Bellora | A página procurada não existe no site da Casa Bellora.                                                                | Sem Open Graph específico ou F-20 |
 
 Descrições finais dependem da aprovação de P-018. Canonical depende do domínio de P-019. Reserva, contato e 404 seguem a política de indexação proposta, independentemente de terem HTML prerenderizado.
 

@@ -19,7 +19,7 @@ function renderReservation() {
 }
 
 async function fillValidReservation(user: ReturnType<typeof userEvent.setup>) {
-  await user.type(screen.getByLabelText("Nome fictício"), "Bianca Fictícia");
+  await user.type(screen.getByLabelText("Nome"), "Bianca Fictícia");
   fireEvent.change(screen.getByLabelText("Data"), { target: { value: "2999-01-15" } });
   await user.selectOptions(screen.getByLabelText("Horário"), "20:00");
   await user.selectOptions(screen.getByLabelText("Pessoas"), "2");
@@ -29,16 +29,16 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-describe("reserva simulada", () => {
+describe("reserva", () => {
   it("associa os erros aos campos, foca o resumo e preserva os valores", async () => {
     const user = userEvent.setup();
     const { container } = renderReservation();
-    await user.type(screen.getByLabelText("Nome fictício"), "Bianca");
+    await user.type(screen.getByLabelText("Nome"), "Bianca");
 
-    await user.click(screen.getByRole("button", { name: "Concluir simulação" }));
+    await user.click(screen.getByRole("button", { name: "Reservar mesa" }));
 
     expect(screen.getByRole("group", { name: "Revise os campos abaixo" })).toHaveFocus();
-    expect(screen.getByLabelText("Nome fictício")).toHaveValue("Bianca");
+    expect(screen.getByLabelText("Nome")).toHaveValue("Bianca");
     expect(screen.getByLabelText("Data")).toHaveAccessibleDescription("Escolha uma data.");
     expect(screen.getByLabelText("Horário")).toBeInvalid();
     expect((await runAxe(container)).violations).toEqual([]);
@@ -55,19 +55,29 @@ describe("reserva simulada", () => {
     const { router } = renderReservation();
 
     await fillValidReservation(user);
-    await user.click(screen.getByRole("button", { name: "Concluir simulação" }));
+    await user.click(screen.getByRole("button", { name: "Reservar mesa" }));
 
-    expect(screen.getByRole("heading", { name: "Simulação concluída" })).toHaveFocus();
-    expect(screen.getByText(/Nenhuma reserva foi criada/)).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Reserva concluída" })).toHaveFocus();
+    expect(
+      screen.getByText(/Mesa para 2 pessoas em 15 de janeiro de 2999, às 20:00, em nome de Bianca/),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/nenhuma mesa foi reservada de verdade/)).toBeInTheDocument();
     expect(fetchSpy).not.toHaveBeenCalled();
     expect(requestSpy).not.toHaveBeenCalled();
     expect(storageSpy).not.toHaveBeenCalled();
     expect(document.cookie).toBe("");
     expect(router.state.location.search).toBe("");
 
-    await user.click(screen.getByRole("button", { name: "Iniciar nova simulação" }));
-    expect(screen.getByLabelText("Nome fictício")).toHaveValue("");
-    expect(screen.getByLabelText("Nome fictício")).toHaveFocus();
+    await user.click(screen.getByRole("button", { name: "Fazer outra reserva" }));
+    expect(screen.getByLabelText("Nome")).toHaveValue("");
+    expect(screen.getByLabelText("Nome")).toHaveFocus();
+  });
+
+  it("avisa antes do envio que a reserva é uma demonstração", () => {
+    renderReservation();
+    expect(
+      screen.getByText(/nada é enviado, guardado ou reservado de verdade/),
+    ).toBeInTheDocument();
   });
 
   it("não usa nomes de campo que um envio nativo colocaria na URL", () => {
