@@ -11,7 +11,7 @@ export function SiteFooter() {
           <p className="mt-2 text-sm text-cream-100/80">{siteContent.slogan}</p>
         </div>
         <nav aria-label="Navegação do rodapé">
-          <ul className="grid gap-x-8 gap-y-2 sm:grid-cols-2">
+          <ul className="grid gap-x-8 sm:grid-cols-2">
             {footerItems.map((item) => (
               <li key={item.href}>
                 <Link className="footer-link" to={item.href}>
@@ -25,7 +25,8 @@ export function SiteFooter() {
           <p>© 2026 {siteContent.name}</p>
           <p className="mt-2">{siteContent.disclosure}</p>
           <p className="mt-2">
-            Feito por {author.name} ·{" "}
+            Feito por {author.name}
+            {" · "}
             <a
               className="footer-link underline underline-offset-4"
               href={author.linkedin}

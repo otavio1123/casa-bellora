@@ -1,5 +1,6 @@
 import { getRobots, type PageId, pageMetadata, parseSiteUrl, socialImage } from "../content/seo";
 import { siteContent } from "../content/site";
+import { createStructuredData } from "../content/structured-data";
 
 interface RouteMetadataProps {
   page: PageId;
@@ -33,6 +34,9 @@ export function RouteMetadata({ page, siteUrl = configuredSiteUrl }: RouteMetada
           <meta property="og:image:height" content={String(socialImage.height)} />
           <meta property="og:image:alt" content={socialImage.alt} />
         </>
+      ) : null}
+      {page === "home" ? (
+        <script type="application/ld+json">{JSON.stringify(createStructuredData(siteUrl))}</script>
       ) : null}
     </>
   );

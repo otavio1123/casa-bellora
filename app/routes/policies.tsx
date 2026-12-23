@@ -18,7 +18,7 @@ export default function PoliciesRoute() {
             className="grid gap-4 border-t border-line py-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:gap-16"
           >
             <h2 className="font-display text-subheading text-olive-900">{section.title}</h2>
-            <div className="max-w-[65ch] space-y-4 leading-7">
+            <div className="max-w-[54ch] space-y-4 leading-7">
               {section.paragraphs.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}

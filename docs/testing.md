@@ -39,6 +39,16 @@ As oito rotas foram `/`, `/historia`, `/cardapio`, `/galeria`, `/reservas`, `/co
 
 Uma repetição em 320 px no build final, com o computador com menos de 1 GB de memória livre, oscilou muito: a página inicial ficou entre 1,58 e 1,62 s em três medições seguidas, depois de um pico isolado de 8,27 s, e `/historia` variou de 3,08 a 4,41 s. No mesmo período, `/contato`, que não tem fotografia, variou de 1,87 a 4,09 s, o que aponta para a carga da máquina. CLS 0, sem imagens quebradas nem overflow. O LCP precisa ser confirmado com Lighthouse no endereço publicado.
 
+### Lighthouse no site publicado
+
+PageSpeed Insights de 23/12/2026, página inicial em `https://otavio1123.github.io/casa-bellora/`, celular emulado e 4G lento, com Lighthouse 13.9.0. Uma única execução.
+
+| Desempenho | Acessibilidade | Boas práticas | SEO | LCP   | TBT  | CLS |
+| ---------- | -------------- | ------------- | --- | ----- | ---- | --- |
+| 100        | 100            | 100           | 63  | 1,8 s | 0 ms | 0   |
+
+A nota de SEO cai somente pelo `noindex` intencional. O LCP confirma que a oscilação local vinha da máquina. No mesmo dia, as sete páginas e a 404 não tiveram rolagem horizontal em 320, 390, 480, 768, 1024, 1440 e 1920 px, nem violações do axe em 390 e 1440 px, no Edge.
+
 ## Como executar
 
 | Comando                                            | Verificação                                                         |
