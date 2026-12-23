@@ -256,6 +256,23 @@ export const menuItems: readonly MenuItem[] = [
   },
 ];
 
-const featuredIds = ["burrata-uvas-pistache", "tagliatelle-ragu-bianco", "tiramisu-bellora"];
+function pickItems(ids: readonly string[]) {
+  return ids.flatMap((id) => menuItems.filter((item) => item.id === id));
+}
 
-export const featuredItems = menuItems.filter((item) => featuredIds.includes(item.id));
+export const featuredItems = pickItems([
+  "tagliatelle-ragu-bianco",
+  "burrata-uvas-pistache",
+  "tiramisu-bellora",
+]);
+
+export const previewItems = pickItems([
+  "focaccia-bellora",
+  "crudo-atum-laranja",
+  "spaghetti-limone",
+  "risotto-zafferano",
+  "robalo-funcho",
+  "melanzana-brace",
+  "torta-caprese",
+  "spritz-bergamotto",
+]);

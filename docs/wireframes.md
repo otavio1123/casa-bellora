@@ -43,25 +43,26 @@ Wireframes de baixa fidelidade para orientar hierarquia, conteúdo e comportamen
 ### Desktop
 
 ```text
-[Hero 65–80vh: texto à esquerda | fotografia ampla à direita]
-[Eyebrow fictício]
+[Hero verde-oliva: texto à esquerda | fotografia em arco à direita, apoiada na base]
 [H1 Casa Bellora]
 [Slogan]
 [Introdução curta]
-[Explorar cardápio] [Simular reserva]
+[Explorar o cardápio] [Reservar uma mesa]
 
-[Manifesto curto em largura de leitura]
+[Destaques: 1 prato grande | 2 pratos menores]
 
-[Destaques do cardápio: 3 cards com fotografia]
+[Prévia do cardápio: 8 itens com linha pontilhada e preço, em 2 colunas]
 [Ver cardápio completo]
 
-[História: fotografia vertical | texto e 3 princípios]
+[Manifesto em letras grandes sobre faixa verde-oliva]
+
+[História: fotografia em arco | texto e 3 princípios]
 [Conhecer a história]
 
 [Mosaico de ambiente: 1 imagem ampla + 2 detalhes]
 [Ver galeria]
 
-[Faixa final de reserva demonstrativa]
+[Faixa final de reserva]
 ```
 
 ### Mobile
@@ -69,7 +70,7 @@ Wireframes de baixa fidelidade para orientar hierarquia, conteúdo e comportamen
 - Hero empilhado: texto primeiro e fotografia 4:5 depois; CTA principal em largura confortável, secundário como link.
 - Destaques em lista vertical; não usar carrossel obrigatório.
 - História e galeria seguem a ordem textual antes de composições decorativas.
-- Faixa final repete o aviso de simulação sem exigir que a pessoa volte ao topo.
+- Os dois pratos menores usam fotografia ao lado do texto para encurtar a página.
 
 ## História — `/historia`
 

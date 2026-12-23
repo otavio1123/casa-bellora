@@ -2,14 +2,15 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router";
 
 import { DishCard } from "../components/dish-card";
+import { MenuPreview } from "../components/menu-preview";
 import { Photo } from "../components/photo";
 import { RouteMetadata } from "../components/route-metadata";
 import { TopicList } from "../components/topic-list";
-import { featuredItems } from "../content/menu";
+import { featuredItems, previewItems } from "../content/menu";
 import { homeContent, principles } from "../content/pages";
 
 export default function HomeRoute() {
-  const { featured, history, ambience, reservation } = homeContent;
+  const { featured, menuPreview, history, ambience, reservation } = homeContent;
 
   return (
     <>
@@ -18,58 +19,77 @@ export default function HomeRoute() {
         description="Cozinha italiana contemporânea, massas abertas à mão e mesa sem pressa. Site de portfólio de um restaurante fictício."
       />
 
-      <section className="grid lg:min-h-[min(80vh,52rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
-        <div className="hero-copy">
-          <p className="eyebrow">{homeContent.eyebrow}</p>
-          <h1 className="mt-5 font-display text-display text-olive-900">{homeContent.title}</h1>
-          <p className="mt-5 font-display text-heading text-brown-700">{homeContent.slogan}</p>
-          <p className="mt-6 max-w-[48ch] text-lg leading-8">{homeContent.introduction}</p>
-          <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
-            <Link className="button-primary" to="/cardapio">
-              Explorar o cardápio
-            </Link>
-            <Link className="text-link" to="/reservas">
-              Reservar uma mesa
-            </Link>
+      <section className="surface-dark bg-olive-900">
+        <div className="container-page grid gap-12 pt-14 lg:min-h-[min(84vh,54rem)] lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16 lg:pt-16">
+          <div className="self-center lg:pb-16">
+            <h1 className="font-display text-display">{homeContent.title}</h1>
+            <p className="mt-7 font-display text-title text-balance text-gold-500">
+              {homeContent.slogan}
+            </p>
+            <p className="mt-6 max-w-[44ch] text-lg leading-8">{homeContent.introduction}</p>
+            <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
+              <Link className="button-inverse" to="/cardapio">
+                Explorar o cardápio
+              </Link>
+              <Link className="text-link" to="/reservas">
+                Reservar uma mesa
+              </Link>
+            </div>
           </div>
-        </div>
-        <div className="relative aspect-[4/5] sm:aspect-[16/10] lg:aspect-auto">
-          <Photo id="F-01" className="absolute inset-0 size-full" priority />
+          <div className="arch-frame mx-auto w-full max-w-sm self-end lg:max-w-none">
+            <div className="arch relative aspect-[4/5] lg:aspect-auto lg:h-[min(70vh,44rem)]">
+              <Photo id="F-01" className="absolute inset-0 size-full" priority />
+            </div>
+          </div>
         </div>
       </section>
 
-      <section aria-label="Manifesto" className="container-page py-section">
-        <p className="mx-auto max-w-[26ch] text-center font-display text-title text-balance text-olive-900">
-          {homeContent.manifesto}
-        </p>
-      </section>
-
-      <section aria-labelledby="destaques" className="container-page pb-section">
-        <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
-          <div>
-            <h2 id="destaques" className="section-title">
-              {featured.title}
-            </h2>
-            <p className="mt-3">{featured.text}</p>
-          </div>
-          <Link className="text-link" to="/cardapio">
-            Ver cardápio completo
-            <ArrowRight aria-hidden="true" className="size-4" />
-          </Link>
+      <section aria-labelledby="destaques" className="container-page py-section">
+        <div className="reveal">
+          <h2 id="destaques" className="section-title">
+            {featured.title}
+          </h2>
+          <p className="mt-3 text-lg">{featured.text}</p>
         </div>
-        <ul className="mt-10 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-          {featuredItems.map((item) => (
-            <li key={item.id}>
-              <DishCard item={item} />
+        <ul className="mt-10 grid gap-x-10 gap-y-8 sm:gap-y-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+          {featuredItems.map((item, index) => (
+            <li key={item.id} className={index === 0 ? "reveal lg:row-span-2" : "reveal"}>
+              <DishCard item={item} size={index === 0 ? "large" : "small"} />
             </li>
           ))}
         </ul>
       </section>
 
-      <section aria-labelledby="historia" className="bg-surface py-section">
+      <section aria-labelledby="previa" className="bg-surface py-section">
+        <div className="container-page">
+          <div className="reveal">
+            <h2 id="previa" className="section-title">
+              {menuPreview.title}
+            </h2>
+            <p className="mt-3 text-lg">{menuPreview.text}</p>
+          </div>
+          <MenuPreview items={previewItems} />
+          <Link className="text-link mt-10" to="/cardapio">
+            Ver cardápio completo
+            <ArrowRight aria-hidden="true" className="size-4" />
+          </Link>
+        </div>
+      </section>
+
+      <section aria-label="Manifesto" className="surface-dark bg-olive-900 py-section">
+        <div className="container-page">
+          <p className="reveal max-w-[24ch] font-display text-statement text-balance">
+            {homeContent.manifesto}
+          </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="historia" className="py-section">
         <div className="container-page grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-20">
-          <Photo id="F-02" className="aspect-[4/5] w-full" />
-          <div className="self-center">
+          <div className="arch zoomable reveal self-start">
+            <Photo id="F-02" className="aspect-[4/5] w-full" />
+          </div>
+          <div className="reveal self-center">
             <h2 id="historia" className="section-title">
               {history.title}
             </h2>
@@ -83,26 +103,32 @@ export default function HomeRoute() {
         </div>
       </section>
 
-      <section aria-labelledby="ambiente" className="container-page py-section">
-        <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
-          <h2 id="ambiente" className="section-title">
-            {ambience.title}
-          </h2>
-          <Link className="text-link" to="/galeria">
-            Ver galeria
-            <ArrowRight aria-hidden="true" className="size-4" />
-          </Link>
-        </div>
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-[2fr_1fr] lg:grid-rows-2">
-          <div className="relative aspect-[3/2] sm:col-span-2 lg:col-span-1 lg:row-span-2 lg:aspect-auto">
-            <Photo id="F-03" className="absolute inset-0 size-full" />
+      <section aria-labelledby="ambiente" className="bg-surface py-section">
+        <div className="container-page">
+          <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
+            <h2 id="ambiente" className="section-title">
+              {ambience.title}
+            </h2>
+            <Link className="text-link" to="/galeria">
+              Ver galeria
+              <ArrowRight aria-hidden="true" className="size-4" />
+            </Link>
           </div>
-          <Photo id="F-04" className="aspect-square w-full lg:aspect-[4/3]" />
-          <Photo id="F-17" className="aspect-square w-full lg:aspect-[4/3]" />
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-[2fr_1fr] lg:grid-rows-2">
+            <div className="zoomable reveal aspect-[3/2] sm:col-span-2 lg:col-span-1 lg:row-span-2 lg:aspect-auto">
+              <Photo id="F-03" className="absolute inset-0 size-full" />
+            </div>
+            <div className="zoomable reveal">
+              <Photo id="F-04" className="aspect-[4/3] w-full" />
+            </div>
+            <div className="zoomable reveal">
+              <Photo id="F-17" className="aspect-[4/3] w-full" />
+            </div>
+          </div>
         </div>
       </section>
 
-      <section aria-labelledby="reserva" className="bg-brown-700 text-cream-100">
+      <section aria-labelledby="reserva" className="surface-dark bg-brown-700">
         <div className="container-page flex flex-wrap items-center justify-between gap-8 py-16 lg:py-20">
           <div>
             <h2 id="reserva" className="font-display text-heading text-balance">

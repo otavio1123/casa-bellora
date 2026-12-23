@@ -11,7 +11,6 @@ const manifesto =
   "Fogo baixo. Massa aberta à mão. Luz que atravessa a taça. A mesa como lugar de pausa, encontro e presença.";
 
 export const homeContent = {
-  eyebrow: "Ristorante italiano",
   title: "Casa Bellora",
   slogan: "Onde o tempo encontra a mesa.",
   introduction:
@@ -20,6 +19,10 @@ export const homeContent = {
   featured: {
     title: "Da nossa mesa",
     text: "Três pratos para começar a conhecer a casa.",
+  },
+  menuPreview: {
+    title: "Do primeiro pão ao último gole",
+    text: "Uma amostra do que sai da cozinha, do forno ao balcão.",
   },
   history: {
     title: "Uma casa entre o fogo, a matéria e o tempo",

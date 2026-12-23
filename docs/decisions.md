@@ -25,6 +25,7 @@ Este documento diferencia instruções já aprovadas pelo briefing de recomenda�
 | D-009 | Página de privacidade e termos em `/politicas`                                         | Pedida pelo responsável em 22/12/2026; é a sétima página de conteúdo e segue `noindex` até P-020                                                                                                                    |
 | D-010 | Linguagem realista, com aviso discreto de portfólio                                    | Pedida pelo responsável em 22/12/2026. Substitui a faixa superior e os avisos repetidos. O aviso permanece no rodapé, junto ao botão e na confirmação da reserva, no contato e nas políticas. D-001 continua válida |
 | D-011 | Crédito “Feito por Otávio Ribeiro” e LinkedIn no rodapé e no contato                   | URL fornecida pelo responsável em 22/12/2026; resolve P-021                                                                                                                                                         |
+| D-012 | Revisão visual da página inicial, com o arco como motivo de marca                      | Aprovada pelo responsável em 22/12/2026: abertura escura, prato principal em destaque, prévia do cardápio, manifesto em faixa escura e movimento discreto, sem novas dependências                                   |
 
 ### Consolidação autorizada em 22/12/2026
 

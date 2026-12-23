@@ -86,6 +86,11 @@ Elementos nativos devem ser priorizados. Cards não devem transformar grandes á
 - Reservar área segura para texto apenas quando a foto foi escolhida para essa composição.
 - Aplicar overlays somente quando necessários para contraste; nunca substituir uma imagem inadequada por filtro pesado.
 
+## Arco e superfícies escuras
+
+- `.arch` e `.arch-frame` dão forma de arco à fotografia. Usar com moderação: hoje, somente na abertura e na história da página inicial.
+- `.surface-dark` ajusta texto, links e foco sobre verde-oliva e marrom. Usar em toda seção escura.
+
 ## Iconografia
 
 Ícones são suporte, não substitutos de rótulos em ações críticas. O estilo deve ser linear, simples e consistente. A decisão entre Lucide e SVGs locais depende da quantidade final. Todo ícone decorativo recebe `aria-hidden="true"`; ícones informativos precisam de nome acessível via texto visível ou alternativa equivalente.
@@ -95,6 +100,8 @@ Elementos nativos devem ser priorizados. Cards não devem transformar grandes á
 - Duração típica: 150–300 ms; revelar conteúdo editorial pode chegar a 500 ms sem atrasar leitura.
 - Preferir `opacity` e `transform`, evitando animar propriedades de layout.
 - Nada inicia automaticamente de forma contínua.
+- `.reveal` surge ao entrar na tela com `animation-timeline: view()`, somente em CSS. Onde não há suporte, ou com movimento reduzido, o conteúdo aparece normalmente.
+- `.zoomable` amplia a fotografia em 4% ao passar o mouse.
 - Com `prefers-reduced-motion: reduce`, remover deslocamentos, paralaxe e sequências; preservar apenas mudanças instantâneas necessárias.
 - Nenhuma função depende de animação ou gesto fino.
 

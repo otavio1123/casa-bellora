@@ -73,7 +73,6 @@ Fogo baixo. Massa aberta à mão. Luz que atravessa a taça. A mesa como lugar d
 
 ### Início
 
-- **Eyebrow:** Ristorante italiano
 - **H1:** Casa Bellora
 - **Slogan:** Onde o tempo encontra a mesa.
 - **Introdução:** Uma experiência editorial inspirada na gastronomia italiana contemporânea, criada para apresentar ambiente, cardápio e interação digital.
