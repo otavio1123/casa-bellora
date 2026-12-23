@@ -88,7 +88,7 @@ Elementos nativos devem ser priorizados. Cards não devem transformar grandes á
 
 ## Arco e superfícies escuras
 
-- `.arch` e `.arch-frame` dão forma de arco à fotografia. Usar com moderação: hoje, somente na abertura e na história da página inicial.
+- `.arch` e `.arch-frame` dão forma de arco à fotografia. Usar com moderação: hoje, na abertura e na história da página inicial, em uma fotografia de História e na de Reservas.
 - `.surface-dark` ajusta texto, links e foco sobre verde-oliva e marrom. Usar em toda seção escura.
 
 ## Iconografia
@@ -101,6 +101,7 @@ Elementos nativos devem ser priorizados. Cards não devem transformar grandes á
 - Preferir `opacity` e `transform`, evitando animar propriedades de layout.
 - Nada inicia automaticamente de forma contínua.
 - `.reveal` surge ao entrar na tela com `animation-timeline: view()`, somente em CSS. Onde não há suporte, ou com movimento reduzido, o conteúdo aparece normalmente.
+- Não usar `.reveal` em formulários, filtros ou resultados do cardápio, que mudam por ação da pessoa.
 - `.zoomable` amplia a fotografia em 4% ao passar o mouse.
 - Com `prefers-reduced-motion: reduce`, remover deslocamentos, paralaxe e sequências; preservar apenas mudanças instantâneas necessárias.
 - Nenhuma função depende de animação ou gesto fino.

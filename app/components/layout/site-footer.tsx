@@ -5,9 +5,9 @@ import { author, footerItems, siteContent } from "../../content/site";
 export function SiteFooter() {
   return (
     <footer className="surface-dark bg-olive-900">
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 lg:grid-cols-3 lg:px-8">
+      <div className="container-page grid gap-10 pt-14 pb-12 lg:grid-cols-3 lg:pt-20 lg:pb-16">
         <div>
-          <p className="font-display text-3xl font-semibold">{siteContent.name}</p>
+          <p className="font-display text-heading">{siteContent.name}</p>
           <p className="mt-2 text-sm text-cream-100/80">{siteContent.slogan}</p>
         </div>
         <nav aria-label="Navegação do rodapé">

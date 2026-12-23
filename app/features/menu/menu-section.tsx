@@ -23,7 +23,9 @@ export function MenuSection({ id, label, items, onOpen }: MenuSectionProps) {
         </h2>
         {illustrated?.photoId ? (
           <figure className="mt-6 hidden sm:block sm:max-w-xs lg:max-w-none">
-            <Photo id={illustrated.photoId} className="aspect-[4/5] w-full" />
+            <div className="zoomable">
+              <Photo id={illustrated.photoId} className="aspect-[4/5] w-full" />
+            </div>
             <figcaption className="mt-3 text-sm">{illustrated.name}</figcaption>
           </figure>
         ) : null}
@@ -31,8 +33,9 @@ export function MenuSection({ id, label, items, onOpen }: MenuSectionProps) {
       <ul className="divide-y divide-line">
         {items.map((item) => (
           <li key={item.id} className="py-6 first:pt-0 last:pb-0">
-            <div className="flex items-baseline justify-between gap-6">
+            <div className="flex items-baseline gap-3">
               <h3 className="font-display text-subheading text-olive-900">{item.name}</h3>
+              <span aria-hidden="true" className="menu-leader" />
               <p className="shrink-0 font-medium tabular-nums">{formatPrice(item.priceInCents)}</p>
             </div>
             <p className="mt-2 max-w-[52ch] leading-7">{item.description}</p>

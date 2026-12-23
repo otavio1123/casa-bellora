@@ -29,7 +29,7 @@ export default function ReservationRoute() {
         description={reservationContent.introduction}
       />
 
-      <div className="container-page grid gap-12 pb-section lg:grid-cols-[minmax(0,6fr)_minmax(0,4fr)] lg:gap-20">
+      <div className="container-page grid gap-12 py-section lg:grid-cols-[minmax(0,6fr)_minmax(0,4fr)] lg:gap-20">
         <div>
           {reservation ? (
             <ReservationConfirmation reservation={reservation} onRestart={restart} />
@@ -37,7 +37,9 @@ export default function ReservationRoute() {
             <ReservationForm focusOnMount={restarted} onComplete={setReservation} />
           )}
         </div>
-        <Photo id="F-17" className="aspect-[3/2] w-full self-start lg:aspect-[4/5]" />
+        <div className="arch zoomable mx-auto w-full max-w-sm self-start lg:max-w-none">
+          <Photo id="F-17" className="aspect-[4/5] w-full" />
+        </div>
       </div>
 
       <section aria-labelledby="como-funciona" className="bg-surface py-section">
@@ -45,7 +47,7 @@ export default function ReservationRoute() {
           <h2 id="como-funciona" className="section-title">
             {reservationContent.stepsTitle}
           </h2>
-          <ol className="mt-10 grid gap-8 md:grid-cols-3">
+          <ol className="reveal mt-10 grid gap-8 md:grid-cols-3">
             {reservationContent.steps.map((step, index) => (
               <li key={step.title} className="border-t border-line pt-5">
                 <h3 className="font-display text-subheading text-olive-900">

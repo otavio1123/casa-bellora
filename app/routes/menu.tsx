@@ -36,7 +36,7 @@ export default function MenuRoute() {
         description={menuContent.introduction}
       />
 
-      <div className="container-page pb-section">
+      <div className="container-page pt-12 pb-section lg:pt-16">
         <div className="space-y-7">
           <MenuSearch
             query={filters.query}
