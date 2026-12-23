@@ -30,6 +30,8 @@ Este documento diferencia instruções já aprovadas pelo briefing de recomenda�
 | D-014 | Categorias do cardápio em português e em uma só linha                                  | Pedido pelo responsável em 23/12/2026, para um cardápio mais comercial. Saem os filtros de ingredientes; a informação continua nos detalhes do prato. Os nomes dos pratos seguem em italiano                                                                                                                   |
 | D-015 | Publicação no GitHub Pages, automática a cada merge na `main`                          | Pedida pelo responsável em 23/12/2026, para ver e mostrar o site. O job só publica se todas as verificações passarem. Complementa P-005 e altera P-015. O site segue `noindex`, pois P-019 e P-020 continuam pendentes. O GitHub Pages não aplica os headers de `vercel.json`; a CSP por `meta` continua ativa |
 | D-016 | Conferência com o manual de landing pages do responsável                               | Pedida em 23/12/2026. Corrigidos: áreas de toque do rodapé, largura de leitura das políticas, JSON-LD, guia de publicação e Dependabot. Exceção mantida: títulos maiores que a faixa sugerida, por fazerem parte de D-012                                                                                      |
+| D-017 | Vercel como hospedagem de produção, em `https://casa-bellora.vercel.app/`              | Escolhida pelo responsável em 23/12/2026; resolve P-019 e confirma P-004 e P-005. O GitHub Pages permanece como cópia sem indexação.                                                                                                                                                                           |
+| D-018 | Indexação de `/`, `/historia`, `/cardapio` e `/galeria` em produção                    | Aprovada pelo responsável em 23/12/2026; resolve P-020. `VITE_SITE_URL` é configurada na Vercel, somente em Production. Reservas, contato, políticas e 404 seguem `noindex`                                                                                                                                    |
 
 ### Consolidação autorizada em 22/12/2026
 
@@ -76,12 +78,10 @@ Aprovadas pelo responsável do projeto no início da fundação técnica.
 
 ## Decisões pendentes
 
-| ID    | Pergunta                                      | Opções/critério                                                 | Bloqueia   |
-| ----- | --------------------------------------------- | --------------------------------------------------------------- | ---------- |
-| P-019 | Qual será o domínio/URL canônica de produção? | Necessário para canonical, sitemap e cartões sociais            | Publicação |
-| P-020 | Quais rotas serão indexadas em produção?      | Recomendação em [seo.md](seo.md); previews permanecem `noindex` | Publicação |
+| ID  | Pergunta | Opções/critério | Bloqueia |
+| --- | -------- | --------------- | -------- |
 
-As demais pendências foram resolvidas nas autorizações da Fase 03, registradas acima. P-021 foi resolvida por D-011. P-019 e P-020 bloqueiam somente a publicação.
+As demais pendências foram resolvidas nas autorizações da Fase 03, registradas acima. P-021 foi resolvida por D-011, P-019 por D-017 e P-020 por D-018.
 
 ## Tecnologias não recomendadas no início
 

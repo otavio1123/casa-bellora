@@ -47,6 +47,8 @@ PageSpeed Insights de 23/12/2026, página inicial em `https://otavio1123.github.
 | ---------- | -------------- | ------------- | --- | ----- | ---- | --- |
 | 100        | 100            | 100           | 63  | 1,8 s | 0 ms | 0   |
 
+Repetição no mesmo dia em `https://casa-bellora.vercel.app/`, nas mesmas condições: 100, 100, 100 e 66, com LCP de 1,2 s, TBT de 0 ms e CLS 0.
+
 A nota de SEO cai somente pelo `noindex` intencional. O LCP confirma que a oscilação local vinha da máquina. No mesmo dia, as sete páginas e a 404 não tiveram rolagem horizontal em 320, 390, 480, 768, 1024, 1440 e 1920 px, nem violações do axe em 390 e 1440 px, no Edge.
 
 ## Como executar

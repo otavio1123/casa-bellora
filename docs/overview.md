@@ -65,7 +65,7 @@ O nome, a história, os pratos e os dados operacionais serão criações origina
 - Idioma aprovado: português do Brasil.
 - Moeda aprovada: real brasileiro, com preços marcados como demonstrativos.
 - O conteúdo é planejado como local e versionado; a modelagem em módulos tipados permanece como proposta D-103.
-- A hospedagem prevista é a Vercel.
+- A hospedagem de produção é a Vercel.
 - A estratégia recomendada é prerender estático sem servidor em runtime; a integração foi aprovada em P-004 e validada localmente.
 - Implementação só começa após aprovação desta fase e das decisões bloqueadoras.
 

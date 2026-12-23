@@ -17,7 +17,7 @@ O desenho privilegia uma única aplicação frontend, conteúdo local e poucas c
 | Prettier                 | Padroniza formatação; não substitui lint                                                              | Aprovado                                    |
 | Vitest + Testing Library | Adequados para lógica e comportamento acessível                                                       | Aprovados                                   |
 | GitHub Actions           | Adequado para verificações em pull requests                                                           | Aprovado em P-015; publica no Pages (D-015) |
-| Vercel                   | Suporta arquivos estáticos, previews, headers e `404.html`                                            | Aprovada como hospedagem prevista           |
+| Vercel                   | Suporta arquivos estáticos, previews, headers e `404.html`                                            | Produção, em D-017                          |
 
 ## Modelo de execução
 
@@ -180,7 +180,7 @@ Executado localmente em 22/12/2026, com o build de produção servido por `npm r
 - URLs desconhecidas, inclusive aninhadas, respondem 404 com o conteúdo de `404.html`.
 - O fallback SPA não permanece na saída.
 
-Ainda dependem de um deploy de preview na Vercel: status 200/404 reais, tratamento de barra final, headers e cache.
+Conferidos na Vercel em 23/12/2026: status 200/404 reais, tratamento de barra final, headers e cache.
 
 O HTML gerado contém scripts inline do React Router. A CSP candidata em [security.md](security.md) precisa considerá-los antes da publicação.
 
