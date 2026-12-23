@@ -24,7 +24,11 @@ export default function NotFoundRoute() {
             </Link>
           </div>
         </div>
-        <Photo id="F-20" className="aspect-square w-full max-w-md justify-self-center" />
+        <Photo
+          id="F-20"
+          className="aspect-square w-full max-w-md justify-self-center"
+          sizes="(min-width: 768px) 40vw, 100vw"
+        />
       </section>
     </>
   );

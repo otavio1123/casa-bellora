@@ -129,7 +129,7 @@ export const policiesContent = {
   title: "Privacidade e termos de uso",
   introduction:
     "Casa Bellora é um projeto de portfólio sobre um restaurante que não existe. Esta página explica o que isso significa para quem visita o site.",
-  updatedAt: "Atualizado em 22 de dezembro de 2026.",
+  updatedAt: "Atualizado em 23 de dezembro de 2026.",
   sections: [
     {
       title: "Um restaurante fictício",
@@ -142,6 +142,12 @@ export const policiesContent = {
       title: "Reservas",
       paragraphs: [
         "A página de reservas é uma demonstração. Nenhuma mesa é reservada, e o site não envia nem armazena o que for preenchido. Ainda assim, prefira usar dados fictícios.",
+      ],
+    },
+    {
+      title: "Imagens ilustrativas",
+      paragraphs: [
+        "As fotografias de ambiente e gastronomia são imagens ilustrativas geradas por inteligência artificial. Elas não documentam um restaurante, pratos ou pessoas reais.",
       ],
     },
     {

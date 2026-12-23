@@ -12,7 +12,12 @@ export default function HistoryRoute() {
       <RouteMetadata page="history" />
       <PageIntro eyebrow={historyContent.eyebrow} title={historyContent.title} />
 
-      <Photo id="F-05" className="aspect-[3/2] w-full lg:aspect-[21/9]" priority />
+      <Photo
+        id="F-05"
+        className="aspect-[3/2] w-full object-[center_60%] lg:aspect-[21/9]"
+        sizes="100vw"
+        priority
+      />
 
       <section
         aria-label="A história"
@@ -48,10 +53,18 @@ export default function HistoryRoute() {
       <div className="container-page py-section">
         <div className="grid items-end gap-6 sm:grid-cols-[minmax(0,4fr)_minmax(0,3fr)] lg:gap-10">
           <div className="zoomable reveal">
-            <Photo id="F-06" className="aspect-[4/3] w-full" />
+            <Photo
+              id="F-06"
+              className="aspect-[4/3] w-full"
+              sizes="(min-width: 1024px) 52vw, 58vw"
+            />
           </div>
           <div className="arch zoomable reveal">
-            <Photo id="F-07" className="aspect-[4/5] w-full" />
+            <Photo
+              id="F-07"
+              className="aspect-[4/5] w-full"
+              sizes="(min-width: 1024px) 38vw, 42vw"
+            />
           </div>
         </div>
         <Link className="button-primary mt-12" to="/cardapio">

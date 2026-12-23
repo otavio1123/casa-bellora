@@ -33,7 +33,7 @@ describe("metadados", () => {
       "href",
       `${siteUrl}/cardapio`,
     );
-    expect(getContent('meta[property="og:image"]')).toBe(`${siteUrl}/social.png`);
+    expect(getContent('meta[property="og:image"]')).toBe(`${siteUrl}/social.jpg`);
   });
 
   it("mantém a reserva e a página 404 fora dos buscadores", () => {

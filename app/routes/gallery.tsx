@@ -38,18 +38,35 @@ export default function GalleryRoute() {
         title={galleryContent.title}
         description={galleryContent.introduction}
       />
-      <Photo id="F-03" className="aspect-[3/2] w-full lg:aspect-[21/9]" priority />
+      <Photo
+        id="F-03"
+        className="aspect-[3/2] w-full object-[center_58%] lg:aspect-[21/9]"
+        sizes="100vw"
+        priority
+      />
 
       <GalleryGroup id="casa" {...house}>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-[2fr_1fr] lg:grid-rows-2">
           <div className="zoomable reveal aspect-[3/2] sm:col-span-2 lg:col-span-1 lg:row-span-2 lg:aspect-auto">
-            <Photo id="F-17" className="absolute inset-0 size-full" />
+            <Photo
+              id="F-17"
+              className="absolute inset-0 size-full"
+              sizes="(min-width: 1024px) 60vw, 100vw"
+            />
           </div>
           <div className="zoomable reveal">
-            <Photo id="F-16" className="aspect-[4/3] w-full" />
+            <Photo
+              id="F-16"
+              className="aspect-[4/3] w-full"
+              sizes="(min-width: 1024px) 30vw, 50vw"
+            />
           </div>
           <div className="zoomable reveal">
-            <Photo id="F-04" className="aspect-[4/3] w-full" />
+            <Photo
+              id="F-04"
+              className="aspect-[4/3] w-full"
+              sizes="(min-width: 1024px) 30vw, 50vw"
+            />
           </div>
         </div>
       </GalleryGroup>
@@ -57,10 +74,18 @@ export default function GalleryRoute() {
       <GalleryGroup id="gesto" {...gesture}>
         <div className="grid gap-4 sm:grid-cols-[2fr_1fr]">
           <div className="zoomable reveal aspect-video sm:aspect-auto">
-            <Photo id="F-18" className="absolute inset-0 size-full" />
+            <Photo
+              id="F-18"
+              className="absolute inset-0 size-full"
+              sizes="(min-width: 640px) 66vw, 100vw"
+            />
           </div>
           <div className="zoomable reveal">
-            <Photo id="F-02" className="aspect-[4/5] w-full" />
+            <Photo
+              id="F-02"
+              className="aspect-[4/5] w-full"
+              sizes="(min-width: 640px) 34vw, 100vw"
+            />
           </div>
         </div>
       </GalleryGroup>
@@ -72,7 +97,11 @@ export default function GalleryRoute() {
               <li key={id} className="reveal">
                 <figure>
                   <div className="zoomable">
-                    <Photo id={photoId} className="aspect-[4/5] w-full" />
+                    <Photo
+                      id={photoId}
+                      className="aspect-[4/5] w-full"
+                      sizes="(min-width: 1024px) 25vw, (min-width: 26rem) 50vw, 100vw"
+                    />
                   </div>
                   <figcaption className="mt-3 leading-6">{name}</figcaption>
                 </figure>

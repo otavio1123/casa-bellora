@@ -35,7 +35,11 @@ export default function ReservationRoute() {
           )}
         </div>
         <div className="arch zoomable mx-auto w-full max-w-sm self-start lg:max-w-none">
-          <Photo id="F-17" className="aspect-[4/5] w-full" />
+          <Photo
+            id="F-17"
+            className="aspect-[4/5] w-full object-[48%_center]"
+            sizes="(min-width: 1024px) 32vw, (min-width: 640px) 24rem, 100vw"
+          />
         </div>
       </div>
 

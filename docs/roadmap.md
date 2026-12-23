@@ -64,9 +64,9 @@ Fases pequenas, demonstráveis e dependentes de aprovação. Cada fase termina c
 
 ## Fase 04 — Conteúdo institucional
 
-**Estado:** páginas implementadas em 22/12/2026, na branch `feature/institutional-pages`; aguardando fotografias e aprovação do responsável.
+**Estado:** páginas implementadas em 22/12/2026. As fotografias foram aprovadas, otimizadas e integradas em 23/12/2026 na branch `feature/photography`.
 
-Além do escopo original, esta fase entregou o visual da 404 e a página `/politicas` (D-009). Os 24 itens do cardápio já estão em `app/content/menu.ts`, pois a página inicial usa os destaques da mesma fonte. Falta receber, otimizar e registrar as fotografias.
+Além do escopo original, esta fase entregou o visual da 404 e a página `/politicas` (D-009). Os 24 itens do cardápio estão em `app/content/menu.ts`, pois a página inicial usa os destaques da mesma fonte. Os ativos fotográficos e seus derivados estão registrados em [assets.md](assets.md).
 
 **Objetivo:** entregar início, história e contato com identidade própria.
 
@@ -84,7 +84,7 @@ Além do escopo original, esta fase entregou o visual da 404 e a página `/polit
 
 ## Fase 05 — Cardápio digital
 
-**Estado:** implementada e validada localmente em 22/12/2026, na branch `feature/digital-menu`; aguardando aprovação do responsável e fotografias.
+**Estado:** implementada e validada localmente em 22/12/2026. As fotografias dos oito itens ilustrados foram integradas em 23/12/2026; a revisão editorial do conteúdo continua provisória conforme P-018.
 
 **Objetivo:** entregar descoberta de pratos sem backend.
 
@@ -104,7 +104,7 @@ Além do escopo original, esta fase entregou o visual da 404 e a página `/polit
 
 ## Fase 06 — Galeria e reserva demonstrativa
 
-**Estado:** integrada à `main` em 22/12/2026. Os textos foram revisados depois por D-010 e D-011, e o visual do site por D-012; faltam as fotografias. O orçamento de imagens só poderá ser verificado com os arquivos finais.
+**Estado:** integrada à `main` em 22/12/2026. Os textos foram revisados depois por D-010 e D-011, e o visual do site por D-012. Fotografias, textos alternativos e recortes responsivos foram integrados e verificados em 23/12/2026.
 
 **Objetivo:** completar as tarefas visuais e interativas.
 
@@ -122,7 +122,7 @@ Além do escopo original, esta fase entregou o visual da 404 e a página `/polit
 
 ## Fase 07 — Qualidade, SEO e hardening
 
-**Estado:** implementada em 22/12/2026 na branch `feature/seo-security-performance`. Faltam o Lighthouse e os cartões sociais, que serão conferidos no endereço publicado, os testes em Firefox e Safari e o orçamento de imagens, que depende das fotografias.
+**Estado:** implementada em 22/12/2026 na branch `feature/seo-security-performance`. Em 23/12/2026, o orçamento fotográfico foi atendido e a F-19 passou a ser a imagem social. O LCP local ficou dentro da meta na primeira medição, mas oscilou na repetição (ver [testing.md](testing.md)). Permanecem o Lighthouse e a validação do cartão social no endereço publicado, além dos testes em Firefox e Safari.
 
 **Objetivo:** preparar um release público responsável.
 

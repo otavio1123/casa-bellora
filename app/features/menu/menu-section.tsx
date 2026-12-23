@@ -24,7 +24,11 @@ export function MenuSection({ id, label, items, onOpen }: MenuSectionProps) {
         {illustrated?.photoId ? (
           <figure className="mt-6 hidden sm:block sm:max-w-xs lg:max-w-none">
             <div className="zoomable">
-              <Photo id={illustrated.photoId} className="aspect-[4/5] w-full" />
+              <Photo
+                id={illustrated.photoId}
+                className="aspect-[4/5] w-full"
+                sizes="(min-width: 1024px) 28vw, 20rem"
+              />
             </div>
             <figcaption className="mt-3 text-sm">{illustrated.name}</figcaption>
           </figure>
