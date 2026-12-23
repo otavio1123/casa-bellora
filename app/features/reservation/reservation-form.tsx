@@ -4,12 +4,14 @@ import { reservationContent } from "../../content/pages";
 import { useHydrated } from "../../lib/use-hydrated";
 import { FormField } from "./form-field";
 import {
+  describeGuests,
   emptyReservation,
   maxGuests,
   maxNameLength,
   maxNotesLength,
   type ReservationErrors,
   type ReservationField,
+  type ReservationValues,
   reservationTimes,
   toDateInputValue,
   validateReservation,
@@ -27,7 +29,7 @@ const fieldOrder: readonly ReservationField[] = ["name", "date", "time", "guests
 
 interface ReservationFormProps {
   focusOnMount: boolean;
-  onComplete: () => void;
+  onComplete: (values: ReservationValues) => void;
 }
 
 export function ReservationForm({ focusOnMount, onComplete }: ReservationFormProps) {
@@ -55,7 +57,7 @@ export function ReservationForm({ focusOnMount, onComplete }: ReservationFormPro
     setErrors(nextErrors);
 
     if (Object.keys(nextErrors).length > 0) setFailedAttempts((count) => count + 1);
-    else onComplete();
+    else onComplete(values);
   }
 
   const invalidFields = fieldOrder.filter((field) => errors[field]);
@@ -94,12 +96,7 @@ export function ReservationForm({ focusOnMount, onComplete }: ReservationFormPro
         </div>
       ) : null}
 
-      <FormField
-        id={fieldIds.name}
-        label="Nome fictício"
-        hint="Não use seu nome verdadeiro."
-        error={errors.name}
-      >
+      <FormField id={fieldIds.name} label="Nome" error={errors.name}>
         {(control) => (
           <input
             {...control}
@@ -151,7 +148,7 @@ export function ReservationForm({ focusOnMount, onComplete }: ReservationFormPro
               <option value="">Escolha</option>
               {Array.from({ length: maxGuests }, (_, index) => index + 1).map((guests) => (
                 <option key={guests} value={guests}>
-                  {guests === 1 ? "1 pessoa" : `${guests} pessoas`}
+                  {describeGuests(guests)}
                 </option>
               ))}
             </select>
@@ -162,7 +159,7 @@ export function ReservationForm({ focusOnMount, onComplete }: ReservationFormPro
       <FormField
         id={fieldIds.notes}
         label="Observações (opcional)"
-        hint={`Até ${maxNotesLength} caracteres. Não inclua dados pessoais ou de saúde.`}
+        hint={`Até ${maxNotesLength} caracteres. Conte se é uma data especial.`}
         error={errors.notes}
       >
         {(control) => (
@@ -176,9 +173,12 @@ export function ReservationForm({ focusOnMount, onComplete }: ReservationFormPro
         )}
       </FormField>
 
-      <button type="submit" className="button-primary">
-        Concluir simulação
-      </button>
+      <div>
+        <p className="text-sm">{reservationContent.notice}</p>
+        <button type="submit" className="button-primary mt-4">
+          Reservar mesa
+        </button>
+      </div>
     </form>
   );
 }

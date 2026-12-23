@@ -103,7 +103,7 @@ Elementos nativos devem ser priorizados. Cards não devem transformar grandes á
 - Calmo, sensorial e conciso.
 - Português natural, sem italianismos decorativos em excesso.
 - Sem alegações de tradição, origem, prêmio ou atendimento que possam ser confundidas com fatos reais.
-- A palavra “demonstrativo” deve aparecer onde evita ambiguidade, sem dominar toda a narrativa.
+- Avisos de portfólio são discretos e ficam nos pontos definidos em D-010.
 
 A referência completa de slogan, história, mensagens e cardápio está em [content.md](content.md).
 

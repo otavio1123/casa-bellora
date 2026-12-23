@@ -1,6 +1,5 @@
 import { Link } from "react-router";
 
-import { Notice } from "../components/notice";
 import { PageIntro } from "../components/page-intro";
 import { Photo } from "../components/photo";
 import { RouteMetadata } from "../components/route-metadata";
@@ -32,8 +31,8 @@ export default function GalleryRoute() {
   return (
     <>
       <RouteMetadata
-        title="Galeria conceitual — Casa Bellora"
-        description="Um ensaio visual fictício sobre ambiente, preparo e gastronomia italiana contemporânea."
+        title="Galeria — Casa Bellora"
+        description="Um ensaio visual sobre ambiente, preparo e gastronomia italiana contemporânea."
       />
       <PageIntro
         eyebrow={galleryContent.eyebrow}
@@ -77,8 +76,7 @@ export default function GalleryRoute() {
       </GalleryGroup>
 
       <div className="container-page py-section">
-        <Notice>{galleryContent.notice}</Notice>
-        <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-4">
+        <div className="flex flex-wrap items-center gap-x-7 gap-y-4">
           <Link className="button-primary" to="/cardapio">
             Explorar o cardápio
           </Link>

@@ -27,16 +27,14 @@ export default function MenuRoute() {
   return (
     <>
       <RouteMetadata
-        title="Cardápio demonstrativo — Casa Bellora"
-        description="Explore 24 pratos e bebidas fictícios por categoria, busca e ingredientes, com preços demonstrativos em BRL."
+        title="Cardápio — Casa Bellora"
+        description="Antipasti, massas, pratos principais, dolci e bebidas. Explore por categoria, busca e ingredientes."
       />
       <PageIntro
         eyebrow={menuContent.eyebrow}
         title={menuContent.title}
         description={menuContent.introduction}
-      >
-        <Notice className="mt-8">{menuContent.notice}</Notice>
-      </PageIntro>
+      />
 
       <div className="container-page pb-section">
         <div className="space-y-7">

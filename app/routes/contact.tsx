@@ -1,24 +1,31 @@
 import { Link } from "react-router";
 
-import { Notice } from "../components/notice";
 import { PageIntro } from "../components/page-intro";
 import { RouteMetadata } from "../components/route-metadata";
 import { TopicList } from "../components/topic-list";
 import { contactContent } from "../content/pages";
+import { author } from "../content/site";
 
 export default function ContactRoute() {
   return (
     <>
       <RouteMetadata
-        title="Sobre este projeto — Casa Bellora"
-        description="Saiba como o conceito Casa Bellora explora design editorial, acessibilidade e desenvolvimento frontend."
+        title="Contato — Casa Bellora"
+        description="Conheça o projeto Casa Bellora e fale com quem desenvolveu o site."
       />
       <PageIntro
         eyebrow={contactContent.eyebrow}
         title={contactContent.title}
         description={contactContent.body}
       >
-        <Notice className="mt-8">{contactContent.notice}</Notice>
+        <a
+          className="button-primary mt-9"
+          href={author.linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Falar com {author.name} no LinkedIn <span className="sr-only">(abre em nova aba)</span>
+        </a>
       </PageIntro>
 
       <section aria-labelledby="temas" className="bg-surface py-section">

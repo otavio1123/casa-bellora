@@ -1,42 +1,40 @@
 import { useState } from "react";
 
-import { Notice } from "../components/notice";
 import { PageIntro } from "../components/page-intro";
 import { Photo } from "../components/photo";
 import { RouteMetadata } from "../components/route-metadata";
 import { reservationContent } from "../content/pages";
+import { ReservationConfirmation } from "../features/reservation/reservation-confirmation";
 import { ReservationForm } from "../features/reservation/reservation-form";
-import { SimulationConfirmation } from "../features/reservation/simulation-confirmation";
+import type { ReservationValues } from "../features/reservation/validation";
 
 export default function ReservationRoute() {
-  const [completed, setCompleted] = useState(false);
+  const [reservation, setReservation] = useState<ReservationValues | null>(null);
   const [restarted, setRestarted] = useState(false);
 
   function restart() {
-    setCompleted(false);
+    setReservation(null);
     setRestarted(true);
   }
 
   return (
     <>
       <RouteMetadata
-        title="Simulação de reserva — Casa Bellora"
-        description="Teste um formulário local de reserva demonstrativa. Nenhum dado é enviado ou armazenado."
+        title="Reservas — Casa Bellora"
+        description="Escolha data, horário e número de pessoas. Demonstração de portfólio, sem reserva real."
       />
       <PageIntro
         eyebrow={reservationContent.eyebrow}
         title={reservationContent.title}
         description={reservationContent.introduction}
-      >
-        <Notice className="mt-8">{reservationContent.notice}</Notice>
-      </PageIntro>
+      />
 
       <div className="container-page grid gap-12 pb-section lg:grid-cols-[minmax(0,6fr)_minmax(0,4fr)] lg:gap-20">
         <div>
-          {completed ? (
-            <SimulationConfirmation onRestart={restart} />
+          {reservation ? (
+            <ReservationConfirmation reservation={reservation} onRestart={restart} />
           ) : (
-            <ReservationForm focusOnMount={restarted} onComplete={() => setCompleted(true)} />
+            <ReservationForm focusOnMount={restarted} onComplete={setReservation} />
           )}
         </div>
         <Photo id="F-17" className="aspect-[3/2] w-full self-start lg:aspect-[4/5]" />

@@ -17,10 +17,10 @@ import ReservationRoute from "./reservation";
 
 const pages = [
   { path: "/", Page: HomeRoute, heading: "Casa Bellora" },
-  { path: "/historia", Page: HistoryRoute, heading: "Uma casa imaginada ao redor da mesa" },
+  { path: "/historia", Page: HistoryRoute, heading: "Uma casa ao redor da mesa" },
   { path: "/galeria", Page: GalleryRoute, heading: "Entre a cozinha e a mesa" },
-  { path: "/reservas", Page: ReservationRoute, heading: "Simule sua reserva" },
-  { path: "/contato", Page: ContactRoute, heading: "Uma casa que existe apenas como conceito" },
+  { path: "/reservas", Page: ReservationRoute, heading: "Reserve sua mesa" },
+  { path: "/contato", Page: ContactRoute, heading: "Gostou da Casa Bellora?" },
   { path: "/politicas", Page: PoliciesRoute, heading: "Privacidade e termos de uso" },
   { path: "*", Page: NotFoundRoute, heading: "Esta mesa não foi encontrada" },
 ];
@@ -48,24 +48,30 @@ describe("páginas institucionais", () => {
 
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getByRole("heading", { level: 1, name: page.heading })).toBeInTheDocument();
+    const footer = within(screen.getByRole("contentinfo"));
+    expect(footer.getByText(/O restaurante é fictício/)).toBeInTheDocument();
+    expect(footer.getByRole("link", { name: /^LinkedIn de Otávio Ribeiro/ })).toHaveAttribute(
+      "href",
+      "https://www.linkedin.com/in/otavio-ramos-dev",
+    );
     expect((await runAxe(container)).violations).toEqual([]);
   });
 
   it("a página inicial mostra os destaques com os dados do cardápio", () => {
     renderAt("/");
-    const section = screen.getByRole("region", { name: "Da nossa mesa imaginária" });
+    const section = screen.getByRole("region", { name: "Da nossa mesa" });
 
     expect(featuredItems).toHaveLength(3);
     for (const item of featuredItems) {
       const card = within(section).getByRole("heading", { name: item.name }).closest("article");
       expect(card?.textContent).toContain(formatPrice(item.priceInCents));
     }
-    expect(within(section).getByText(/preços demonstrativos/)).toBeInTheDocument();
   });
 
-  it("o contato não oferece canais de atendimento", () => {
+  it("o contato leva ao autor e não inventa canais do restaurante", () => {
     const { container } = renderAt("/contato");
     expect(container.querySelector('a[href^="tel:"], a[href^="mailto:"], form')).toBeNull();
+    expect(screen.getByRole("link", { name: /^Falar com Otávio Ribeiro/ })).toBeInTheDocument();
   });
 
   it("a 404 leva de volta ao início e move o foco para o conteúdo", async () => {

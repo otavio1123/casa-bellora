@@ -7,7 +7,7 @@ export default function PoliciesRoute() {
     <>
       <RouteMetadata
         title="Privacidade e termos — Casa Bellora"
-        description="Como o projeto fictício Casa Bellora trata privacidade, reservas simuladas e uso do conteúdo."
+        description="Como o site da Casa Bellora trata privacidade, reservas e uso do conteúdo."
       />
       <PageIntro
         eyebrow={policiesContent.eyebrow}

@@ -12,17 +12,19 @@ Este documento diferencia instruções já aprovadas pelo briefing de recomenda�
 
 ## Decisões aprovadas
 
-| ID    | Decisão                                                                                | Motivo/impacto                                                                                   |
-| ----- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| D-001 | Casa Bellora é fictícia e deve ser identificada como tal                               | Evita engano e define o tom de todo o conteúdo                                                   |
-| D-002 | MVP exclusivamente frontend                                                            | Proíbe backend, banco de dados e integrações transacionais                                       |
-| D-003 | Não haverá autenticação, pagamentos, delivery ou reserva real                          | Mantém escopo e reduz risco de dados                                                             |
-| D-004 | Haverá sete experiências: início, história, cardápio, galeria, reservas, contato e 404 | Define mapa inicial de rotas                                                                     |
-| D-005 | Referências serão usadas apenas para inspiração e estudo                               | Exige identidade própria e verificação de licenças                                               |
-| D-006 | Acessibilidade, teclado e movimento reduzido fazem parte do escopo                     | São critérios de pronto, não melhoria opcional                                                   |
-| D-007 | Nenhuma implementação começa antes da aprovação desta fase                             | O repositório permanece apenas documental neste marco                                            |
-| D-008 | Não coletar dados pessoais reais nem criar presença comercial enganosa                 | Orienta formulário, contato, SEO e conteúdo                                                      |
-| D-009 | Página de privacidade e termos em `/politicas`                                         | Pedida pelo responsável em 22/12/2026; é a sétima página de conteúdo e segue `noindex` até P-020 |
+| ID    | Decisão                                                                                | Motivo/impacto                                                                                                                                                                                                      |
+| ----- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| D-001 | Casa Bellora é fictícia e deve ser identificada como tal                               | Evita engano e define o tom de todo o conteúdo                                                                                                                                                                      |
+| D-002 | MVP exclusivamente frontend                                                            | Proíbe backend, banco de dados e integrações transacionais                                                                                                                                                          |
+| D-003 | Não haverá autenticação, pagamentos, delivery ou reserva real                          | Mantém escopo e reduz risco de dados                                                                                                                                                                                |
+| D-004 | Haverá sete experiências: início, história, cardápio, galeria, reservas, contato e 404 | Define mapa inicial de rotas                                                                                                                                                                                        |
+| D-005 | Referências serão usadas apenas para inspiração e estudo                               | Exige identidade própria e verificação de licenças                                                                                                                                                                  |
+| D-006 | Acessibilidade, teclado e movimento reduzido fazem parte do escopo                     | São critérios de pronto, não melhoria opcional                                                                                                                                                                      |
+| D-007 | Nenhuma implementação começa antes da aprovação desta fase                             | O repositório permanece apenas documental neste marco                                                                                                                                                               |
+| D-008 | Não coletar dados pessoais reais nem criar presença comercial enganosa                 | Orienta formulário, contato, SEO e conteúdo                                                                                                                                                                         |
+| D-009 | Página de privacidade e termos em `/politicas`                                         | Pedida pelo responsável em 22/12/2026; é a sétima página de conteúdo e segue `noindex` até P-020                                                                                                                    |
+| D-010 | Linguagem realista, com aviso discreto de portfólio                                    | Pedida pelo responsável em 22/12/2026. Substitui a faixa superior e os avisos repetidos. O aviso permanece no rodapé, junto ao botão e na confirmação da reserva, no contato e nas políticas. D-001 continua válida |
+| D-011 | Crédito “Feito por Otávio Ribeiro” e LinkedIn no rodapé e no contato                   | URL fornecida pelo responsável em 22/12/2026; resolve P-021                                                                                                                                                         |
 
 ### Consolidação autorizada em 22/12/2026
 
@@ -55,7 +57,7 @@ Aprovadas pelo responsável do projeto no início da fundação técnica.
 | ----- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | P-004 | React Router Framework Mode, `ssr: false` e prerender das seis rotas | Condição cumprida: o spike passou localmente; falta confirmar em um deploy real na Vercel                                                                                          |
 | P-009 | Ingredientes e atributos alimentares demonstrativos                  | Atributos usados: “Sem carne ou peixe” e “Sem ingredientes animais”, atribuídos somente pela lista de ingredientes. Sem garantias sobre alergênicos, glúten ou segurança alimentar |
-| P-014 | Página Contato exclusivamente demonstrativa                          | Nenhum canal de contato fictício ou de terceiros                                                                                                                                   |
+| P-014 | Página Contato sobre o projeto                                       | Nenhum canal de contato do restaurante; o único contato é o LinkedIn do autor (D-011)                                                                                              |
 | P-015 | GitHub Actions para integração contínua                              | Sem deploy e sem segredos; permissões somente de leitura                                                                                                                           |
 | P-016 | Priorizar fotografias geradas por IA                                 | A ferramenta e cada imagem ainda serão escolhidas e registradas em [assets.md](assets.md)                                                                                          |
 | P-017 | axe nos testes automatizados                                         | Complementa, mas não substitui, a revisão manual                                                                                                                                   |
@@ -69,13 +71,12 @@ Aprovadas pelo responsável do projeto no início da fundação técnica.
 
 ## Decisões pendentes
 
-| ID    | Pergunta                                             | Opções/critério                                                                  | Bloqueia      |
-| ----- | ---------------------------------------------------- | -------------------------------------------------------------------------------- | ------------- |
-| P-019 | Qual será o domínio/URL canônica de produção?        | Necessário para canonical, sitemap e cartões sociais                             | Publicação    |
-| P-020 | Quais rotas serão indexadas em produção?             | Recomendação em [seo.md](seo.md); previews permanecem `noindex`                  | Publicação    |
-| P-021 | Haverá link para o portfólio real na página Contato? | Exige URL fornecida e aprovada; caso contrário, manter apenas explicação do case | Redação final |
+| ID    | Pergunta                                      | Opções/critério                                                 | Bloqueia   |
+| ----- | --------------------------------------------- | --------------------------------------------------------------- | ---------- |
+| P-019 | Qual será o domínio/URL canônica de produção? | Necessário para canonical, sitemap e cartões sociais            | Publicação |
+| P-020 | Quais rotas serão indexadas em produção?      | Recomendação em [seo.md](seo.md); previews permanecem `noindex` | Publicação |
 
-As demais pendências foram resolvidas nas autorizações da Fase 03, registradas acima. P-019, P-020 e P-021 não bloqueiam a Fase 04.
+As demais pendências foram resolvidas nas autorizações da Fase 03, registradas acima. P-021 foi resolvida por D-011. P-019 e P-020 bloqueiam somente a publicação.
 
 ## Tecnologias não recomendadas no início
 

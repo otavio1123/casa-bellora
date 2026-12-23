@@ -61,7 +61,7 @@ describe("cardápio", () => {
 
     const dialog = screen.getByRole("dialog", { name: "Tiramisù Bellora" });
     expect(within(dialog).getByText("mascarpone")).toBeInTheDocument();
-    expect(within(dialog).getByText(/confirme alergênicos/)).toBeInTheDocument();
+    expect(within(dialog).getByText(/alergia ou restrição/)).toBeInTheDocument();
     expect((await runAxe(container)).violations).toEqual([]);
 
     await user.click(within(dialog).getByRole("button", { name: "Fechar detalhes" }));

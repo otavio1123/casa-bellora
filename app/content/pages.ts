@@ -11,51 +11,47 @@ const manifesto =
   "Fogo baixo. Massa aberta à mão. Luz que atravessa a taça. A mesa como lugar de pausa, encontro e presença.";
 
 export const homeContent = {
-  eyebrow: "Projeto conceitual · Ristorante italiano fictício",
+  eyebrow: "Ristorante italiano",
   title: "Casa Bellora",
   slogan: "Onde o tempo encontra a mesa.",
   introduction:
-    "Uma experiência editorial inspirada na gastronomia italiana contemporânea, criada para apresentar ambiente, cardápio e interação digital.",
+    "Cozinha italiana contemporânea, massas abertas à mão e preparos de fogo baixo, servidos sem pressa.",
   manifesto,
   featured: {
-    title: "Da nossa mesa imaginária",
-    notice: "Cardápio e preços demonstrativos, criados para fins de portfólio.",
+    title: "Da nossa mesa",
+    text: "Três pratos para começar a conhecer a casa.",
   },
   history: {
-    title: "Uma casa imaginada entre o fogo, a matéria e o tempo",
-    text: "Imaginamos um lugar em que o jantar começa antes do primeiro prato. Está na luz baixa sobre o linho, no som da massa sendo aberta e na conversa que encontra seu próprio ritmo.",
+    title: "Uma casa entre o fogo, a matéria e o tempo",
+    text: "Queríamos um lugar em que o jantar começa antes do primeiro prato. Está na luz baixa sobre o linho, no som da massa sendo aberta e na conversa que encontra seu próprio ritmo.",
   },
   ambience: { title: "Luz quente, gestos silenciosos, encontros demorados" },
   reservation: {
-    title: "Experimente reservar uma mesa",
-    text: "Esta é uma simulação local. Os dados preenchidos não serão enviados, armazenados ou usados para contato.",
+    title: "Reserve sua mesa",
+    text: "Escolha o dia, o horário e quantas pessoas vêm com você.",
   },
 } as const;
 
 export const historyContent = {
-  eyebrow: "História conceitual",
-  title: "Uma casa imaginada ao redor da mesa",
-  notice: "Casa Bellora é um restaurante fictício criado para este projeto de portfólio.",
+  eyebrow: "Nossa história",
+  title: "Uma casa ao redor da mesa",
   opening:
     "Casa Bellora nasceu de uma pergunta: como seria uma casa italiana desenhada para o tempo presente, mas ainda guiada pelos rituais que fazem uma refeição permanecer na memória?",
   paragraphs: [
-    "Imaginamos um lugar em que o jantar começa antes do primeiro prato. Está na luz baixa sobre o linho, no som da massa sendo aberta, no perfume das ervas aquecidas e na conversa que encontra seu próprio ritmo. Aqui, tradição não é cenário. É ponto de partida.",
-    "A cozinha conceitual da Bellora aproxima receitas italianas de ingredientes sazonais e gestos contemporâneos. Massas, vegetais, peixes e preparos lentos dividem o cardápio sem excesso. Cada prato procura preservar o sabor reconhecível de seus ingredientes e acrescentar apenas o necessário.",
+    "Queríamos um lugar em que o jantar começa antes do primeiro prato. Está na luz baixa sobre o linho, no som da massa sendo aberta, no perfume das ervas aquecidas e na conversa que encontra seu próprio ritmo. Aqui, tradição não é cenário. É ponto de partida.",
+    "A cozinha da Bellora aproxima receitas italianas de ingredientes sazonais e gestos contemporâneos. Massas, vegetais, peixes e preparos lentos dividem o cardápio sem excesso. Cada prato procura preservar o sabor reconhecível de seus ingredientes e acrescentar apenas o necessário.",
     "O ambiente segue a mesma ideia: madeira escura, pedra, latão envelhecido, tecidos naturais e o verde profundo das folhas de oliveira. Nada precisa disputar atenção com a mesa.",
-    "Bellora não representa uma cidade, família ou restaurante real. É uma casa imaginada para celebrar aquilo que a boa mesa faz melhor: aproximar pessoas e devolver valor ao tempo.",
+    "Bellora existe para celebrar aquilo que a boa mesa faz melhor: aproximar pessoas e devolver valor ao tempo.",
   ],
-  manifesto: `${manifesto} Casa Bellora é uma Itália imaginada com os olhos de agora.`,
+  manifesto: `${manifesto} Casa Bellora é a Itália vista com os olhos de agora.`,
   principlesTitle: "O que guia a casa",
 } as const;
 
 export const menuContent = {
-  eyebrow: "Preços demonstrativos · BRL",
+  eyebrow: "Da cozinha à mesa",
   title: "Cardápio da casa",
-  introduction:
-    "Receitas italianas imaginadas com ingredientes sazonais, massas e preparos de fogo baixo.",
-  notice: "Cardápio e preços demonstrativos, criados para fins de portfólio.",
-  allergens:
-    "Ingredientes são demonstrativos. Em um restaurante real, confirme alergênicos e risco de contaminação diretamente com a equipe responsável.",
+  introduction: "Receitas italianas com ingredientes sazonais, massas e preparos de fogo baixo.",
+  allergens: "Tem alergia ou restrição alimentar? Converse com a equipe antes de pedir.",
   empty: {
     title: "Nenhum prato combina com estes critérios",
     text: "Limpe os filtros ou tente outra busca.",
@@ -63,7 +59,7 @@ export const menuContent = {
 } as const;
 
 export const galleryContent = {
-  eyebrow: "Atmosfera conceitual",
+  eyebrow: "Atmosfera",
   title: "Entre a cozinha e a mesa",
   introduction: "Um ensaio visual sobre luz, matéria, preparo e encontro.",
   house: {
@@ -76,38 +72,33 @@ export const galleryContent = {
   },
   dish: {
     title: "O prato",
-    text: "Receitas do cardápio demonstrativo, da entrada ao último gole.",
+    text: "Receitas do cardápio, da entrada ao último gole.",
   },
-  notice:
-    "Imagens ilustrativas de um restaurante fictício. Elas não representam um lugar, prato ou evento real.",
 } as const;
 
 export const reservationContent = {
-  eyebrow: "Demonstração interativa",
-  title: "Simule sua reserva",
-  introduction: "Preencha dados fictícios para conhecer o comportamento do formulário.",
-  notice:
-    "Esta é uma simulação local. Os dados preenchidos não serão enviados, armazenados ou usados para contato.",
-  formTitle: "Dados da simulação",
+  eyebrow: "Reservas",
+  title: "Reserve sua mesa",
+  introduction: "Escolha o dia e o horário. Nós cuidamos do resto da noite.",
+  notice: "Demonstração de portfólio: nada é enviado, guardado ou reservado de verdade.",
+  formTitle: "Detalhes da reserva",
   stepsTitle: "Como funciona",
   steps: [
-    { title: "Preencha", text: "Use um nome fictício e escolha data, horário e pessoas." },
-    { title: "Confira", text: "O próprio navegador verifica os campos e aponta o que falta." },
-    { title: "Conclua", text: "A confirmação aparece na tela, e nada sai do seu aparelho." },
+    { title: "Preencha", text: "Diga seu nome e escolha data, horário e pessoas." },
+    { title: "Confira", text: "Se faltar alguma informação, mostramos o que completar." },
+    { title: "Conclua", text: "A confirmação aparece na tela na mesma hora." },
   ],
   success: {
-    title: "Simulação concluída",
-    text: "Nenhuma reserva foi criada e nenhum dado foi armazenado.",
+    title: "Reserva concluída",
+    notice: "Demonstração de portfólio: nenhuma mesa foi reservada de verdade.",
   },
 } as const;
 
 export const contactContent = {
-  eyebrow: "Sobre este projeto",
-  title: "Uma casa que existe apenas como conceito",
-  body: "Casa Bellora é um exercício de design e desenvolvimento frontend. O projeto explora narrativa editorial, cardápio digital, acessibilidade, responsividade e performance.",
-  notice:
-    "Casa Bellora não possui endereço, telefone, e-mail comercial, redes sociais ou horário de atendimento.",
-  topicsTitle: "O que o projeto explora",
+  eyebrow: "Sobre o projeto",
+  title: "Gostou da Casa Bellora?",
+  body: "O restaurante é fictício, mas o site foi desenhado e desenvolvido de verdade por Otávio Ribeiro. O projeto reúne narrativa editorial, cardápio digital, acessibilidade, responsividade e performance.",
+  topicsTitle: "O que o projeto mostra",
   topics: [
     {
       title: "Design editorial",
@@ -115,7 +106,7 @@ export const contactContent = {
     },
     {
       title: "Cardápio digital",
-      text: "Pratos fictícios organizados em dados próprios, planejados para busca, filtros e consulta de ingredientes.",
+      text: "Vinte e quatro itens com busca, filtros e consulta de ingredientes.",
     },
     {
       title: "Acessibilidade",
@@ -145,9 +136,9 @@ export const policiesContent = {
       ],
     },
     {
-      title: "Reservas simuladas",
+      title: "Reservas",
       paragraphs: [
-        "A página de reservas é uma simulação. Nenhuma mesa é reservada, e o site não envia nem armazena o que for preenchido. Ainda assim, prefira usar dados fictícios.",
+        "A página de reservas é uma demonstração. Nenhuma mesa é reservada, e o site não envia nem armazena o que for preenchido. Ainda assim, prefira usar dados fictícios.",
       ],
     },
     {

@@ -1,6 +1,6 @@
 # Conteúdo-base e identidade verbal
 
-Todo o conteúdo abaixo é conceitual e fictício. Ele é uma proposta de planejamento e precisa de aprovação editorial antes da implementação.
+Todo o conteúdo abaixo é fictício. Os textos finais do site ficam em `app/content` e seguem a decisão D-010: linguagem realista, com aviso discreto de portfólio. Quando houver diferença, vale o texto de `app/content`.
 
 ## Essência da marca
 
@@ -29,13 +29,13 @@ Alternativas para comparação, não aprovadas:
 - Italiano apenas em nomes culinários reconhecíveis, sempre compreensíveis pelo contexto.
 - Frases sensoriais curtas nos momentos de marca; linguagem objetiva em filtros, formulários e avisos.
 - “Nós” pode representar a voz conceitual da casa, mas não deve sugerir equipe, chef ou operação reais.
-- Avisos usam linguagem inequívoca: “projeto fictício”, “preços demonstrativos” e “nenhum dado será enviado”.
+- Avisos são curtos e inequívocos: “projeto de portfólio”, “o restaurante é fictício” e “nada é enviado, guardado ou reservado de verdade”.
 
 ## História conceitual
 
 ### Versão principal para a página História
 
-> **História conceitual:** Casa Bellora é um restaurante fictício criado para este projeto de portfólio.
+> A história é uma criação original. O caráter fictício é informado no rodapé e nas políticas.
 
 Casa Bellora nasceu de uma pergunta: como seria uma casa italiana desenhada para o tempo presente, mas ainda guiada pelos rituais que fazem uma refeição permanecer na memória?
 
@@ -59,27 +59,26 @@ Fogo baixo. Massa aberta à mão. Luz que atravessa a taça. A mesa como lugar d
 
 ## Mensagens essenciais
 
-| Contexto        | Texto-base                                                                                                                                  |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Aviso global    | Projeto conceitual de um restaurante fictício. Nenhuma reserva ou atendimento é realizado.                                                  |
-| Preços          | Cardápio e preços demonstrativos, criados para fins de portfólio.                                                                           |
-| Reserva         | Esta é uma simulação local. Os dados preenchidos não serão enviados, armazenados ou usados para contato.                                    |
-| Contato         | Casa Bellora não possui endereço, telefone ou atendimento comercial.                                                                        |
-| Galeria         | Imagens ilustrativas próprias, licenciadas ou geradas por IA, conforme o inventário do projeto.                                             |
-| Alergênicos     | Ingredientes são demonstrativos. Em um restaurante real, confirme alergênicos e risco de contaminação diretamente com a equipe responsável. |
-| Resultado vazio | Nenhum prato combina com estes critérios. Limpe os filtros ou tente outra busca.                                                            |
-| 404             | Esta mesa não foi encontrada. Volte ao início ou explore o cardápio demonstrativo.                                                          |
+| Contexto        | Texto-base                                                                                      |
+| --------------- | ----------------------------------------------------------------------------------------------- |
+| Aviso global    | Projeto de portfólio. O restaurante é fictício.                                                 |
+| Reserva         | Demonstração de portfólio: nada é enviado, guardado ou reservado de verdade.                    |
+| Contato         | Casa Bellora não possui endereço, telefone ou atendimento comercial.                            |
+| Galeria         | Imagens ilustrativas próprias, licenciadas ou geradas por IA, conforme o inventário do projeto. |
+| Alergênicos     | Tem alergia ou restrição alimentar? Converse com a equipe antes de pedir.                       |
+| Resultado vazio | Nenhum prato combina com estes critérios. Limpe os filtros ou tente outra busca.                |
+| 404             | Esta mesa não foi encontrada. Volte ao início ou explore o cardápio.                            |
 
 ## Conteúdo por página
 
 ### Início
 
-- **Eyebrow:** Projeto conceitual · Ristorante italiano fictício
+- **Eyebrow:** Ristorante italiano
 - **H1:** Casa Bellora
 - **Slogan:** Onde o tempo encontra a mesa.
 - **Introdução:** Uma experiência editorial inspirada na gastronomia italiana contemporânea, criada para apresentar ambiente, cardápio e interação digital.
 - **CTA primário:** Explorar o cardápio
-- **CTA secundário:** Simular uma reserva
+- **CTA secundário:** Reservar uma mesa
 - **Seção história:** Uma casa imaginada entre o fogo, a matéria e o tempo.
 - **Seção destaques:** Da nossa mesa imaginária
 - **Seção ambiente:** Luz quente, gestos silenciosos, encontros demorados.
@@ -89,11 +88,11 @@ Fogo baixo. Massa aberta à mão. Luz que atravessa a taça. A mesa como lugar d
 - **Eyebrow:** História conceitual
 - **H1:** Uma casa imaginada ao redor da mesa
 - Usar a versão principal da história, o manifesto e os três princípios.
-- **CTA:** Conhecer o cardápio demonstrativo
+- **CTA:** Conhecer o cardápio
 
 ### Cardápio
 
-- **Eyebrow:** Preços demonstrativos · BRL
+- **Eyebrow:** Da cozinha à mesa
 - **H1:** Cardápio da casa
 - **Introdução:** Receitas italianas imaginadas com ingredientes sazonais, massas e preparos de fogo baixo.
 - **Busca:** Buscar por prato ou ingrediente
@@ -109,12 +108,12 @@ Fogo baixo. Massa aberta à mão. Luz que atravessa a taça. A mesa como lugar d
 
 ### Reservas
 
-- **Eyebrow:** Demonstração interativa
-- **H1:** Simule sua reserva
-- **Introdução:** Preencha dados fictícios para conhecer o comportamento do formulário. Nada será enviado ou armazenado.
-- **Botão:** Concluir simulação
-- **Sucesso:** Simulação concluída. Nenhuma reserva foi criada e nenhum dado foi armazenado.
-- **Ação secundária:** Iniciar nova simulação
+- **Eyebrow:** Reservas
+- **H1:** Reserve sua mesa
+- **Introdução:** Escolha o dia e o horário. Nós cuidamos do resto da noite.
+- **Botão:** Reservar mesa
+- **Sucesso:** Reserva concluída, com pessoas, data, horário e nome, seguida do aviso “nenhuma mesa foi reservada de verdade”.
+- **Ação secundária:** Fazer outra reserva
 
 ### Contato
 
@@ -193,7 +192,7 @@ São 24 itens fictícios. Preços usam BRL e devem ser formatados com `Intl.Numb
 
 ## Regras editoriais do cardápio
 
-- Exibir um aviso único e próximo do título informando que itens e preços são fictícios.
+- O caráter fictício de itens e preços é informado no rodapé e nas políticas (D-010).
 - Não usar “artesanal”, “orgânico”, “local”, denominações de origem ou procedência sem base real.
 - Tags alimentares continuam pendentes de revisão; ingredientes não bastam para alegar ausência de alergênicos.
 - O modal repete nome, descrição, preço e ingredientes, sem inventar porção, calorias ou disponibilidade.

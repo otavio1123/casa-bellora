@@ -5,7 +5,7 @@ import { emptyReservation, toDateInputValue, validateReservation } from "./valid
 const today = "2026-12-22";
 const valid = { name: "Bianca", date: "2026-12-23", time: "20:00", guests: "2", notes: "" };
 
-describe("validação da reserva simulada", () => {
+describe("validação da reserva", () => {
   it("aceita dados válidos, inclusive para o mesmo dia", () => {
     expect(validateReservation(valid, today)).toEqual({});
     expect(validateReservation({ ...valid, date: today }, today)).toEqual({});
