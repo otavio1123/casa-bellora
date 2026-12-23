@@ -23,7 +23,7 @@ export const pageMetadata = {
     path: "/cardapio",
     title: "Cardápio — Casa Bellora",
     description:
-      "Antipasti, massas, pratos principais, dolci e bebidas. Explore por categoria, busca e ingredientes.",
+      "Entradas, massas, pratos principais, sobremesas e bebidas da cozinha italiana da Casa Bellora.",
     indexable: true,
   },
   gallery: {

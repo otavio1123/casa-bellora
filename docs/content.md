@@ -95,7 +95,7 @@ Fogo baixo. Massa aberta à mão. Luz que atravessa a taça. A mesa como lugar d
 - **H1:** Cardápio da casa
 - **Introdução:** Receitas italianas imaginadas com ingredientes sazonais, massas e preparos de fogo baixo.
 - **Busca:** Buscar por prato ou ingrediente
-- **Filtros:** Todos, Antipasti, Paste e risotti, Secondi, Contorni, Dolci, Bevande
+- **Filtros:** Todos, Entradas, Massas e risotos, Principais, Acompanhamentos, Sobremesas, Bebidas
 - **CTA dos cards:** Ver detalhes
 
 ### Galeria
@@ -135,7 +135,7 @@ Fogo baixo. Massa aberta à mão. Luz que atravessa a taça. A mesa como lugar d
 
 São 24 itens fictícios. Preços usam BRL e devem ser formatados com `Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' })`. Ingredientes descrevem composição conceitual, não uma ficha técnica de segurança alimentar.
 
-### Antipasti
+### Entradas
 
 | ID                      | Nome                             | Descrição                                                                  | Ingredientes conceituais                                                        | Preço |
 | ----------------------- | -------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----: |
@@ -145,7 +145,7 @@ São 24 itens fictícios. Preços usam BRL e devem ser formatados com `Intl.Numb
 | `polenta-cogumelos`     | Polenta crocante e cogumelos     | Crosta dourada, cogumelos salteados e fonduta suave.                       | polenta, cogumelos, queijo tipo fontina, tomilho, manteiga                      | R$ 46 |
 | `abobora-radicchio`     | Abóbora assada e radicchio       | Doçura tostada, folhas amargas e redução balsâmica.                        | abóbora, radicchio, vinagre balsâmico, sementes de abóbora, sálvia              | R$ 42 |
 
-### Paste e risotti
+### Massas e risotos
 
 | ID                        | Nome                              | Descrição                                                     | Ingredientes conceituais                                         | Preço |
 | ------------------------- | --------------------------------- | ------------------------------------------------------------- | ---------------------------------------------------------------- | ----: |
@@ -156,7 +156,7 @@ São 24 itens fictícios. Preços usam BRL e devem ser formatados com `Intl.Numb
 | `risotto-zafferano`       | Risotto allo zafferano            | Arroz cremoso com açafrão, caldo de legumes e queijo curado.  | arroz arbóreo, açafrão, caldo de legumes, parmesão, manteiga     | R$ 74 |
 | `gnocchi-pomodoro`        | Gnocchi, pomodoro e stracciatella | Nhoques macios, tomate assado e queijo fresco cremoso.        | batata, farinha de trigo, tomate, stracciatella, manjericão      | R$ 70 |
 
-### Secondi
+### Principais
 
 | ID                    | Nome                             | Descrição                                                 | Ingredientes conceituais                                            |  Preço |
 | --------------------- | -------------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------- | -----: |
@@ -165,7 +165,7 @@ São 24 itens fictícios. Preços usam BRL e devem ser formatados com `Intl.Numb
 | `costela-vinho-tinto` | Costela ao vinho tinto           | Cozimento lento, cebolas pequenas e purê sedoso.          | costela bovina, vinho tinto, cebola, cenoura, batata                | R$ 128 |
 | `melanzana-brace`     | Melanzana alla brace             | Berinjela tostada com tomate, ervas e creme de castanhas. | berinjela, tomate, castanha-de-caju, manjericão, azeite extravirgem |  R$ 72 |
 
-### Contorni
+### Acompanhamentos
 
 | ID                     | Nome                   | Descrição                                              | Ingredientes conceituais                               | Preço |
 | ---------------------- | ---------------------- | ------------------------------------------------------ | ------------------------------------------------------ | ----: |
@@ -173,7 +173,7 @@ São 24 itens fictícios. Preços usam BRL e devem ser formatados com `Intl.Numb
 | `broccolini-gremolata` | Broccolini e gremolata | Folhas tostadas com salsa, limão e migalhas crocantes. | broccolini, salsa, limão, pão, alho                    | R$ 32 |
 | `insalata-casa`        | Insalata della casa    | Folhas frescas, pera, nozes e vinagrete de mostarda.   | folhas, pera, nozes, mostarda, vinagre de vinho        | R$ 28 |
 
-### Dolci
+### Sobremesas
 
 | ID                 | Nome                    | Descrição                                       | Ingredientes conceituais                            | Preço |
 | ------------------ | ----------------------- | ----------------------------------------------- | --------------------------------------------------- | ----: |
@@ -181,7 +181,7 @@ São 24 itens fictícios. Preços usam BRL e devem ser formatados com `Intl.Numb
 | `panna-cotta-pera` | Panna cotta, pera e mel | Creme delicado com pera cozida e mel aromático. | creme de leite, baunilha, pera, mel, limão          | R$ 36 |
 | `torta-caprese`    | Torta caprese           | Chocolate intenso, amêndoas e creme fresco.     | chocolate, amêndoas, ovos, manteiga, creme de leite | R$ 40 |
 
-### Bevande
+### Bebidas
 
 | ID                  | Nome                 | Descrição                                       | Ingredientes conceituais                                  | Preço |
 | ------------------- | -------------------- | ----------------------------------------------- | --------------------------------------------------------- | ----: |

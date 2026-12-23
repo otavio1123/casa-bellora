@@ -293,30 +293,46 @@ a {
     color: var(--color-brown-700);
   }
 
-  .chip {
-    display: inline-flex;
+  .menu-tabs {
+    display: flex;
+    min-width: 0;
+    gap: 1.25rem;
+    overflow-x: auto;
+    padding: 0.25rem 2rem 0.25rem 0.25rem;
+    scrollbar-width: none;
+    mask-image: linear-gradient(to right, black calc(100% - 2rem), transparent);
+  }
+
+  @media (width >= 40rem) {
+    .menu-tabs {
+      flex-wrap: wrap;
+      column-gap: 1.75rem;
+      row-gap: 0.25rem;
+      overflow: visible;
+      padding-right: 0;
+      mask-image: none;
+    }
+  }
+
+  .menu-tab {
     min-height: 2.75rem;
-    align-items: center;
-    gap: 0.5rem;
-    border: 1px solid var(--color-border);
-    border-radius: 999px;
-    padding-inline: 1rem;
+    flex-shrink: 0;
+    border-bottom: 2px solid transparent;
     white-space: nowrap;
     cursor: pointer;
     transition:
-      background-color 160ms ease,
       color 160ms ease,
       border-color 160ms ease;
   }
 
-  .chip:hover {
-    border-color: var(--color-action);
+  .menu-tab:hover {
+    border-color: var(--color-border);
   }
 
-  .chip[aria-pressed="true"] {
-    border-color: var(--color-action);
-    background: var(--color-action);
-    color: var(--color-text-inverse);
+  .menu-tab[aria-pressed="true"] {
+    border-color: var(--color-gold-500);
+    color: var(--color-olive-900);
+    font-weight: 600;
   }
 
   .dish-dialog {

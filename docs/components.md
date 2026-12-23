@@ -100,7 +100,7 @@ Não criar wrappers de layout se classes e elementos semânticos forem mais clar
 
 ### `ActiveFilters`
 
-- Lista critérios ativos e oferece remoção individual e “Limpar filtros”.
+- Durante uma busca, mostra a contagem e “Ver cardápio completo”; a categoria ativa aparece na própria linha de categorias.
 - Deve refletir somente parâmetros válidos; parâmetros desconhecidos são ignorados ou normalizados.
 
 ### `ResultsSummary`

@@ -6,8 +6,8 @@ import { RouteMetadata } from "../components/route-metadata";
 import { type MenuItem, menuCategories, menuItems } from "../content/menu";
 import { menuContent } from "../content/pages";
 import { DishDialog } from "../features/menu/dish-dialog";
-import { emptyFilters, filterMenu, hasActiveFilters } from "../features/menu/filters";
-import { MenuOptions } from "../features/menu/menu-options";
+import { emptyFilters, filterMenu } from "../features/menu/filters";
+import { MenuCategories } from "../features/menu/menu-categories";
 import { MenuSearch } from "../features/menu/menu-search";
 import { MenuSection } from "../features/menu/menu-section";
 import { useMenuFilters } from "../features/menu/use-menu-filters";
@@ -33,27 +33,28 @@ export default function MenuRoute() {
         description={menuContent.introduction}
       />
 
-      <div className="container-page pt-12 pb-section lg:pt-16">
-        <div className="space-y-7">
+      <div className="container-page pt-8 pb-section lg:pt-12">
+        <div className="flex flex-col gap-5 xl:flex-row xl:items-center xl:justify-between xl:gap-12">
+          <MenuCategories
+            selected={filters.category}
+            onSelect={(category) => updateFilters({ category })}
+          />
           <MenuSearch
             query={filters.query}
             onSearch={(query) => updateFilters({ query }, { replace: true })}
           />
-          <MenuOptions filters={filters} onChange={updateFilters} />
         </div>
 
-        <div className="mt-8 flex min-h-11 flex-wrap items-center gap-x-6">
-          <p role="status">
-            {results.length === 1 ? "1 resultado" : `${results.length} resultados`}
-          </p>
-          {hasActiveFilters(filters) ? (
+        <div className={filters.query ? "mt-6 flex flex-wrap items-center gap-x-6" : "sr-only"}>
+          <p role="status">{results.length === 1 ? "1 opção" : `${results.length} opções`}</p>
+          {filters.query ? (
             <button type="button" className="text-link" onClick={() => updateFilters(emptyFilters)}>
-              Limpar filtros
+              Ver cardápio completo
             </button>
           ) : null}
         </div>
 
-        <div className="mt-4">
+        <div className="mt-8">
           {sections.map(({ id, label, items }) => (
             <MenuSection key={id} id={id} label={label} items={items} onOpen={setOpenItem} />
           ))}
