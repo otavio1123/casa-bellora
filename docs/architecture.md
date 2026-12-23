@@ -99,7 +99,8 @@ Esta é a árvore-alvo; a Fase 03 criou apenas o que a fundação usa. O CSS glo
 ## Modelo de dados proposto
 
 ```ts
-type MenuCategory = "antipasti" | "paste-risotti" | "secondi" | "contorni" | "dolci" | "bevande";
+type MenuCategory =
+  "entradas" | "massas" | "principais" | "acompanhamentos" | "sobremesas" | "bebidas";
 
 type MenuTag = "sem-carne" | "sem-origem-animal";
 
@@ -120,7 +121,7 @@ Valores monetários usam centavos inteiros e são formatados como BRL em `pt-BR`
 ## Estado e URL
 
 - A URL é a fonte serializada de busca e filtros; a lista resultante é derivada localmente.
-- Parâmetros propostos: `q`, `categoria` e `atributos`. Valores vazios ou padrão são removidos.
+- Parâmetros: `q` e `categoria`. Valores vazios ou padrão são removidos.
 - Atualizações usam `URLSearchParams`; histórico deve ser útil sem criar uma entrada por tecla, usando `replace` durante digitação e `push` em mudanças deliberadas quando os testes confirmarem o comportamento.
 - Menu móvel, modal e formulário usam estado efêmero.
 - Não adotar Redux, Zustand, Context global genérico ou biblioteca de formulários sem evidência de necessidade.

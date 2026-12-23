@@ -17,11 +17,15 @@ export function MenuSearch({ query, onSearch }: MenuSearchProps) {
   }, [query, navigationType]);
 
   return (
-    <form role="search" onSubmit={(event) => event.preventDefault()}>
-      <label htmlFor="busca-cardapio" className="font-medium">
+    <form
+      role="search"
+      className="w-full max-w-xl xl:w-72 xl:shrink-0"
+      onSubmit={(event) => event.preventDefault()}
+    >
+      <label htmlFor="busca-cardapio" className="sr-only">
         Buscar por prato ou ingrediente
       </label>
-      <div className="relative mt-2 max-w-xl">
+      <div className="relative">
         <Search
           aria-hidden="true"
           className="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-olive-900"
@@ -31,7 +35,7 @@ export function MenuSearch({ query, onSearch }: MenuSearchProps) {
           type="search"
           className="search-field"
           autoComplete="off"
-          placeholder="Ex.: limão, cogumelos, tiramisù"
+          placeholder="Buscar prato ou ingrediente"
           value={draft}
           onBlur={() => {
             isTyping.current = false;

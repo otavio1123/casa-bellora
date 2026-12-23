@@ -52,7 +52,7 @@ Não usar `keywords` meta, textos escondidos ou repetição artificial de termos
 | ------------ | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
 | `/`          | Casa Bellora — Ristorante Italiano   | Cozinha italiana contemporânea, massas abertas à mão e mesa sem pressa. Site de portfólio de um restaurante fictício. | F-19 principal                    |
 | `/historia`  | Nossa história — Casa Bellora        | Conheça a casa italiana construída ao redor do tempo, da matéria e da mesa.                                           | Derivação de F-05                 |
-| `/cardapio`  | Cardápio — Casa Bellora              | Antipasti, massas, pratos principais, dolci e bebidas. Explore por categoria, busca e ingredientes.                   | Derivação de F-10                 |
+| `/cardapio`  | Cardápio — Casa Bellora              | Entradas, massas, pratos principais, sobremesas e bebidas da cozinha italiana da Casa Bellora.                        | Derivação de F-10                 |
 | `/galeria`   | Galeria — Casa Bellora               | Um ensaio visual sobre ambiente, preparo e gastronomia italiana contemporânea.                                        | Derivação de F-03                 |
 | `/reservas`  | Reservas — Casa Bellora              | Escolha data, horário e número de pessoas. Demonstração de portfólio, sem reserva real.                               | F-19 sem chamada comercial        |
 | `/contato`   | Contato — Casa Bellora               | Conheça o projeto Casa Bellora e fale com quem desenvolveu o site.                                                    | F-19 sem chamada comercial        |

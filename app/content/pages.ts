@@ -56,8 +56,8 @@ export const menuContent = {
   introduction: "Receitas italianas com ingredientes sazonais, massas e preparos de fogo baixo.",
   allergens: "Tem alergia ou restrição alimentar? Converse com a equipe antes de pedir.",
   empty: {
-    title: "Nenhum prato combina com estes critérios",
-    text: "Limpe os filtros ou tente outra busca.",
+    title: "Não encontramos esse prato",
+    text: "Tente outra palavra ou veja o cardápio completo.",
   },
 } as const;
 

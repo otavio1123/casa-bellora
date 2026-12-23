@@ -125,8 +125,8 @@ Wireframes de baixa fidelidade para orientar hierarquia, conteúdo e comportamen
 
 ### Mobile
 
-- Busca em largura total.
-- Categorias em lista horizontal com rolagem visível e alternativa de wrap quando necessário.
+- Busca em largura total, abaixo das categorias.
+- Categorias em uma linha com rolagem horizontal no celular e quebra de linha em telas maiores, seguidas da busca (D-014).
 - Cards em uma coluna; imagem 4:5 ou 1:1 conforme disponibilidade.
 - Modal ocupa quase toda a viewport, com cabeçalho/fechar persistente e conteúdo rolável interno; não deve parecer nova rota.
 - Ao compartilhar/recarregar a URL, busca e filtros reaparecem; modal não precisa ser codificado na URL no MVP.
@@ -135,7 +135,7 @@ Wireframes de baixa fidelidade para orientar hierarquia, conteúdo e comportamen
 
 - **Sem filtro:** 24 itens agrupados por categoria.
 - **Com filtro:** lista plana ou agrupada, desde que contagem e categoria permaneçam claras.
-- **Vazio:** mensagem, critérios ativos e botão “Limpar filtros”.
+- **Vazio:** mensagem e botão “Ver cardápio completo”.
 - **Dados inválidos:** aviso neutro e retorno ao início, sem expor stack trace.
 
 ## Galeria — `/galeria`

@@ -20,36 +20,36 @@ describe("cardápio", () => {
   it("mostra os 24 itens em seis categorias, sem violações do axe", async () => {
     const { container } = renderMenu();
 
-    expect(screen.getByRole("status")).toHaveTextContent("24 resultados");
+    expect(screen.getByRole("status")).toHaveTextContent("24 opções");
     expect(screen.getAllByRole("button", { name: /^Ver detalhes/ })).toHaveLength(24);
     expect(screen.getAllByRole("heading", { level: 2 })).toHaveLength(6);
     expect((await runAxe(container)).violations).toEqual([]);
   });
 
   it("restaura busca e categoria a partir da URL", () => {
-    renderMenu("/cardapio?q=limao&categoria=bevande");
+    renderMenu("/cardapio?q=limao&categoria=bebidas");
 
     expect(screen.getByRole("searchbox")).toHaveValue("limao");
-    expect(screen.getByRole("button", { name: "Bevande" })).toHaveAttribute("aria-pressed", "true");
-    expect(screen.getByRole("status")).toHaveTextContent("1 resultado");
+    expect(screen.getByRole("button", { name: "Bebidas" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByRole("status")).toHaveTextContent("1 opção");
   });
 
-  it("atualiza a URL, mostra o estado vazio e limpa os filtros", async () => {
+  it("atualiza a URL, mostra o estado vazio e volta ao cardápio completo", async () => {
     const user = userEvent.setup();
     const { router } = renderMenu();
 
     await user.type(screen.getByRole("searchbox"), "robalo");
     expect(router.state.location.search).toBe("?q=robalo");
-    expect(screen.getByRole("status")).toHaveTextContent("1 resultado");
+    expect(screen.getByRole("status")).toHaveTextContent("1 opção");
 
-    await user.click(screen.getByRole("button", { name: "Dolci" }));
-    expect(router.state.location.search).toBe("?q=robalo&categoria=dolci");
-    expect(screen.getByRole("heading", { name: /Nenhum prato combina/ })).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Sobremesas" }));
+    expect(router.state.location.search).toBe("?q=robalo&categoria=sobremesas");
+    expect(screen.getByRole("heading", { name: /Não encontramos/ })).toBeInTheDocument();
 
-    await user.click(screen.getByRole("button", { name: "Limpar filtros" }));
+    await user.click(screen.getByRole("button", { name: "Ver cardápio completo" }));
     expect(router.state.location.search).toBe("");
     expect(screen.getByRole("searchbox")).toHaveValue("");
-    expect(screen.getByRole("status")).toHaveTextContent("24 resultados");
+    expect(screen.getByRole("status")).toHaveTextContent("24 opções");
   });
 
   it("abre os detalhes em um modal e devolve o foco ao fechar", async () => {
