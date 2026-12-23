@@ -36,7 +36,7 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-4 sm:px-6 lg:px-8">
-        <Link className="brand" to="/" aria-label="Casa Bellora — início">
+        <Link className="brand" to="/">
           <span className="font-display text-2xl font-semibold">{siteContent.name}</span>
           <span className="text-xs tracking-[0.18em] uppercase">{siteContent.descriptor}</span>
         </Link>

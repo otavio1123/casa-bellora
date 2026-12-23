@@ -1,37 +1,72 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { MemoryRouter } from "react-router";
+import { createMemoryRouter, RouterProvider } from "react-router";
 import { describe, expect, it } from "vitest";
 
 import { runAxe } from "../test/axe";
 import MenuRoute from "./menu";
 
-describe("MenuRoute foundation", () => {
-  it("restaura e atualiza a busca e a categoria pela query string", async () => {
-    const user = userEvent.setup();
-    render(
-      <MemoryRouter initialEntries={["/cardapio?q=gnocchi&categoria=paste-risotti"]}>
-        <MenuRoute />
-      </MemoryRouter>,
-    );
+function renderMenu(url = "/cardapio") {
+  const element = (
+    <main>
+      <MenuRoute />
+    </main>
+  );
+  const router = createMemoryRouter([{ path: "/cardapio", element }], { initialEntries: [url] });
+  return { router, ...render(<RouterProvider router={router} />) };
+}
 
-    expect(
-      await screen.findByText("Busca: gnocchi; categoria: paste-risotti."),
-    ).toBeInTheDocument();
+describe("cardápio", () => {
+  it("mostra os 24 itens em seis categorias, sem violações do axe", async () => {
+    const { container } = renderMenu();
 
-    await user.click(screen.getByRole("button", { name: "Aplicar query de teste" }));
-    expect(screen.getByText("Busca: risotto; categoria: paste-risotti.")).toBeInTheDocument();
+    expect(screen.getByRole("status")).toHaveTextContent("24 resultados");
+    expect(screen.getAllByRole("button", { name: /^Ver detalhes/ })).toHaveLength(24);
+    expect(screen.getAllByRole("heading", { level: 2 })).toHaveLength(6);
+    expect((await runAxe(container)).violations).toEqual([]);
   });
 
-  it("não possui violações automatizadas de acessibilidade no esqueleto", async () => {
-    const { container } = render(
-      <MemoryRouter initialEntries={["/cardapio"]}>
-        <MenuRoute />
-      </MemoryRouter>,
-    );
+  it("restaura busca e categoria a partir da URL", () => {
+    renderMenu("/cardapio?q=limao&categoria=bevande");
 
-    await screen.findByText("Busca: nenhuma; categoria: todas.");
-    const results = await runAxe(container);
-    expect(results.violations).toHaveLength(0);
+    expect(screen.getByRole("searchbox")).toHaveValue("limao");
+    expect(screen.getByRole("button", { name: "Bevande" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByRole("status")).toHaveTextContent("1 resultado");
+  });
+
+  it("atualiza a URL, mostra o estado vazio e limpa os filtros", async () => {
+    const user = userEvent.setup();
+    const { router } = renderMenu();
+
+    await user.type(screen.getByRole("searchbox"), "robalo");
+    expect(router.state.location.search).toBe("?q=robalo");
+    expect(screen.getByRole("status")).toHaveTextContent("1 resultado");
+
+    await user.click(screen.getByRole("button", { name: "Dolci" }));
+    expect(router.state.location.search).toBe("?q=robalo&categoria=dolci");
+    expect(screen.getByRole("heading", { name: /Nenhum prato combina/ })).toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Limpar filtros" }));
+    expect(router.state.location.search).toBe("");
+    expect(screen.getByRole("searchbox")).toHaveValue("");
+    expect(screen.getByRole("status")).toHaveTextContent("24 resultados");
+  });
+
+  it("abre os detalhes em um modal e devolve o foco ao fechar", async () => {
+    const user = userEvent.setup();
+    const { container } = renderMenu();
+    const trigger = screen.getByRole("button", { name: "Ver detalhes de Tiramisù Bellora" });
+
+    await user.click(trigger);
+
+    const dialog = screen.getByRole("dialog", { name: "Tiramisù Bellora" });
+    expect(within(dialog).getByText("mascarpone")).toBeInTheDocument();
+    expect(within(dialog).getByText(/confirme alergênicos/)).toBeInTheDocument();
+    expect((await runAxe(container)).violations).toEqual([]);
+
+    await user.click(within(dialog).getByRole("button", { name: "Fechar detalhes" }));
+
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+    expect(trigger).toHaveFocus();
   });
 });

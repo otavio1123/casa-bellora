@@ -12,16 +12,17 @@ Este documento diferencia instruções já aprovadas pelo briefing de recomenda�
 
 ## Decisões aprovadas
 
-| ID    | Decisão                                                                                | Motivo/impacto                                             |
-| ----- | -------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| D-001 | Casa Bellora é fictícia e deve ser identificada como tal                               | Evita engano e define o tom de todo o conteúdo             |
-| D-002 | MVP exclusivamente frontend                                                            | Proíbe backend, banco de dados e integrações transacionais |
-| D-003 | Não haverá autenticação, pagamentos, delivery ou reserva real                          | Mantém escopo e reduz risco de dados                       |
-| D-004 | Haverá sete experiências: início, história, cardápio, galeria, reservas, contato e 404 | Define mapa inicial de rotas                               |
-| D-005 | Referências serão usadas apenas para inspiração e estudo                               | Exige identidade própria e verificação de licenças         |
-| D-006 | Acessibilidade, teclado e movimento reduzido fazem parte do escopo                     | São critérios de pronto, não melhoria opcional             |
-| D-007 | Nenhuma implementação começa antes da aprovação desta fase                             | O repositório permanece apenas documental neste marco      |
-| D-008 | Não coletar dados pessoais reais nem criar presença comercial enganosa                 | Orienta formulário, contato, SEO e conteúdo                |
+| ID    | Decisão                                                                                | Motivo/impacto                                                                                   |
+| ----- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| D-001 | Casa Bellora é fictícia e deve ser identificada como tal                               | Evita engano e define o tom de todo o conteúdo                                                   |
+| D-002 | MVP exclusivamente frontend                                                            | Proíbe backend, banco de dados e integrações transacionais                                       |
+| D-003 | Não haverá autenticação, pagamentos, delivery ou reserva real                          | Mantém escopo e reduz risco de dados                                                             |
+| D-004 | Haverá sete experiências: início, história, cardápio, galeria, reservas, contato e 404 | Define mapa inicial de rotas                                                                     |
+| D-005 | Referências serão usadas apenas para inspiração e estudo                               | Exige identidade própria e verificação de licenças                                               |
+| D-006 | Acessibilidade, teclado e movimento reduzido fazem parte do escopo                     | São critérios de pronto, não melhoria opcional                                                   |
+| D-007 | Nenhuma implementação começa antes da aprovação desta fase                             | O repositório permanece apenas documental neste marco                                            |
+| D-008 | Não coletar dados pessoais reais nem criar presença comercial enganosa                 | Orienta formulário, contato, SEO e conteúdo                                                      |
+| D-009 | Página de privacidade e termos em `/politicas`                                         | Pedida pelo responsável em 22/12/2026; é a sétima página de conteúdo e segue `noindex` até P-020 |
 
 ### Consolidação autorizada em 22/12/2026
 
@@ -50,21 +51,21 @@ Os IDs originais foram preservados. Quando uma autorização cobriu apenas parte
 
 Aprovadas pelo responsável do projeto no início da fundação técnica.
 
-| ID    | Decisão aprovada                                                     | Observação                                                                                   |
-| ----- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| P-004 | React Router Framework Mode, `ssr: false` e prerender das seis rotas | Condição cumprida: o spike passou localmente; falta confirmar em um deploy real na Vercel    |
-| P-009 | Ingredientes e atributos alimentares demonstrativos                  | Sem garantias sobre alergênicos ou segurança alimentar; o aviso deve acompanhar os atributos |
-| P-014 | Página Contato exclusivamente demonstrativa                          | Nenhum canal de contato fictício ou de terceiros                                             |
-| P-015 | GitHub Actions para integração contínua                              | Sem deploy e sem segredos; permissões somente de leitura                                     |
-| P-016 | Priorizar fotografias geradas por IA                                 | A ferramenta e cada imagem ainda serão escolhidas e registradas em [assets.md](assets.md)    |
-| P-017 | axe nos testes automatizados                                         | Complementa, mas não substitui, a revisão manual                                             |
-| P-018 | Slogan, história e cardápio-base                                     | Aprovação provisória, sujeita à revisão editorial                                            |
-| P-022 | `user-event` e `jest-dom`                                            | Auxiliares do React Testing Library                                                          |
-| D-103 | Conteúdo e cardápio em módulos locais tipados                        | Dados separados do JSX                                                                       |
-| D-104 | Validação local da reserva, sem biblioteca inicial                   | Reavaliar somente se a complexidade crescer                                                  |
-| D-108 | Sem biblioteca de estado global                                      | Reavaliar somente com necessidade comprovada                                                 |
-| D-109 | Ativos locais e fontes self-hosted licenciadas                       | Exige inventário de origem e licença                                                         |
-| D-110 | WCAG 2.2 AA como alvo                                                | Exige teste automatizado e manual                                                            |
+| ID    | Decisão aprovada                                                     | Observação                                                                                                                                                                         |
+| ----- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| P-004 | React Router Framework Mode, `ssr: false` e prerender das seis rotas | Condição cumprida: o spike passou localmente; falta confirmar em um deploy real na Vercel                                                                                          |
+| P-009 | Ingredientes e atributos alimentares demonstrativos                  | Atributos usados: “Sem carne ou peixe” e “Sem ingredientes animais”, atribuídos somente pela lista de ingredientes. Sem garantias sobre alergênicos, glúten ou segurança alimentar |
+| P-014 | Página Contato exclusivamente demonstrativa                          | Nenhum canal de contato fictício ou de terceiros                                                                                                                                   |
+| P-015 | GitHub Actions para integração contínua                              | Sem deploy e sem segredos; permissões somente de leitura                                                                                                                           |
+| P-016 | Priorizar fotografias geradas por IA                                 | A ferramenta e cada imagem ainda serão escolhidas e registradas em [assets.md](assets.md)                                                                                          |
+| P-017 | axe nos testes automatizados                                         | Complementa, mas não substitui, a revisão manual                                                                                                                                   |
+| P-018 | Slogan, história e cardápio-base                                     | Aprovação provisória, sujeita à revisão editorial                                                                                                                                  |
+| P-022 | `user-event` e `jest-dom`                                            | Auxiliares do React Testing Library                                                                                                                                                |
+| D-103 | Conteúdo e cardápio em módulos locais tipados                        | Dados separados do JSX                                                                                                                                                             |
+| D-104 | Validação local da reserva, sem biblioteca inicial                   | Reavaliar somente se a complexidade crescer                                                                                                                                        |
+| D-108 | Sem biblioteca de estado global                                      | Reavaliar somente com necessidade comprovada                                                                                                                                       |
+| D-109 | Ativos locais e fontes self-hosted licenciadas                       | Exige inventário de origem e licença                                                                                                                                               |
+| D-110 | WCAG 2.2 AA como alvo                                                | Exige teste automatizado e manual                                                                                                                                                  |
 
 ## Decisões pendentes
 

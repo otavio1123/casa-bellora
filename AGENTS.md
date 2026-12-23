@@ -23,6 +23,7 @@ Mais de uma ferramenta de IA trabalha neste repositório, uma de cada vez. Estas
 - React, TypeScript estrito, React Router Framework Mode (`ssr: false`) e Tailwind CSS.
 - Textos da interface em português brasileiro; preços em BRL.
 - Conteúdo em `app/content`, separado dos componentes.
+- Sem comentários no código: use nomes claros e deixe as explicações em `docs/`.
 - Cores pelos tokens de `app/styles/app.css`, sem hexadecimais nos componentes.
 - Uma rota nova precisa entrar em `app/routes.ts` e na lista de prerender de `react-router.config.ts`.
 - Não criar rewrite catch-all: ele quebraria a resposta 404.

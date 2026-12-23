@@ -159,3 +159,6 @@ build/
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Local app settings
+.claude/launch.json

@@ -101,31 +101,21 @@ Esta é a árvore-alvo; a Fase 03 criou apenas o que a fundação usa. O CSS glo
 ```ts
 type MenuCategory = "antipasti" | "paste-risotti" | "secondi" | "contorni" | "dolci" | "bevande";
 
-type DietaryTag = "vegetariano" | "vegano" | "sem-gluten-adicionado";
+type MenuTag = "sem-carne" | "sem-origem-animal";
 
 interface MenuItem {
   id: string;
-  slug: string;
   name: string;
   description: string;
   category: MenuCategory;
   priceInCents: number;
   ingredients: string[];
-  dietaryTags?: DietaryTag[];
-  image?: ImageAsset;
-  featured?: boolean;
-}
-
-interface ImageAsset {
-  src: string;
-  width: number;
-  height: number;
-  alt: string;
-  creditId: string;
+  tags?: MenuTag[];
+  photoId?: PhotoId;
 }
 ```
 
-Valores monetários usam centavos inteiros e são formatados como BRL em `pt-BR`. O cardápio-base de 24 itens está em [content.md](content.md). Tags são opcionais e demonstrativas (P-009); mesmo `sem-gluten-adicionado` exige revisão e aviso de contaminação.
+Valores monetários usam centavos inteiros e são formatados como BRL em `pt-BR`. O cardápio-base de 24 itens está em [content.md](content.md). Tags são opcionais e demonstrativas (P-009). Textos alternativos das fotografias ficam em `app/content/photos.ts`, e os destaques da página inicial são escolhidos por ID em `app/content/menu.ts`.
 
 ## Estado e URL
 

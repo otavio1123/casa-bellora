@@ -69,6 +69,8 @@ Não criar wrappers de layout se classes e elementos semânticos forem mais clar
 
 ## Cardápio
 
+> Na implementação, a página do cardápio usa listas tipográficas por categoria (`MenuSection`) com uma fotografia por grupo, e o `DishCard` aparece nos destaques da página inicial. Busca, opções e modal estão em `app/features/menu`.
+
 ### `DishCard`
 
 **Dados:** `name`, `description`, `priceInCents`, imagem opcional, categoria e `onOpenDetails`.
@@ -138,6 +140,8 @@ Não criar wrappers de layout se classes e elementos semânticos forem mais clar
 - Não substitui mensagens junto aos campos.
 
 ### `ReservationForm`
+
+- Os campos não têm atributo `name`: um envio nativo antes da hidratação não coloca valores na URL.
 
 - Estado local e efêmero; sem biblioteca inicialmente.
 - Campos: nome fictício, data, horário, pessoas e observações opcionais.

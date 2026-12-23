@@ -43,7 +43,7 @@ Fases pequenas, demonstráveis e dependentes de aprovação. Cada fase termina c
 
 ## Fase 03 — Fundação técnica
 
-**Estado:** implementada e validada localmente em 22/12/2026; aguardando aprovação do responsável.
+**Estado:** concluída e aprovada em 22/12/2026.
 
 **Objetivo:** criar o mínimo executável após aprovação.
 
@@ -64,6 +64,10 @@ Fases pequenas, demonstráveis e dependentes de aprovação. Cada fase termina c
 
 ## Fase 04 — Conteúdo institucional
 
+**Estado:** páginas implementadas em 22/12/2026, na branch `feature/institutional-pages`; aguardando fotografias e aprovação do responsável.
+
+Além do escopo original, esta fase entregou o visual da 404 e a página `/politicas` (D-009). Os 24 itens do cardápio já estão em `app/content/menu.ts`, pois a página inicial usa os destaques da mesma fonte. Falta receber, otimizar e registrar as fotografias.
+
 **Objetivo:** entregar início, história e contato com identidade própria.
 
 **Entregas**
@@ -79,6 +83,8 @@ Fases pequenas, demonstráveis e dependentes de aprovação. Cada fase termina c
 - Nenhuma alegação comercial real ou ativo sem registro.
 
 ## Fase 05 — Cardápio digital
+
+**Estado:** implementada e validada localmente em 22/12/2026, na branch `feature/digital-menu`; aguardando aprovação do responsável e fotografias.
 
 **Objetivo:** entregar descoberta de pratos sem backend.
 
@@ -97,6 +103,8 @@ Fases pequenas, demonstráveis e dependentes de aprovação. Cada fase termina c
 - Tags alimentares e avisos revisados.
 
 ## Fase 06 — Galeria e reserva demonstrativa
+
+**Estado:** implementada e validada localmente em 22/12/2026, na branch `feature/gallery-reservation`; aguardando aprovação do responsável e fotografias. O orçamento de imagens só poderá ser verificado com os arquivos finais.
 
 **Objetivo:** completar as tarefas visuais e interativas.
 
