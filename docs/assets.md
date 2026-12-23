@@ -1,6 +1,6 @@
 # Ativos, origem e licenças
 
-As famílias tipográficas foram selecionadas e tiveram suas licenças verificadas; os arquivos estão em `app/assets/fonts`, com as licenças em `app/assets/fonts/licenses`. Fotografias e demais ativos visuais continuam sem seleção. Este documento define o processo obrigatório e será o inventário de cada recurso publicado.
+As famílias tipográficas e as 19 fotografias do site foram aprovadas. Fontes e derivados visuais ficam no repositório; os PNG originais gerados permanecem em armazenamento local externo. Este documento registra origem, condições de uso e transformações de cada família publicada.
 
 ## Regra de entrada
 
@@ -20,13 +20,13 @@ Disponibilidade para download, presença em busca de imagens, publicação em re
 
 Preencher uma linha por ativo ou família com a mesma licença. Não aprovar com campos essenciais vazios.
 
-| ID       | Arquivo(s)                                          | Tipo               | Autor/fonte                   | URL/prova                                                                                   | Licença/termos      | Atribuição                                          | Alterações                                         | Estado             |
-| -------- | --------------------------------------------------- | ------------------ | ----------------------------- | ------------------------------------------------------------------------------------------- | ------------------- | --------------------------------------------------- | -------------------------------------------------- | ------------------ |
-| FONT-001 | `app/assets/fonts/cormorant-garamond-latin.woff2`   | Fonte editorial    | The Cormorant Project Authors | [Google Fonts/OFL](https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/OFL.txt) | SIL OFL 1.1         | Preservar copyright e licença junto da distribuição | Subset/conversão somente se necessária e permitida | Licença verificada |
-| FONT-002 | `app/assets/fonts/inter-latin.woff2`                | Fonte de interface | The Inter Project Authors     | [Inter/LICENSE](https://github.com/rsms/inter/blob/master/LICENSE.txt)                      | SIL OFL 1.1         | Preservar copyright e licença junto da distribuição | Subset/conversão somente se necessária e permitida | Licença verificada |
-| ART-001  | `public/social.png`                                 | Imagem social      | Original do projeto           | Composta com FONT-001, FONT-002 e o arco da marca                                           | Autoral             | Não exige                                           |
-| ART-002  | `public/favicon.svg`, `public/apple-touch-icon.png` | Ícone              | Original do projeto           | Desenho do arco da marca                                                                    | Autoral             | Não exige                                           |
-| $1       | Nenhum selecionado                                  | Fotografia         | —                             | Ver [photography.md](photography.md)                                                        | A definir por ativo | A definir                                           | A definir                                          | Pendente           |
+| ID        | Arquivo(s)                                          | Tipo                        | Autor/fonte                           | URL/prova                                                                                   | Licença/termos                   | Atribuição                                          | Alterações                                          | Estado             |
+| --------- | --------------------------------------------------- | --------------------------- | ------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------- | --------------------------------------------------- | --------------------------------------------------- | ------------------ |
+| FONT-001  | `app/assets/fonts/cormorant-garamond-latin.woff2`   | Fonte editorial             | The Cormorant Project Authors         | [Google Fonts/OFL](https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/OFL.txt) | SIL OFL 1.1                      | Preservar copyright e licença junto da distribuição | Subset/conversão somente se necessária e permitida  | Licença verificada |
+| FONT-002  | `app/assets/fonts/inter-latin.woff2`                | Fonte de interface          | The Inter Project Authors             | [Inter/LICENSE](https://github.com/rsms/inter/blob/master/LICENSE.txt)                      | SIL OFL 1.1                      | Preservar copyright e licença junto da distribuição | Subset/conversão somente se necessária e permitida  | Licença verificada |
+| PHOTO-002 | `public/social.jpg`                                 | Imagem social (F-19)        | OpenAI `image_gen`, a partir da F-03  | [Termos de Uso da OpenAI](https://openai.com/policies/terms-of-use/) e original privado     | Termos vigentes em 23/12/2026    | Transparência sobre geração por IA no site          | Redimensionamento para 1200 × 630 px e JPEG, 127 kB | Aprovado           |
+| ART-002   | `public/favicon.svg`, `public/apple-touch-icon.png` | Ícone                       | Original do projeto                   | Desenho do arco da marca                                                                    | Autoral                          | Não exige                                           | Não se aplica                                       | Em uso             |
+| PHOTO-001 | `app/assets/photos/F-{ID}-{largura}.webp`           | 19 fotografias ilustrativas | OpenAI `image_gen`, ferramenta nativa | [Termos de Uso da OpenAI](https://openai.com/policies/terms-of-use/) e originais privados   | Termos vigentes em 22–23/12/2026 | Transparência sobre geração por IA no site          | Redimensionamento e WebP, sem alteração visual      | Aprovado           |
 
 Estados: `pendente`, `candidato`, `licença verificada`, `aprovado`, `substituir`, `removido`.
 
@@ -49,6 +49,36 @@ Estados: `pendente`, `candidato`, `licença verificada`, `aprovado`, `substituir
 - Arquivo original e prova de licença ficam arquivados fora do bundle; derivados otimizados entram no projeto.
 
 A lista de 20 imagens planejadas, proporções, finalidade e direção visual está em [photography.md](photography.md).
+
+### Inventário das fotografias aprovadas
+
+As imagens foram geradas em 22 e 23/12/2026 com a ferramenta nativa `image_gen` e aprovadas visualmente pelo responsável. F-01, F-03 e F-10 definiram a referência; as demais usaram as três como entrada de continuidade. O prompt-base exigiu fotografia editorial realista, luz lateral quente, verde-oliva, nogueira, creme e latão envelhecido, além de proibir textos, marcas, rostos, endereços e logotipos. Os prompts individuais seguiram a descrição de cada ID e, nos pratos, os ingredientes de `app/content/menu.ts`.
+
+Os termos da OpenAI vigentes na geração declaram que, entre usuário e OpenAI e na medida permitida por lei, o usuário possui o Output; também atribuem ao usuário a responsabilidade pelo conteúdo, alertam que resultados podem não ser únicos e proíbem representar Output como produzido por pessoa quando não foi. Isso não elimina revisão humana, direitos de terceiros ou a necessidade de reconferir os termos antes da publicação.
+
+| ID   | Original (px) | Derivados WebP (larguras) | Peso total | Estado   |
+| ---- | ------------- | ------------------------- | ---------- | -------- |
+| F-01 | 1122 × 1402   | 480, 768, 1122            | 229,4 KiB  | Aprovado |
+| F-02 | 1122 × 1402   | 480, 1122                 | 170,7 KiB  | Aprovado |
+| F-03 | 1536 × 1024   | 480, 768, 1536            | 227,0 KiB  | Aprovado |
+| F-04 | 1254 × 1254   | 480, 800                  | 100,4 KiB  | Aprovado |
+| F-05 | 1672 × 941    | 480, 960, 1672            | 250,5 KiB  | Aprovado |
+| F-06 | 1448 × 1086   | 480, 960                  | 134,7 KiB  | Aprovado |
+| F-07 | 1122 × 1402   | 480, 1122                 | 129,0 KiB  | Aprovado |
+| F-08 | 1122 × 1402   | 480, 1122                 | 171,4 KiB  | Aprovado |
+| F-09 | 1122 × 1402   | 480, 1122                 | 161,7 KiB  | Aprovado |
+| F-10 | 1122 × 1402   | 480, 1122                 | 187,4 KiB  | Aprovado |
+| F-11 | 1122 × 1402   | 480, 1122                 | 159,2 KiB  | Aprovado |
+| F-12 | 1122 × 1402   | 480, 1122                 | 192,7 KiB  | Aprovado |
+| F-13 | 1122 × 1402   | 480, 1122                 | 166,3 KiB  | Aprovado |
+| F-14 | 1122 × 1402   | 480, 1122                 | 173,6 KiB  | Aprovado |
+| F-15 | 1122 × 1402   | 480, 1122                 | 134,5 KiB  | Aprovado |
+| F-16 | 1536 × 1024   | 480, 960                  | 66,6 KiB   | Aprovado |
+| F-17 | 1536 × 1024   | 480, 960, 1536            | 203,6 KiB  | Aprovado |
+| F-18 | 1672 × 941    | 480, 960, 1672            | 167,1 KiB  | Aprovado |
+| F-20 | 1254 × 1254   | 480, 800                  | 90,8 KiB   | Aprovado |
+
+Os 43 derivados somam 3,04 MiB. A variante `F-01-480.webp`, usada como candidata mobile do hero, pesa 24,9 KiB. Os arquivos WebP não preservam metadados dos PNG originais. F-19 foi aprovada em 23/12/2026 e publicada como `public/social.jpg`, em JPEG para ficar leve nas prévias de links; ela substitui a imagem tipográfica anterior (ART-001).
 
 ### Derivados
 

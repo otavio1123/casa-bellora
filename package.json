@@ -13,6 +13,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "eslint . --max-warnings=0",
+    "photos:optimize": "node scripts/optimize-photos.mjs",
     "start:static": "node scripts/serve-static.mjs",
     "test": "vitest run",
     "test:watch": "vitest",

@@ -1,29 +1,58 @@
 import { type PhotoId, photos } from "../content/photos";
 
-const files = import.meta.glob<string>("../assets/photos/F-*.{avif,webp,jpg,jpeg,png}", {
+const files = import.meta.glob<string>("../assets/photos/F-*-*.webp", {
   eager: true,
   query: "?url",
   import: "default",
 });
 
-const sources = new Map(
-  Object.entries(files).map(([path, url]) => [path.replace(/^.*\/(F-\d+)\.\w+$/, "$1"), url]),
-);
+interface PhotoVariant {
+  url: string;
+  width: number;
+}
+
+function isPhotoId(value: string): value is PhotoId {
+  return value in photos;
+}
+
+const sources = new Map<PhotoId, PhotoVariant[]>();
+
+for (const [path, url] of Object.entries(files)) {
+  const match = path.match(/\/(F-\d+)-(\d+)\.webp$/);
+  if (!match) continue;
+
+  const [, id, width] = match;
+  if (!id || !width || !isPhotoId(id)) continue;
+
+  const variants = sources.get(id) ?? [];
+  variants.push({ url, width: Number(width) });
+  sources.set(id, variants);
+}
+
+for (const variants of sources.values()) {
+  variants.sort((first, second) => first.width - second.width);
+}
 
 interface PhotoProps {
   id: PhotoId;
   className: string;
+  sizes: string;
   priority?: boolean;
 }
 
-export function Photo({ id, className, priority = false }: PhotoProps) {
-  const { alt, kind } = photos[id];
-  const source = sources.get(id);
+export function Photo({ id, className, sizes, priority = false }: PhotoProps) {
+  const { alt, height, kind, width } = photos[id];
+  const variants = sources.get(id);
+  const fallback = variants?.at(-1);
 
-  if (source) {
+  if (variants && fallback) {
     return (
       <img
-        src={source}
+        src={fallback.url}
+        srcSet={variants.map((variant) => `${variant.url} ${variant.width}w`).join(", ")}
+        sizes={sizes}
+        width={width}
+        height={height}
         alt={alt}
         className={`photo object-cover ${className}`}
         loading={priority ? "eager" : "lazy"}

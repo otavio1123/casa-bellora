@@ -45,7 +45,11 @@ export function DishDialog({ item, onClose }: DishDialogProps) {
       <div className={item.photoId ? "grid md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]" : ""}>
         {item.photoId ? (
           <div className="relative aspect-[3/2] md:aspect-auto">
-            <Photo id={item.photoId} className="absolute inset-0 size-full" />
+            <Photo
+              id={item.photoId}
+              className="absolute inset-0 size-full"
+              sizes="(min-width: 768px) 45vw, 100vw"
+            />
           </div>
         ) : null}
         <div className="p-6 sm:p-10">

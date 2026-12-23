@@ -1,6 +1,6 @@
 # Plano fotográfico
 
-Direção para produzir ou selecionar imagens próprias, geradas por IA ou licenciadas. Nenhuma fotografia está aprovada ou adicionada ao projeto nesta fase. Toda escolha final deve entrar no inventário de [assets.md](assets.md).
+Direção e registro do ensaio visual gerado por IA. F-01 a F-20 foram aprovadas, otimizadas e integradas em 23/12/2026. A F-19 é a imagem de compartilhamento, em `public/social.jpg`. Origem, dimensões e pesos estão no inventário de [assets.md](assets.md).
 
 ## Direção visual
 
@@ -41,7 +41,7 @@ As oito imagens de pratos não implicam fotografar os 24 itens. Cards sem foto p
 
 ## Como adicionar ao site
 
-Salve o arquivo em `app/assets/photos` com o ID como nome, por exemplo `F-01.jpg`. O componente `Photo` troca o espaço reservado pela imagem automaticamente. O site usa todos os IDs da lista, exceto F-19, reservado para a imagem de compartilhamento da Fase 07.
+Os derivados ficam em `app/assets/photos` como `{ID}-{largura}.webp`, por exemplo `F-01-480.webp`. O componente `Photo` agrupa as variantes pelo ID, gera `srcset` e usa o maior derivado como `src`. O site usa todos os IDs da lista, exceto F-19, reservado para a imagem de compartilhamento.
 
 ## Planejamento de crops
 
@@ -77,14 +77,15 @@ Salve o arquivo em `app/assets/photos` com o ID como nome, por exemplo `F-01.jpg
 - Evitar vinheta pesada, bloom artificial e excesso de grão.
 - Usar a mesma curva de cor no ensaio, ajustando prato a prato.
 
-## Entrega técnica futura
+## Entrega técnica realizada
 
-- Originais em alta resolução fora do bundle.
-- Derivados AVIF e WebP; fallback apenas se necessário pela matriz de navegadores.
-- Larguras candidatas: 480, 768, 1024, 1440 e 1920 px, geradas somente quando o uso justificar.
-- Dimensões explícitas, `srcset`, `sizes` e alt definidos no inventário.
-- Hero mobile dentro do alvo de 250 kB; demais variantes ajustadas ao orçamento de [requirements.md](requirements.md).
-- A imagem F-19 precisa de versão sem texto caso o texto não sobreviva à localização ou acessibilidade.
+- PNG originais preservados fora do repositório e do bundle.
+- 43 derivados WebP, em duas ou três larguras conforme o uso real; nenhuma dependência de processamento foi adicionada.
+- `width`, `height`, `srcset`, `sizes`, carregamento e textos alternativos são definidos pelo componente e por cada contexto.
+- Heróis visíveis na abertura usam prioridade; imagens abaixo da dobra permanecem em lazy loading.
+- `F-01-480.webp` pesa 24,9 KiB, abaixo do alvo de 250 kB.
+- F-05 mantém o assunto na faixa central para 3:2 e 21:9. F-17 usa ponto focal central compatível com 3:2, 4:3 e o recorte 4:5 de Reservas.
+- F-19 foi aprovada e publicada em `public/social.jpg`, com 1200 × 630 px e 127 kB.
 
 ## Textos alternativos preliminares
 
@@ -99,10 +100,10 @@ Imagens puramente atmosféricas adjacentes a texto equivalente podem ser decorat
 
 ## Gate de aprovação
 
-- F-01, F-03, F-10, F-19 e ao menos três outros pratos têm candidatos aprovados.
+- F-01 a F-20 estão aprovadas.
 - Origem, licença e transformações estão registradas.
 - Crops mobile e desktop foram avaliados com conteúdo real.
 - Não há pessoas, marcas, endereço ou localização identificável sem autorização.
 - O conjunto parece pertencer à mesma casa conceitual.
 - Imagens geradas por IA passaram por revisão anatômica, física e legal.
-- Peso estimado cabe no orçamento antes da implementação.
+- Os derivados integrados somam 3,04 MiB. A validação local em 320, 768 e 1440 px não encontrou imagens quebradas ou overflow horizontal; LCP máximo de 2,22 s e CLS máximo de 0,0041 atenderam ao orçamento definido.

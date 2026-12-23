@@ -4,3 +4,4 @@ coverage
 node_modules
 package-lock.json
 app/assets/fonts/*.woff2
+app/assets/photos/*.webp

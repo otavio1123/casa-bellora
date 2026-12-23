@@ -62,10 +62,10 @@ export const pageMetadata = {
 export type PageId = keyof typeof pageMetadata;
 
 export const socialImage = {
-  path: "/social.png",
+  path: "/social.jpg",
   width: 1200,
   height: 630,
-  alt: "Casa Bellora, Ristorante Italiano, com um arco dourado sobre fundo verde-oliva",
+  alt: "Casa Bellora, Ristorante Italiano. Salão em verde oliva e madeira escura, com mesas postas.",
 } as const;
 
 export function parseSiteUrl(value: string | undefined): string | null {

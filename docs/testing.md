@@ -25,17 +25,32 @@ Medição de 22/12/2026 no build local, no Chrome com tela de celular, processad
 
 O CLS da página inicial era 0,134 por causa da troca de fontes. As fontes reserva com medidas ajustadas em `app.css` corrigiram o salto.
 
+### Medição após a integração fotográfica
+
+Medição de 23/12/2026 no build estático local, em Microsoft Edge 159 headless, cache desabilitado, processador 4 vezes mais lento, latência de 150 ms e download de 1,6 Mbps. Uma execução por rota e viewport, com espera de 3 segundos após `load`; os valores são aproximações de laboratório e não substituem Lighthouse ou dados de campo.
+
+| Viewport    | Rotas verificadas | Intervalo de LCP | Maior CLS | Imagens quebradas | Overflow horizontal |
+| ----------- | ----------------- | ---------------- | --------- | ----------------- | ------------------- |
+| 320 × 900   | 8                 | 1,35–2,11 s      | 0         | 0                 | 0 px                |
+| 768 × 1024  | 8                 | 1,18–1,86 s      | 0,0041    | 0                 | 0 px                |
+| 1440 × 1000 | 8                 | 1,17–2,22 s      | 0,0017    | 0                 | 0 px                |
+
+As oito rotas foram `/`, `/historia`, `/cardapio`, `/galeria`, `/reservas`, `/contato`, `/politicas` e uma URL inexistente. A resposta 404 da última rota foi o único erro de recurso registrado no console e é o comportamento HTTP esperado. Os resultados atendem aos limites LCP ≤ 2,5 s e CLS ≤ 0,1; a auditoria visual confirmou os recortes de F-01, F-03, F-05 e F-17.
+
+Uma repetição em 320 px no build final, com o computador com menos de 1 GB de memória livre, oscilou muito: a página inicial ficou entre 1,58 e 1,62 s em três medições seguidas, depois de um pico isolado de 8,27 s, e `/historia` variou de 3,08 a 4,41 s. No mesmo período, `/contato`, que não tem fotografia, variou de 1,87 a 4,09 s, o que aponta para a carga da máquina. CLS 0, sem imagens quebradas nem overflow. O LCP precisa ser confirmado com Lighthouse no endereço publicado.
+
 ## Como executar
 
-| Comando                | Verificação                                                         |
-| ---------------------- | ------------------------------------------------------------------- |
-| `npm run check`        | Todas as verificações abaixo, em sequência                          |
-| `npm run format:check` | Prettier                                                            |
-| `npm run lint`         | ESLint, sem warnings                                                |
-| `npm run typecheck`    | Tipos de rota e TypeScript                                          |
-| `npm run test`         | Vitest, Testing Library e axe                                       |
-| `npm run build`        | Build, prerender e `404.html`                                       |
-| `npm run start:static` | Serve o build em `http://127.0.0.1:4173` para testar rotas e status |
+| Comando                                            | Verificação                                                         |
+| -------------------------------------------------- | ------------------------------------------------------------------- |
+| `npm run check`                                    | Todas as verificações abaixo, em sequência                          |
+| `npm run format:check`                             | Prettier                                                            |
+| `npm run lint`                                     | ESLint, sem warnings                                                |
+| `npm run typecheck`                                | Tipos de rota e TypeScript                                          |
+| `npm run test`                                     | Vitest, Testing Library e axe                                       |
+| `npm run build`                                    | Build, prerender e `404.html`                                       |
+| `npm run start:static`                             | Serve o build em `http://127.0.0.1:4173` para testar rotas e status |
+| `node scripts/audit-visual.mjs <largura> <altura>` | Audita o build no Edge, gera métricas e capturas temporárias        |
 
 A suíte cobre o menu móvel, o foco na navegação, as páginas institucionais, os filtros do cardápio, a sincronização com a URL, o modal de detalhes, a galeria, a validação da reserva simulada, a ausência de envio e armazenamento e o axe em cada página implementada. O jsdom não implementa `showModal`; `app/test/setup.ts` fornece uma versão mínima, e contenção de foco e `Escape` precisam ser conferidos no navegador.
 

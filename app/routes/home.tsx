@@ -35,7 +35,12 @@ export default function HomeRoute() {
           </div>
           <div className="arch-frame mx-auto w-full max-w-sm self-end lg:max-w-none">
             <div className="arch relative aspect-[4/5] lg:aspect-auto lg:h-[min(70vh,44rem)]">
-              <Photo id="F-01" className="absolute inset-0 size-full" priority />
+              <Photo
+                id="F-01"
+                className="absolute inset-0 size-full object-[center_58%]"
+                sizes="(min-width: 1024px) 38vw, (min-width: 640px) 24rem, 100vw"
+                priority
+              />
             </div>
           </div>
         </div>
@@ -84,7 +89,11 @@ export default function HomeRoute() {
       <section aria-labelledby="historia" className="py-section">
         <div className="container-page grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-20">
           <div className="arch zoomable reveal self-start">
-            <Photo id="F-02" className="aspect-[4/5] w-full" />
+            <Photo
+              id="F-02"
+              className="aspect-[4/5] w-full"
+              sizes="(min-width: 1024px) 42vw, 100vw"
+            />
           </div>
           <div className="reveal self-center">
             <h2 id="historia" className="section-title">
@@ -113,13 +122,25 @@ export default function HomeRoute() {
           </div>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-[2fr_1fr] lg:grid-rows-2">
             <div className="zoomable reveal aspect-[3/2] sm:col-span-2 lg:col-span-1 lg:row-span-2 lg:aspect-auto">
-              <Photo id="F-03" className="absolute inset-0 size-full" />
+              <Photo
+                id="F-03"
+                className="absolute inset-0 size-full object-[center_55%]"
+                sizes="(min-width: 1024px) 60vw, 100vw"
+              />
             </div>
             <div className="zoomable reveal">
-              <Photo id="F-04" className="aspect-[4/3] w-full" />
+              <Photo
+                id="F-04"
+                className="aspect-[4/3] w-full"
+                sizes="(min-width: 1024px) 30vw, 50vw"
+              />
             </div>
             <div className="zoomable reveal">
-              <Photo id="F-17" className="aspect-[4/3] w-full" />
+              <Photo
+                id="F-17"
+                className="aspect-[4/3] w-full"
+                sizes="(min-width: 1024px) 30vw, 50vw"
+              />
             </div>
           </div>
         </div>
