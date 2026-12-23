@@ -4,7 +4,7 @@ import { author, footerItems, siteContent } from "../../content/site";
 
 export function SiteFooter() {
   return (
-    <footer className="bg-olive-900 text-cream-100">
+    <footer className="surface-dark bg-olive-900">
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 lg:grid-cols-3 lg:px-8">
         <div>
           <p className="font-display text-3xl font-semibold">{siteContent.name}</p>

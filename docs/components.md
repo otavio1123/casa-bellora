@@ -71,7 +71,14 @@ Não criar wrappers de layout se classes e elementos semânticos forem mais clar
 
 > Na implementação, a página do cardápio usa listas tipográficas por categoria (`MenuSection`) com uma fotografia por grupo, e o `DishCard` aparece nos destaques da página inicial. Busca, opções e modal estão em `app/features/menu`.
 
+### `MenuPreview`
+
+- Lista de itens do cardápio com nome, linha pontilhada decorativa e preço.
+- Os itens vêm de `previewItems`, em `app/content/menu.ts`.
+
 ### `DishCard`
+
+- Tamanhos `large`, para o prato principal, e `small`, para os demais.
 
 **Dados:** `name`, `description`, `priceInCents`, imagem opcional, categoria e `onOpenDetails`.
 

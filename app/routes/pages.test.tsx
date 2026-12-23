@@ -4,7 +4,7 @@ import { createMemoryRouter, Outlet, RouterProvider } from "react-router";
 import { describe, expect, it } from "vitest";
 
 import { SiteLayout } from "../components/layout/site-layout";
-import { featuredItems, menuCategories, menuItems } from "../content/menu";
+import { featuredItems, menuCategories, menuItems, previewItems } from "../content/menu";
 import { formatPrice } from "../lib/format";
 import { runAxe } from "../test/axe";
 import ContactRoute from "./contact";
@@ -66,6 +66,17 @@ describe("páginas institucionais", () => {
       const card = within(section).getByRole("heading", { name: item.name }).closest("article");
       expect(card?.textContent).toContain(formatPrice(item.priceInCents));
     }
+  });
+
+  it("a página inicial mostra a prévia com nomes e preços do cardápio", () => {
+    renderAt("/");
+    const section = screen.getByRole("region", { name: "Do primeiro pão ao último gole" });
+    const rows = within(section).getAllByRole("listitem");
+
+    expect(rows.map((row) => row.textContent)).toEqual(
+      previewItems.map((item) => `${item.name} ${formatPrice(item.priceInCents)}`),
+    );
+    expect(rows).toHaveLength(8);
   });
 
   it("o contato leva ao autor e não inventa canais do restaurante", () => {

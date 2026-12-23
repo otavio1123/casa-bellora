@@ -27,9 +27,12 @@
   --color-surface: #fffaf1;
   --color-error: #8c2f1f;
   --color-line: color-mix(in srgb, #563a29 28%, transparent);
-  --text-display: clamp(3.25rem, 8vw, 6.5rem);
-  --text-display--line-height: 0.95;
+  --text-display: clamp(4rem, 11vw, 9.5rem);
+  --text-display--line-height: 0.86;
   --text-display--font-weight: 600;
+  --text-statement: clamp(2.5rem, 6vw, 5.25rem);
+  --text-statement--line-height: 1.05;
+  --text-statement--font-weight: 500;
   --text-title: clamp(2.375rem, 5vw, 4.25rem);
   --text-title--line-height: 1.05;
   --text-title--font-weight: 500;
@@ -150,17 +153,58 @@ a {
     padding-inline: clamp(1rem, 4vw, 2rem);
   }
 
-  .hero-copy {
-    align-self: center;
-    padding-block: 3.5rem;
-    padding-inline: clamp(1rem, 4vw, 2rem);
+  .surface-dark {
+    --color-focus: var(--color-gold-500);
+    color: var(--color-text-inverse);
   }
 
-  @media (width >= 64rem) {
-    .hero-copy {
-      padding-left: max(2rem, calc((100vw - 80rem) / 2 + 2rem));
-      padding-right: 3rem;
+  .surface-dark .text-link,
+  .surface-dark .text-link:hover {
+    color: inherit;
+  }
+
+  .arch {
+    border-radius: 999px 999px 0 0;
+    overflow: clip;
+  }
+
+  .arch-frame {
+    border: 1px solid var(--color-gold-500);
+    border-bottom: 0;
+    border-radius: 999px 999px 0 0;
+    padding: clamp(0.75rem, 1.5vw, 1.25rem);
+    padding-bottom: 0;
+  }
+
+  .surface-dark .photo-placeholder-place {
+    background: linear-gradient(
+      160deg,
+      color-mix(in srgb, var(--color-olive-900) 68%, var(--color-cream-100)),
+      color-mix(in srgb, var(--color-olive-900) 88%, var(--color-cream-100)) 75%
+    );
+    color: var(--color-cream-100);
+  }
+
+  .zoomable {
+    position: relative;
+    overflow: clip;
+  }
+
+  .zoomable > .photo {
+    transition: transform 500ms ease;
+  }
+
+  @media (hover: hover) {
+    .zoomable:hover > .photo {
+      transform: scale(1.04);
     }
+  }
+
+  .menu-leader {
+    flex: 1;
+    min-width: 1.5rem;
+    border-bottom: 2px dotted var(--color-gold-500);
+    transform: translateY(-0.3em);
   }
 
   .eyebrow {
@@ -351,6 +395,23 @@ a {
   .footer-link {
     color: inherit;
     text-underline-offset: 0.25em;
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media screen and (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
   }
 }
 
