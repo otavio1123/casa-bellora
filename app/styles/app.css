@@ -25,6 +25,7 @@
   --color-gold-500: #b9985c;
   --color-graphite-900: #242424;
   --color-surface: #fffaf1;
+  --color-error: #8c2f1f;
   --color-line: color-mix(in srgb, #563a29 28%, transparent);
   --text-display: clamp(3.25rem, 8vw, 6.5rem);
   --text-display--line-height: 0.95;
@@ -199,6 +200,20 @@ a {
     color: var(--color-brown-700);
   }
 
+  .field {
+    width: 100%;
+    min-height: 3.25rem;
+    border: 1px solid var(--color-brown-700);
+    border-radius: 0.25rem;
+    background: var(--color-surface);
+    padding: 0.75rem 1rem;
+    color: var(--color-text);
+  }
+
+  .field[aria-invalid="true"] {
+    border: 2px solid var(--color-error);
+  }
+
   .search-field {
     width: 100%;
     min-height: 3.25rem;
@@ -287,6 +302,12 @@ a {
       background-color 160ms ease,
       color 160ms ease,
       border-color 160ms ease;
+  }
+
+  .button-inverse,
+  .button-primary,
+  .button-secondary {
+    cursor: pointer;
   }
 
   .button-primary {

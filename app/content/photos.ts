@@ -14,7 +14,9 @@ export const photos = {
   "F-13": { kind: "dish", alt: "Berinjela tostada com tomate e creme de castanhas." },
   "F-14": { kind: "dish", alt: "Porção de tiramisù com cacau peneirado." },
   "F-15": { kind: "dish", alt: "Taça de spritz com reflexos dourados." },
+  "F-16": { kind: "place", alt: "Arco interno em pedra clara iluminado por luz lateral." },
   "F-17": { kind: "place", alt: "Mesa para quatro ao lado de uma janela." },
+  "F-18": { kind: "place", alt: "Chama sob uma frigideira na cozinha." },
   "F-20": { kind: "dish", alt: "" },
 } as const satisfies Record<string, { kind: "place" | "dish"; alt: string }>;
 

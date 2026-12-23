@@ -1,18 +1,92 @@
+import { Link } from "react-router";
+
+import { Notice } from "../components/notice";
+import { PageIntro } from "../components/page-intro";
+import { Photo } from "../components/photo";
 import { RouteMetadata } from "../components/route-metadata";
-import { RouteScaffold } from "../components/route-scaffold";
+import { menuItems } from "../content/menu";
+import { galleryContent } from "../content/pages";
+
+interface GalleryGroupProps {
+  id: string;
+  title: string;
+  text: string;
+  children: React.ReactNode;
+}
+
+function GalleryGroup({ id, title, text, children }: GalleryGroupProps) {
+  return (
+    <section aria-labelledby={id} className="container-page pt-section">
+      <h2 id={id} className="section-title">
+        {title}
+      </h2>
+      <p className="mt-4 max-w-[52ch] text-lg leading-8">{text}</p>
+      <div className="mt-10">{children}</div>
+    </section>
+  );
+}
 
 export default function GalleryRoute() {
+  const { house, gesture, dish } = galleryContent;
+
   return (
     <>
       <RouteMetadata
         title="Galeria conceitual — Casa Bellora"
-        description="Fundação da galeria fictícia sobre ambiente, preparo e gastronomia italiana contemporânea."
+        description="Um ensaio visual fictício sobre ambiente, preparo e gastronomia italiana contemporânea."
       />
-      <RouteScaffold
-        eyebrow="Atmosfera conceitual"
-        title="Entre a cozinha e a mesa"
-        description="As fotografias serão criadas em uma fase posterior."
+      <PageIntro
+        eyebrow={galleryContent.eyebrow}
+        title={galleryContent.title}
+        description={galleryContent.introduction}
       />
+      <Photo id="F-03" className="aspect-[3/2] w-full lg:aspect-[21/9]" priority />
+
+      <GalleryGroup id="casa" {...house}>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-[2fr_1fr] lg:grid-rows-2">
+          <div className="relative aspect-[3/2] sm:col-span-2 lg:col-span-1 lg:row-span-2 lg:aspect-auto">
+            <Photo id="F-17" className="absolute inset-0 size-full" />
+          </div>
+          <Photo id="F-16" className="aspect-[4/3] w-full" />
+          <Photo id="F-04" className="aspect-[4/3] w-full" />
+        </div>
+      </GalleryGroup>
+
+      <GalleryGroup id="gesto" {...gesture}>
+        <div className="grid gap-4 sm:grid-cols-[2fr_1fr]">
+          <div className="relative aspect-video sm:aspect-auto">
+            <Photo id="F-18" className="absolute inset-0 size-full" />
+          </div>
+          <Photo id="F-02" className="aspect-[4/5] w-full" />
+        </div>
+      </GalleryGroup>
+
+      <GalleryGroup id="prato" {...dish}>
+        <ul className="grid grid-cols-1 gap-x-4 gap-y-8 min-[26rem]:grid-cols-2 lg:grid-cols-4">
+          {menuItems.map(({ id, name, photoId }) =>
+            photoId ? (
+              <li key={id}>
+                <figure>
+                  <Photo id={photoId} className="aspect-[4/5] w-full" />
+                  <figcaption className="mt-3 leading-6">{name}</figcaption>
+                </figure>
+              </li>
+            ) : null,
+          )}
+        </ul>
+      </GalleryGroup>
+
+      <div className="container-page py-section">
+        <Notice>{galleryContent.notice}</Notice>
+        <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-4">
+          <Link className="button-primary" to="/cardapio">
+            Explorar o cardápio
+          </Link>
+          <Link className="text-link" to="/historia">
+            Conhecer a história
+          </Link>
+        </div>
+      </div>
     </>
   );
 }

@@ -1,17 +1,7 @@
-import { useSyncExternalStore } from "react";
 import { useSearchParams } from "react-router";
 
+import { useHydrated } from "../../lib/use-hydrated";
 import { emptyFilters, type MenuFilters, parseFilters, serializeFilters } from "./filters";
-
-const subscribe = () => () => undefined;
-
-function useHydrated() {
-  return useSyncExternalStore(
-    subscribe,
-    () => true,
-    () => false,
-  );
-}
 
 export function useMenuFilters() {
   const hydrated = useHydrated();

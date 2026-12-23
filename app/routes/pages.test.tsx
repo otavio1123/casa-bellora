@@ -8,14 +8,18 @@ import { featuredItems, menuCategories, menuItems } from "../content/menu";
 import { formatPrice } from "../lib/format";
 import { runAxe } from "../test/axe";
 import ContactRoute from "./contact";
+import GalleryRoute from "./gallery";
 import HistoryRoute from "./history";
 import HomeRoute from "./home";
 import NotFoundRoute from "./not-found";
 import PoliciesRoute from "./policies";
+import ReservationRoute from "./reservation";
 
 const pages = [
   { path: "/", Page: HomeRoute, heading: "Casa Bellora" },
   { path: "/historia", Page: HistoryRoute, heading: "Uma casa imaginada ao redor da mesa" },
+  { path: "/galeria", Page: GalleryRoute, heading: "Entre a cozinha e a mesa" },
+  { path: "/reservas", Page: ReservationRoute, heading: "Simule sua reserva" },
   { path: "/contato", Page: ContactRoute, heading: "Uma casa que existe apenas como conceito" },
   { path: "/politicas", Page: PoliciesRoute, heading: "Privacidade e termos de uso" },
   { path: "*", Page: NotFoundRoute, heading: "Esta mesa não foi encontrada" },

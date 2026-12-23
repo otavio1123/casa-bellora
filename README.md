@@ -6,7 +6,7 @@ Site institucional e cardápio digital de um restaurante italiano **fictício**,
 
 ## Estado do projeto
 
-Início, história, cardápio com busca e filtros, contato, 404 e políticas estão implementados, com espaços reservados para as fotografias. Galeria e reservas ainda têm conteúdo mínimo.
+Todas as páginas estão implementadas: início, história, cardápio com busca e filtros, galeria, reserva simulada, contato, políticas e 404. Os espaços das fotografias estão reservados e aguardam as imagens.
 
 - Escopo do MVP: frontend estático/responsivo.
 - Backend, banco de dados, autenticação, pagamentos, delivery e envio real de reservas: fora do escopo.
@@ -53,7 +53,7 @@ Antes de enviar mudanças, execute `npm run check`, que roda formatação, lint,
 
 ## Próximo marco
 
-Adicionar as fotografias e iniciar a Fase 06, galeria e reserva demonstrativa, conforme o [roadmap](docs/roadmap.md).
+Adicionar as fotografias e iniciar a Fase 07, qualidade, SEO e segurança, conforme o [roadmap](docs/roadmap.md).
 
 ## Licença
 

@@ -62,6 +62,45 @@ export const menuContent = {
   },
 } as const;
 
+export const galleryContent = {
+  eyebrow: "Atmosfera conceitual",
+  title: "Entre a cozinha e a mesa",
+  introduction: "Um ensaio visual sobre luz, matéria, preparo e encontro.",
+  house: {
+    title: "A casa",
+    text: "Pedra, madeira e verde profundo. O espaço espera em silêncio pela primeira conversa.",
+  },
+  gesture: {
+    title: "O gesto",
+    text: "O fogo, a farinha, as mãos. Tudo o que acontece antes de o prato chegar.",
+  },
+  dish: {
+    title: "O prato",
+    text: "Receitas do cardápio demonstrativo, da entrada ao último gole.",
+  },
+  notice:
+    "Imagens ilustrativas de um restaurante fictício. Elas não representam um lugar, prato ou evento real.",
+} as const;
+
+export const reservationContent = {
+  eyebrow: "Demonstração interativa",
+  title: "Simule sua reserva",
+  introduction: "Preencha dados fictícios para conhecer o comportamento do formulário.",
+  notice:
+    "Esta é uma simulação local. Os dados preenchidos não serão enviados, armazenados ou usados para contato.",
+  formTitle: "Dados da simulação",
+  stepsTitle: "Como funciona",
+  steps: [
+    { title: "Preencha", text: "Use um nome fictício e escolha data, horário e pessoas." },
+    { title: "Confira", text: "O próprio navegador verifica os campos e aponta o que falta." },
+    { title: "Conclua", text: "A confirmação aparece na tela, e nada sai do seu aparelho." },
+  ],
+  success: {
+    title: "Simulação concluída",
+    text: "Nenhuma reserva foi criada e nenhum dado foi armazenado.",
+  },
+} as const;
+
 export const contactContent = {
   eyebrow: "Sobre este projeto",
   title: "Uma casa que existe apenas como conceito",

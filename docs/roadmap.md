@@ -104,6 +104,8 @@ Além do escopo original, esta fase entregou o visual da 404 e a página `/polit
 
 ## Fase 06 — Galeria e reserva demonstrativa
 
+**Estado:** implementada e validada localmente em 22/12/2026, na branch `feature/gallery-reservation`; aguardando aprovação do responsável e fotografias. O orçamento de imagens só poderá ser verificado com os arquivos finais.
+
 **Objetivo:** completar as tarefas visuais e interativas.
 
 **Entregas**

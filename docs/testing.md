@@ -24,7 +24,7 @@ O objetivo é reduzir risco nos fluxos importantes sem transformar um site de po
 | `npm run build`        | Build, prerender e `404.html`                                       |
 | `npm run start:static` | Serve o build em `http://127.0.0.1:4173` para testar rotas e status |
 
-A suíte cobre o menu móvel, o foco na navegação, as páginas institucionais, os filtros do cardápio, a sincronização com a URL, o modal de detalhes e o axe em cada página implementada. O jsdom não implementa `showModal`; `app/test/setup.ts` fornece uma versão mínima, e contenção de foco e `Escape` precisam ser conferidos no navegador.
+A suíte cobre o menu móvel, o foco na navegação, as páginas institucionais, os filtros do cardápio, a sincronização com a URL, o modal de detalhes, a galeria, a validação da reserva simulada, a ausência de envio e armazenamento e o axe em cada página implementada. O jsdom não implementa `showModal`; `app/test/setup.ts` fornece uma versão mínima, e contenção de foco e `Escape` precisam ser conferidos no navegador.
 
 ## Camadas
 

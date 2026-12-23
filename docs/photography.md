@@ -41,7 +41,7 @@ As oito imagens de pratos não implicam fotografar os 24 itens. Cards sem foto p
 
 ## Como adicionar ao site
 
-Salve o arquivo em `app/assets/photos` com o ID como nome, por exemplo `F-01.jpg`. O componente `Photo` troca o espaço reservado pela imagem automaticamente. A fase atual usa F-01 a F-07, F-09, F-10, F-14, F-17 e F-20.
+Salve o arquivo em `app/assets/photos` com o ID como nome, por exemplo `F-01.jpg`. O componente `Photo` troca o espaço reservado pela imagem automaticamente. O site usa todos os IDs da lista, exceto F-19, reservado para a imagem de compartilhamento da Fase 07.
 
 ## Planejamento de crops
 

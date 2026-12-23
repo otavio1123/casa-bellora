@@ -141,6 +141,8 @@ Não criar wrappers de layout se classes e elementos semânticos forem mais clar
 
 ### `ReservationForm`
 
+- Os campos não têm atributo `name`: um envio nativo antes da hidratação não coloca valores na URL.
+
 - Estado local e efêmero; sem biblioteca inicialmente.
 - Campos: nome fictício, data, horário, pessoas e observações opcionais.
 - Não inclui e-mail, telefone, consentimento de marketing ou checkbox enganoso.
