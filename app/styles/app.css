@@ -145,6 +145,8 @@ a {
   }
 
   .navigation-link {
+    min-width: 2.75rem;
+    text-align: center;
     border-bottom: 2px solid transparent;
     padding-block: 0.75rem;
     color: var(--color-text);
@@ -430,6 +432,10 @@ a {
   }
 
   .footer-link {
+    display: inline-flex;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    align-items: center;
     color: inherit;
     text-underline-offset: 0.25em;
   }

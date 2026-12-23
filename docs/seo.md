@@ -31,6 +31,7 @@ Indexar cardápio e galeria é uma proposta; se o site for apresentado apenas co
 - Sem essa variável, todas as páginas recebem `noindex, nofollow`, o `robots.txt` bloqueia buscadores e não há sitemap, canonical nem imagem social.
 - Com a variável, o build gera `robots.txt`, `sitemap.xml` e endereços absolutos, seguindo o mapa proposto acima. Configurá-la em produção equivale a aprovar P-019 e P-020.
 - `public/social.jpg` (F-19) é usada em todas as páginas.
+- A página inicial inclui JSON-LD do tipo `WebSite`, com autoria, criado em `app/content/structured-data.ts`. Ele descreve o projeto e não usa tipos de negócio.
 
 ## Metadados por rota
 

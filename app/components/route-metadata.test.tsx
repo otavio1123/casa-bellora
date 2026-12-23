@@ -46,6 +46,20 @@ describe("metadados", () => {
     expect(document.head.querySelector('link[rel="canonical"]')).toBeNull();
   });
 
+  it("identifica o site e o autor sem simular um restaurante real", () => {
+    const { container } = render(<RouteMetadata page="home" siteUrl={null} />);
+    const script = container.querySelector('script[type="application/ld+json"]');
+    const data: unknown = JSON.parse(script?.textContent ?? "");
+
+    expect(data).toMatchObject({
+      "@type": "WebSite",
+      description: expect.stringContaining("restaurante fictício") as string,
+      author: { "@type": "Person" },
+    });
+    expect(data).not.toHaveProperty("url");
+    expect(data).not.toHaveProperty("address");
+  });
+
   it("aceita somente endereços https", () => {
     expect(parseSiteUrl("")).toBeNull();
     expect(parseSiteUrl("https://exemplo.test/")).toBe(siteUrl);

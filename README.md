@@ -41,6 +41,7 @@ Antes de enviar mudanças, execute `npm run check`, que roda formatação, lint,
 - [Plano fotográfico](docs/photography.md)
 - [Estratégia de testes](docs/testing.md)
 - [Roadmap](docs/roadmap.md)
+- [Publicação](docs/deployment.md)
 - [Segurança e privacidade](docs/security.md)
 - [SEO e compartilhamento](docs/seo.md)
 - [Ativos e licenças](docs/assets.md)

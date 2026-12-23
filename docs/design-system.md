@@ -45,14 +45,16 @@ Escala fluida sugerida:
 
 | Papel   | Faixa sugerida                           | Uso                                                  |
 | ------- | ---------------------------------------- | ---------------------------------------------------- |
-| Display | `clamp(2.75rem, 8vw, 7rem)`              | Hero, uma ocorrência curta                           |
-| H1      | `clamp(2.25rem, 5vw, 4.5rem)`            | Título de página                                     |
+| Display | `clamp(4rem, 11vw, 9.5rem)`              | Hero, uma ocorrência curta                           |
+| H1      | `clamp(2.5rem, 6vw, 5.25rem)`            | Título de página                                     |
 | H2      | `clamp(1.75rem, 3vw, 3rem)`              | Seções                                               |
 | H3      | `clamp(1.25rem, 2vw, 1.75rem)`           | Cards e subseções                                    |
 | Corpo   | `clamp(1rem, 0.3vw + 0.94rem, 1.125rem)` | Leitura                                              |
 | Meta    | `0.875rem`                               | Rótulos auxiliares, nunca informação crítica isolada |
 
 Corpo deve manter aproximadamente 45–75 caracteres por linha e `line-height` entre 1,5 e 1,7. Não usar caixa alta em blocos longos.
+
+**Exceção registrada (D-016):** Display e H1 passam da faixa de 48 a 72 px sugerida no manual de landing pages. O tamanho faz parte do visual aprovado em D-012 e foi mantido.
 
 ## Espaçamento e layout
 
