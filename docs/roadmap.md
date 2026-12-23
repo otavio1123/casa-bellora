@@ -143,6 +143,8 @@ Além do escopo original, esta fase entregou o visual da 404 e a página `/polit
 
 ## Fase 08 — Preview e publicação
 
+**Estado:** em 23/12/2026 o site foi publicado no GitHub Pages, em `https://otavio1123.github.io/casa-bellora/`, sem indexação (D-015). Rotas diretas e 404 conferidas. Permanecem a decisão sobre o endereço definitivo (P-019), a indexação (P-020), o Lighthouse e a validação do cartão social.
+
 **Objetivo:** validar o artefato hospedado antes de promovê-lo.
 
 **Entregas**

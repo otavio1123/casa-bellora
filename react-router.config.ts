@@ -1,10 +1,11 @@
-import { copyFile, mkdir, rm } from "node:fs/promises";
-import { dirname, join } from "node:path";
+import { copyFile, cp, rm } from "node:fs/promises";
+import { join } from "node:path";
 
 import type { Config } from "@react-router/dev/config";
 import { loadEnv } from "vite";
 
 import { getIndexablePaths, parseSiteUrl } from "./app/content/seo";
+import { parseBasePath } from "./scripts/base-path";
 import { secureHtmlFiles, writeSearchFiles } from "./scripts/build-output";
 
 const prerenderedRoutes = [
@@ -18,15 +19,25 @@ const prerenderedRoutes = [
   "/__not-found",
 ] as const;
 
+const basePath = parseBasePath(process.env.BASE_PATH);
+
 export default {
+  basename: basePath,
   ssr: false,
   prerender: [...prerenderedRoutes],
   async buildEnd() {
     const clientDirectory = join("build", "client");
+    const pagesDirectory = join(clientDirectory, basePath);
+
+    if (basePath !== "/") {
+      const [topDirectory = ""] = basePath.split("/").filter(Boolean);
+      await cp(pagesDirectory, clientDirectory, { recursive: true });
+      await rm(join(clientDirectory, topDirectory), { recursive: true });
+    }
+
     const temporary404 = join(clientDirectory, "__not-found", "index.html");
     const physical404 = join(clientDirectory, "404.html");
 
-    await mkdir(dirname(physical404), { recursive: true });
     await copyFile(temporary404, physical404);
     await Promise.all([
       rm(join(clientDirectory, "__not-found"), { recursive: true, force: true }),

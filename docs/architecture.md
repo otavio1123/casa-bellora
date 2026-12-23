@@ -4,20 +4,20 @@ O desenho privilegia uma única aplicação frontend, conteúdo local e poucas c
 
 ## Avaliação da stack
 
-| Tecnologia               | Avaliação                                                                                             | Estado para o MVP                  |
-| ------------------------ | ----------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| React                    | Adequado para filtros, formulário e componentes reutilizáveis; exige disciplina no JavaScript inicial | Aprovado                           |
-| TypeScript               | Reduz erros na modelagem do cardápio e contratos entre componentes                                    | Aprovado em modo estrito           |
-| Vite                     | Build e desenvolvimento compatíveis com React Router e saída estática                                 | Aprovado; em uso                   |
-| Tailwind CSS             | Produtivo para tokens e responsividade; os defaults não serão a identidade                            | Aprovado com design system próprio |
-| React Router             | Sete experiências e prerender justificam roteamento declarativo                                       | Aprovado em Framework Mode (P-004) |
-| Lucide React             | Ícones consistentes e importáveis individualmente                                                     | Aprovado                           |
-| Motion                   | Desnecessário para as transições discretas planejadas                                                 | Fora da fundação; usar CSS         |
-| ESLint                   | Detecta problemas estáticos de React/TypeScript                                                       | Aprovado                           |
-| Prettier                 | Padroniza formatação; não substitui lint                                                              | Aprovado                           |
-| Vitest + Testing Library | Adequados para lógica e comportamento acessível                                                       | Aprovados                          |
-| GitHub Actions           | Adequado para verificações em pull requests                                                           | Aprovado em P-015, sem deploy      |
-| Vercel                   | Suporta arquivos estáticos, previews, headers e `404.html`                                            | Aprovada como hospedagem prevista  |
+| Tecnologia               | Avaliação                                                                                             | Estado para o MVP                           |
+| ------------------------ | ----------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| React                    | Adequado para filtros, formulário e componentes reutilizáveis; exige disciplina no JavaScript inicial | Aprovado                                    |
+| TypeScript               | Reduz erros na modelagem do cardápio e contratos entre componentes                                    | Aprovado em modo estrito                    |
+| Vite                     | Build e desenvolvimento compatíveis com React Router e saída estática                                 | Aprovado; em uso                            |
+| Tailwind CSS             | Produtivo para tokens e responsividade; os defaults não serão a identidade                            | Aprovado com design system próprio          |
+| React Router             | Sete experiências e prerender justificam roteamento declarativo                                       | Aprovado em Framework Mode (P-004)          |
+| Lucide React             | Ícones consistentes e importáveis individualmente                                                     | Aprovado                                    |
+| Motion                   | Desnecessário para as transições discretas planejadas                                                 | Fora da fundação; usar CSS                  |
+| ESLint                   | Detecta problemas estáticos de React/TypeScript                                                       | Aprovado                                    |
+| Prettier                 | Padroniza formatação; não substitui lint                                                              | Aprovado                                    |
+| Vitest + Testing Library | Adequados para lógica e comportamento acessível                                                       | Aprovados                                   |
+| GitHub Actions           | Adequado para verificações em pull requests                                                           | Aprovado em P-015; publica no Pages (D-015) |
+| Vercel                   | Suporta arquivos estáticos, previews, headers e `404.html`                                            | Aprovada como hospedagem prevista           |
 
 ## Modelo de execução
 
@@ -159,6 +159,10 @@ Metadados devem vir do contrato de cada rota durante o build, não de mutação 
 - Não configurar rewrite catch-all para o fallback SPA, pois ele transformaria URLs inválidas em resposta 200.
 - Acessos diretos e reloads em todas as seis rotas devem retornar 200 e o HTML/metadados da própria rota antes do JavaScript.
 - Navegação pelo React Router hidrata e preserva busca/filtros na query string.
+
+### Caminho base
+
+`BASE_PATH` define a pasta do endereço em que o site é publicado. Sem ela, o build usa a raiz, como na Vercel. No GitHub Pages, o job `publish` de `.github/workflows/ci.yml` usa o nome do repositório, e o `buildEnd` move as páginas para a raiz de `build/client`. O 404 real e as rotas diretas foram confirmados nesse host em 23/12/2026.
 
 ### 404 real
 

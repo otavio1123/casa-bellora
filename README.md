@@ -6,12 +6,14 @@ Site institucional e cardápio digital de um restaurante italiano **fictício**,
 
 ## Estado do projeto
 
-Todas as páginas estão implementadas: início, história, cardápio com busca e filtros, galeria, reserva simulada, contato, políticas e 404. Os espaços das fotografias estão reservados e aguardam as imagens.
+Todas as páginas estão implementadas: início, história, cardápio com busca e categorias, galeria, reserva simulada, contato, políticas e 404. As fotografias são ilustrativas e foram geradas por IA.
+
+**Ver o site:** https://otavio1123.github.io/casa-bellora/
 
 - Escopo do MVP: frontend estático/responsivo.
 - Backend, banco de dados, autenticação, pagamentos, delivery e envio real de reservas: fora do escopo.
 - Stack: React, TypeScript estrito, Vite, Tailwind CSS, React Router, Lucide, ESLint, Prettier, Vitest e React Testing Library.
-- Hospedagem prevista: Vercel, sem deploy nesta fase.
+- Hospedagem: GitHub Pages, atualizado a cada merge na `main`. Vercel prevista para a versão final.
 - Prerender estático: React Router Framework Mode, sem servidor em runtime.
 
 ## Como executar
@@ -53,7 +55,7 @@ Antes de enviar mudanças, execute `npm run check`, que roda formatação, lint,
 
 ## Próximo marco
 
-Adicionar as fotografias e publicar na Vercel, conforme o [roadmap](docs/roadmap.md). Em produção, configurar `VITE_SITE_URL` como explicado em [SEO](docs/seo.md).
+Validar o site publicado e decidir o endereço definitivo, conforme o [roadmap](docs/roadmap.md). Em produção, configurar `VITE_SITE_URL` como explicado em [SEO](docs/seo.md).
 
 ## Licença
 
