@@ -1,0 +1,1 @@
+var e=new Intl.NumberFormat(`pt-BR`,{style:`currency`,currency:`BRL`});function t(t){return e.format(t/100)}var n=new Intl.DateTimeFormat(`pt-BR`,{dateStyle:`long`,timeZone:`UTC`});function r(e){return n.format(new Date(e))}export{t as n,r as t};

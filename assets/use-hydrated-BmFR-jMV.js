@@ -1,0 +1,1 @@
+import{lt as e,st as t}from"./jsx-runtime-CXlbcYdS.js";var n=e(t(),1),r=()=>()=>void 0;function i(){return n.useSyncExternalStore(r,()=>!0,()=>!1)}export{i as t};
