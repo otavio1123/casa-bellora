@@ -29,7 +29,7 @@ Indexar cardápio e galeria é uma proposta; se o site for apresentado apenas co
 - Títulos, descrições e indexação de cada página ficam em `app/content/seo.ts`.
 - `VITE_SITE_URL` define o endereço de produção e precisa começar com `https://`. Na Vercel, configurar somente no ambiente Production.
 - Sem essa variável, todas as páginas recebem `noindex, nofollow`, o `robots.txt` bloqueia buscadores e não há sitemap, canonical nem imagem social.
-- Com a variável, o build gera `robots.txt`, `sitemap.xml` e endereços absolutos, seguindo o mapa proposto acima. Configurá-la em produção equivale a aprovar P-019 e P-020.
+- Com a variável, o build gera `robots.txt`, `sitemap.xml` e endereços absolutos, seguindo o mapa proposto acima. A produção usa `https://casa-bellora.vercel.app` (D-017 e D-018).
 - `public/social.jpg` (F-19) é usada em todas as páginas.
 - A página inicial inclui JSON-LD do tipo `WebSite`, com autoria, criado em `app/content/structured-data.ts`. Ele descreve o projeto e não usa tipos de negócio.
 

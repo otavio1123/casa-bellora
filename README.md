@@ -8,12 +8,12 @@ Site institucional e cardápio digital de um restaurante italiano **fictício**,
 
 Todas as páginas estão implementadas: início, história, cardápio com busca e categorias, galeria, reserva simulada, contato, políticas e 404. As fotografias são ilustrativas e foram geradas por IA.
 
-**Ver o site:** https://otavio1123.github.io/casa-bellora/
+**Ver o site:** https://casa-bellora.vercel.app/
 
 - Escopo do MVP: frontend estático/responsivo.
 - Backend, banco de dados, autenticação, pagamentos, delivery e envio real de reservas: fora do escopo.
 - Stack: React, TypeScript estrito, Vite, Tailwind CSS, React Router, Lucide, ESLint, Prettier, Vitest e React Testing Library.
-- Hospedagem: GitHub Pages, atualizado a cada merge na `main`. Vercel prevista para a versão final.
+- Hospedagem: Vercel, atualizada a cada merge na `main`, com cópia no GitHub Pages.
 - Prerender estático: React Router Framework Mode, sem servidor em runtime.
 
 ## Como executar
