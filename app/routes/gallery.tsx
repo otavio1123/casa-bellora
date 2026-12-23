@@ -16,10 +16,12 @@ interface GalleryGroupProps {
 function GalleryGroup({ id, title, text, children }: GalleryGroupProps) {
   return (
     <section aria-labelledby={id} className="container-page pt-section">
-      <h2 id={id} className="section-title">
-        {title}
-      </h2>
-      <p className="mt-4 max-w-[52ch] text-lg leading-8">{text}</p>
+      <div className="reveal">
+        <h2 id={id} className="section-title">
+          {title}
+        </h2>
+        <p className="mt-4 max-w-[52ch] text-lg leading-8">{text}</p>
+      </div>
       <div className="mt-10">{children}</div>
     </section>
   );
@@ -43,20 +45,26 @@ export default function GalleryRoute() {
 
       <GalleryGroup id="casa" {...house}>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-[2fr_1fr] lg:grid-rows-2">
-          <div className="relative aspect-[3/2] sm:col-span-2 lg:col-span-1 lg:row-span-2 lg:aspect-auto">
+          <div className="zoomable reveal aspect-[3/2] sm:col-span-2 lg:col-span-1 lg:row-span-2 lg:aspect-auto">
             <Photo id="F-17" className="absolute inset-0 size-full" />
           </div>
-          <Photo id="F-16" className="aspect-[4/3] w-full" />
-          <Photo id="F-04" className="aspect-[4/3] w-full" />
+          <div className="zoomable reveal">
+            <Photo id="F-16" className="aspect-[4/3] w-full" />
+          </div>
+          <div className="zoomable reveal">
+            <Photo id="F-04" className="aspect-[4/3] w-full" />
+          </div>
         </div>
       </GalleryGroup>
 
       <GalleryGroup id="gesto" {...gesture}>
         <div className="grid gap-4 sm:grid-cols-[2fr_1fr]">
-          <div className="relative aspect-video sm:aspect-auto">
+          <div className="zoomable reveal aspect-video sm:aspect-auto">
             <Photo id="F-18" className="absolute inset-0 size-full" />
           </div>
-          <Photo id="F-02" className="aspect-[4/5] w-full" />
+          <div className="zoomable reveal">
+            <Photo id="F-02" className="aspect-[4/5] w-full" />
+          </div>
         </div>
       </GalleryGroup>
 
@@ -64,9 +72,11 @@ export default function GalleryRoute() {
         <ul className="grid grid-cols-1 gap-x-4 gap-y-8 min-[26rem]:grid-cols-2 lg:grid-cols-4">
           {menuItems.map(({ id, name, photoId }) =>
             photoId ? (
-              <li key={id}>
+              <li key={id} className="reveal">
                 <figure>
-                  <Photo id={photoId} className="aspect-[4/5] w-full" />
+                  <div className="zoomable">
+                    <Photo id={photoId} className="aspect-[4/5] w-full" />
+                  </div>
                   <figcaption className="mt-3 leading-6">{name}</figcaption>
                 </figure>
               </li>

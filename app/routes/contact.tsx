@@ -19,7 +19,7 @@ export default function ContactRoute() {
         description={contactContent.body}
       >
         <a
-          className="button-primary mt-9"
+          className="button-inverse mt-9"
           href={author.linkedin}
           target="_blank"
           rel="noopener noreferrer"
@@ -33,7 +33,7 @@ export default function ContactRoute() {
           <h2 id="temas" className="section-title">
             {contactContent.topicsTitle}
           </h2>
-          <TopicList topics={contactContent.topics} className="mt-10 md:grid-cols-3" />
+          <TopicList topics={contactContent.topics} className="reveal mt-10 md:grid-cols-3" />
           <div className="mt-12 flex flex-wrap items-center gap-x-7 gap-y-4">
             <Link className="button-primary" to="/">
               Voltar ao início

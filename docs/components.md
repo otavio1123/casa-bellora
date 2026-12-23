@@ -53,17 +53,17 @@ Não criar wrappers de layout se classes e elementos semânticos forem mais clar
 
 ## Primitivos de interface
 
-| Componente       | Contrato conceitual                               | Estados mínimos                                           |
-| ---------------- | ------------------------------------------------- | --------------------------------------------------------- |
-| `Button`         | Ação com `button`; ícone opcional                 | primary, secondary, quiet; hover, focus, active, disabled |
-| `TextLink`       | Navegação com link real                           | default, inverse, inline; visited quando útil             |
-| `Icon`           | Wrapper de Lucide para tamanho/traço consistentes | decorativo ou nomeado pelo texto adjacente                |
-| `Badge`          | Metadado curto, nunca único indicador             | neutral e accent                                          |
-| `Notice`         | Informação demonstrativa ou alerta editorial      | info, caution, success, error                             |
-| `Divider`        | Separação visual sem ruído semântico              | claro/escuro                                              |
-| `Price`          | Formatação BRL e rótulo opcional                  | card, dialog, destaque                                    |
-| `SectionHeading` | Eyebrow, título, texto e ação opcional            | alinhado à esquerda ou editorial central                  |
-| `PageIntro`      | H1 e contexto único por rota                      | com/sem mídia; aviso opcional                             |
+| Componente       | Contrato conceitual                                   | Estados mínimos                                           |
+| ---------------- | ----------------------------------------------------- | --------------------------------------------------------- |
+| `Button`         | Ação com `button`; ícone opcional                     | primary, secondary, quiet; hover, focus, active, disabled |
+| `TextLink`       | Navegação com link real                               | default, inverse, inline; visited quando útil             |
+| `Icon`           | Wrapper de Lucide para tamanho/traço consistentes     | decorativo ou nomeado pelo texto adjacente                |
+| `Badge`          | Metadado curto, nunca único indicador                 | neutral e accent                                          |
+| `Notice`         | Informação demonstrativa ou alerta editorial          | info, caution, success, error                             |
+| `Divider`        | Separação visual sem ruído semântico                  | claro/escuro                                              |
+| `Price`          | Formatação BRL e rótulo opcional                      | card, dialog, destaque                                    |
+| `SectionHeading` | Eyebrow, título, texto e ação opcional                | alinhado à esquerda ou editorial central                  |
+| `PageIntro`      | H1 e contexto único por rota, sobre faixa verde-oliva | com ou sem descrição; conteúdo adicional opcional         |
 
 `Button` não deve ser usado para navegação, e links não devem simular botões sem semântica de link.
 

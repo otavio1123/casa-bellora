@@ -27,7 +27,7 @@ export function DishCard({ item, size }: DishCardProps) {
     <article className={layout.card}>
       {item.photoId ? (
         <div className={`zoomable ${layout.photo}`}>
-          <Photo id={item.photoId} className="absolute! inset-0 size-full" />
+          <Photo id={item.photoId} className="absolute inset-0 size-full" />
         </div>
       ) : null}
       <div className={layout.text}>

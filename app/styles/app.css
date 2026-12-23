@@ -158,6 +158,7 @@ a {
     color: var(--color-text-inverse);
   }
 
+  .surface-dark .eyebrow,
   .surface-dark .text-link,
   .surface-dark .text-link:hover {
     color: inherit;
